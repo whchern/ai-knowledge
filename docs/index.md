@@ -4,7 +4,7 @@ layout: home
 hero:
   name: "AI Knowledge"
   text: "个人 AI 知识库"
-  tagline: "从飞书知识库迁移 · 254 个节点 · 54 万字 · 支持全文搜索、数学公式与 Mermaid 图表"
+  tagline: "整理 AI 领域的基本知识，重构 AI 大厦地基"
   actions:
     - theme: brand
       text: "浏览全站地图"

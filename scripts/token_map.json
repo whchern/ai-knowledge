@@ -1,0 +1,1514 @@
+{
+ "Hyfjwn6rZiG0NbkxLA0cWP9ynxg": {
+  "page": "/about/DocDescribe",
+  "title": "DocDescribe",
+  "chars": 767,
+  "date": null
+ },
+ "OxDUwNB3JiKkqyk3SM1cSom5nye": {
+  "page": "/math",
+  "title": "AI 数学",
+  "chars": 380,
+  "date": null
+ },
+ "Yy0TwzhXxiZuR1ktCbEcWpz3n2e": {
+  "page": "/math/线性代数",
+  "title": "线性代数",
+  "chars": 14905,
+  "date": null
+ },
+ "OlQbwZNCAiwkzWkAP58cZ08hn2b": {
+  "page": "/math/分析",
+  "title": "分析",
+  "chars": 1106,
+  "date": null
+ },
+ "AYQBwyg8BiHndCkn3CyccKTnnPh": {
+  "page": "/math/信息论",
+  "title": "信息论",
+  "chars": 0,
+  "date": null
+ },
+ "RD2swnohYi7jyVkv2iCcu8F3nKg": {
+  "page": "/math/信息论/熵",
+  "title": "熵",
+  "chars": 6970,
+  "date": null
+ },
+ "F6QLwmCMHimPkdkcjl3cuEcJndd": {
+  "page": "/math/最优化",
+  "title": "最优化",
+  "chars": 0,
+  "date": null
+ },
+ "KRFOwNYXxikj4qkKrOOc9ZBInen": {
+  "page": "/math/概率论·数理统计",
+  "title": "概率论/数理统计",
+  "chars": 4593,
+  "date": null
+ },
+ "GX14wUL6TimaRlk34f8cSHDknts": {
+  "page": "/math/因果推断",
+  "title": "因果推断",
+  "chars": 3984,
+  "date": null
+ },
+ "PHiWw9RuVi5zL3kGlITcKrYfnWf": {
+  "page": "/math/数值分析",
+  "title": "数值分析",
+  "chars": 0,
+  "date": null
+ },
+ "LEQVwZiEziBVuikZ0BLcZQkWnQe": {
+  "page": "/cs-basics",
+  "title": "计算机知识拾遗",
+  "chars": 0,
+  "date": null
+ },
+ "AuKSwmVIhiBVP0krAlTcOti5nkf": {
+  "page": "/cs-basics/计算机组成原理",
+  "title": "计算机组成原理",
+  "chars": 0,
+  "date": null
+ },
+ "LHI7w170hifScWk7qU7cJ8Hznag": {
+  "page": "/cs-basics/计算机网络",
+  "title": "计算机网络",
+  "chars": 0,
+  "date": null
+ },
+ "WP9Hwv9cjiX6fgkPqGlcNCkEnEb": {
+  "page": "/cs-basics/操作系统",
+  "title": "操作系统",
+  "chars": 0,
+  "date": null
+ },
+ "XsDNwm5U9imWrTkuiIPcle1vnbe": {
+  "page": "/cs-basics/操作系统/Linux",
+  "title": "Linux",
+  "chars": 0,
+  "date": null
+ },
+ "VHPJwKQ6CiBfOxk0BORcGf9Bnyg": {
+  "page": "/ml/Machine Learning",
+  "title": "Machine Learning",
+  "chars": 0,
+  "date": null
+ },
+ "Zl0bw6KeKiVq4mkOll5cVD9vnOd": {
+  "page": "/dl-basics",
+  "title": "Deep Learning 基础",
+  "chars": 593,
+  "date": null
+ },
+ "BBhqw84YKiqDPAkVnkjczNLBnJe": {
+  "page": "/dl-basics/梯度回传",
+  "title": "梯度回传",
+  "chars": 0,
+  "date": null
+ },
+ "TkwawUmWEimTjakh9l5clrw8nXg": {
+  "page": "/dl-basics/Activate Funtion",
+  "title": "Activate Funtion",
+  "chars": 8224,
+  "date": null
+ },
+ "W0DywEJyoi6m5SkqIiacnSfAnze": {
+  "page": "/dl-basics/Loss function",
+  "title": "Loss function",
+  "chars": 2874,
+  "date": null
+ },
+ "A9vfwG6lrijLZBkIGescZNEjntc": {
+  "page": "/dl-basics/正则化",
+  "title": "正则化",
+  "chars": 0,
+  "date": null
+ },
+ "CNxOw4WnnirODMkoUPGch6efntd": {
+  "page": "/dl-basics/正则化/Dropout",
+  "title": "Dropout",
+  "chars": 0,
+  "date": null
+ },
+ "ZlJ1w9eNTidjxRkMdnPcWzblnoe": {
+  "page": "/dl-basics/正则化/Normalization Method",
+  "title": "Normalization Method",
+  "chars": 6172,
+  "date": null
+ },
+ "AJiHwjf0uisbUykHYTzcPkTqnKe": {
+  "page": "/dl-basics/训练范式",
+  "title": "训练范式",
+  "chars": 156,
+  "date": null
+ },
+ "LpMSwKjl9ipZSCkAVsRc7nQ2n9f": {
+  "page": "/dl-basics/训练策略",
+  "title": "训练策略",
+  "chars": 160,
+  "date": null
+ },
+ "R6QNwCqW7ilCDCk7ZRbcd6Y0nWc": {
+  "page": "/time-series",
+  "title": "Time series",
+  "chars": 0,
+  "date": null
+ },
+ "PqYKwFSUliVjoDkGP0hcBAOVnnX": {
+  "page": "/time-series/LSTM",
+  "title": "LSTM",
+  "chars": 0,
+  "date": null
+ },
+ "BCkJwgjR6iHZcpkO3WEcFpnCnec": {
+  "page": "/cv",
+  "title": "Computer Vision",
+  "chars": 0,
+  "date": null
+ },
+ "FUeUwMYlPik5fLkxcIQcug5Sn6S": {
+  "page": "/cv/OpenCV",
+  "title": "OpenCV",
+  "chars": 0,
+  "date": null
+ },
+ "EqJwwg6EaixmehkmTXvc3IZOnCf": {
+  "page": "/cv/OpenCV/数据",
+  "title": "数据",
+  "chars": 303,
+  "date": null
+ },
+ "WEeowOl6dinQAqkBcaecslBBnp3": {
+  "page": "/cv/卷积网络系列",
+  "title": "卷积网络系列",
+  "chars": 0,
+  "date": null
+ },
+ "Q8zSwvBwUioGUnk4Yybc6ZMlnng": {
+  "page": "/cv/注意力机制系列",
+  "title": "注意力机制系列",
+  "chars": 0,
+  "date": null
+ },
+ "XyUJwB1pSiaGMkkcXlQcpvecnTc": {
+  "page": "/cv/注意力机制系列/Vision Transformer",
+  "title": "Vision Transformer",
+  "chars": 3799,
+  "date": null
+ },
+ "K2ZZwBug0iuMKEkQT8cctbaAndb": {
+  "page": "/cv/注意力机制系列/Swin-Transformer",
+  "title": "Swin-Transformer",
+  "chars": 0,
+  "date": null
+ },
+ "NORvwmVKYiIsQTkNw20ciO2tnfc": {
+  "page": "/cv/注意力机制系列/CLIP",
+  "title": "CLIP",
+  "chars": 2608,
+  "date": null
+ },
+ "Cdvmwqw7eiOZIKkTucmcVR8Bnpg": {
+  "page": "/cv/预训练",
+  "title": "预训练",
+  "chars": 0,
+  "date": null
+ },
+ "GMkYw2zgainOtlkeDS2c69qHnXd": {
+  "page": "/cv/image segmentation",
+  "title": "image segmentation",
+  "chars": 6475,
+  "date": null
+ },
+ "XHz1w9XzeipnytkURqAc7uu8nze": {
+  "page": "/cv/Spatial Vision",
+  "title": "Spatial Vision",
+  "chars": 7529,
+  "date": null
+ },
+ "MbH5w4l2cifo9nkJ4OvccKZLntg": {
+  "page": "/cv/Loss Function",
+  "title": "Loss Function",
+  "chars": 2634,
+  "date": null
+ },
+ "OiwWwKIhgi3aH2kRHqBc6VFynvb": {
+  "page": "/nlp",
+  "title": "Natural Language Processing",
+  "chars": 4108,
+  "date": null
+ },
+ "OHDawokrDigiiqk8yRXc0H9xnwh": {
+  "page": "/nlp/Tokenizer",
+  "title": "Tokenizer",
+  "chars": 6162,
+  "date": null
+ },
+ "UAU7wRO9QiB3jNkwYWUcnsObnbg": {
+  "page": "/nlp/Old School Model",
+  "title": "Old School Model",
+  "chars": 468,
+  "date": null
+ },
+ "Gutww6Upyi9yPKk0j1lcicqbnde": {
+  "page": "/nlp/Attention",
+  "title": "Attention",
+  "chars": 28383,
+  "date": null
+ },
+ "VYDWwHLLKiRUfCkEnRxckgGKnoh": {
+  "page": "/nlp/Attention/Positional Encoding",
+  "title": "Positional Encoding",
+  "chars": 25349,
+  "date": null
+ },
+ "IhS5wtFZciCp3DkAJxKcwYV3nRh": {
+  "page": "/nlp/MOE",
+  "title": "MOE",
+  "chars": 3027,
+  "date": null
+ },
+ "CIVbwTw2gi8O2rkRcJ6c5rwdnnc": {
+  "page": "/nlp/Training Data",
+  "title": "Training Data",
+  "chars": 0,
+  "date": null
+ },
+ "ZbcFwFIxHizXQxkgrNJcip1Anvb": {
+  "page": "/nlp/Benchmark",
+  "title": "Benchmark",
+  "chars": 0,
+  "date": null
+ },
+ "GXd5w42BpixDJGkUQ5gcLuPPn4A": {
+  "page": "/nlp/Benchmark/评估指标",
+  "title": "评估指标",
+  "chars": 738,
+  "date": null
+ },
+ "NfVkwLWYniWyqgkA83lchVI4nFa": {
+  "page": "/nlp/LLM",
+  "title": "LLM",
+  "chars": 2737,
+  "date": null
+ },
+ "Dz6Xw1AfKiVzRGkRyQ5cwGG9ngm": {
+  "page": "/nlp/LLM/LLM Context Windows",
+  "title": "LLM Context Windows",
+  "chars": 1488,
+  "date": null
+ },
+ "RLRlwzL3DiWHXokTQfDccUobnEC": {
+  "page": "/nlp/LLM/LLM训练成本",
+  "title": "LLM训练成本",
+  "chars": 1859,
+  "date": null
+ },
+ "ME0xwUPL1iaCgZk8e0hccNhinTc": {
+  "page": "/nlp/LLM/Scaling Laws",
+  "title": "Scaling Laws",
+  "chars": 5983,
+  "date": null
+ },
+ "Ad8twUrEmiadWYksVv0cnRRfn5b": {
+  "page": "/nlp/LLM/Training Strategy",
+  "title": "Training Strategy",
+  "chars": 3177,
+  "date": null
+ },
+ "XWItw4RsEiDcejkxzz3cURzknEe": {
+  "page": "/nlp/LLM/Training Strategy/Pretrain",
+  "title": "Pretrain",
+  "chars": 0,
+  "date": null
+ },
+ "F05iwksaZicBP1kSgbSc1Kwrnog": {
+  "page": "/nlp/LLM/Training Strategy/SFT",
+  "title": "SFT",
+  "chars": 0,
+  "date": null
+ },
+ "S3qcw34Mqim2yvka7gOcIJMInMf": {
+  "page": "/nlp/LLM/Training Strategy/PEFT",
+  "title": "PEFT",
+  "chars": 556,
+  "date": null
+ },
+ "PlLyw5u9ii9b9zkN6YgcEnVTnxc": {
+  "page": "/nlp/LLM/Training Strategy/PEFT/LoRA",
+  "title": "LoRA",
+  "chars": 5117,
+  "date": null
+ },
+ "KqrawPdsDi4Zofkv0XdcNAsSnIh": {
+  "page": "/nlp/LLM/Training Strategy/PEFT/Prompt Tuning & Prefix Tuning",
+  "title": "Prompt Tuning & Prefix Tuning",
+  "chars": 681,
+  "date": null
+ },
+ "GWlJwqhQyi3cHikJSOOc2RULnHg": {
+  "page": "/nlp/LLM/Training Strategy/RL4LLM",
+  "title": "RL4LLM",
+  "chars": 38073,
+  "date": null
+ },
+ "I05Vw5JUUirCfrkO9dScQAw0nWf": {
+  "page": "/nlp/LLM/Generation",
+  "title": "Generation",
+  "chars": 0,
+  "date": null
+ },
+ "HZILwSv7CipEnck0Bixc1HqSnqh": {
+  "page": "/nlp/LLM/Generation/Beam Search",
+  "title": "Beam Search",
+  "chars": 11300,
+  "date": null
+ },
+ "AVzEwfvBcixuzMk6z70cONmAnwc": {
+  "page": "/nlp/LLM/Generation/模型参数",
+  "title": "模型参数",
+  "chars": 3829,
+  "date": null
+ },
+ "PkqcwhX5xiyMRYkxXzLc1xfenRd": {
+  "page": "/nlp/LLM/LLM 疑难杂症",
+  "title": "LLM 疑难杂症",
+  "chars": 9956,
+  "date": null
+ },
+ "PEQFwteN8iSZxwkow9XcJXBlnde": {
+  "page": "/nlp/LLM/MiniMind&hand on llm",
+  "title": "MiniMind&hand on llm",
+  "chars": 0,
+  "date": null
+ },
+ "EDB5wQ3dbiQFmakwPltcdRFzngb": {
+  "page": "/nlp/LLM/MiniMind&hand on llm/Structure",
+  "title": "Structure",
+  "chars": 0,
+  "date": null
+ },
+ "J5IzwGxnNil2RekqdAzcN55Fnid": {
+  "page": "/nlp/LLM/MiniMind&hand on llm/Chat template",
+  "title": "Chat template",
+  "chars": 824,
+  "date": null
+ },
+ "JPDtwUu4riDQESkv9N3c7pycnyb": {
+  "page": "/nlp/LLM/MiniMind&hand on llm/Training",
+  "title": "Training",
+  "chars": 0,
+  "date": null
+ },
+ "ACc1wt2mGipIkrkdQTMcSPzxnme": {
+  "page": "/nlp/LLM/MiniMind&hand on llm/Evaluation",
+  "title": "Evaluation",
+  "chars": 2229,
+  "date": null
+ },
+ "IwWOwJoQuiZeLokQc4jch3mHnAe": {
+  "page": "/multimodal",
+  "title": "MultiModal",
+  "chars": 386,
+  "date": null
+ },
+ "RZvFw1cHgilccWkam7EcA1APnQc": {
+  "page": "/multimodal/训练任务",
+  "title": "训练任务",
+  "chars": 647,
+  "date": null
+ },
+ "EazlweiBgiriKZk8Fk7cDzNhnZH": {
+  "page": "/multimodal/不确定性建模的多粒度图文组合检索",
+  "title": "不确定性建模的多粒度图文组合检索",
+  "chars": 0,
+  "date": null
+ },
+ "Uhcqwsb5TiMNLNkRtaIcnDMcn3d": {
+  "page": "/multimodal/Model",
+  "title": "Model",
+  "chars": 0,
+  "date": null
+ },
+ "KLd7wc2cuitw8ekXZ8Cc7YLonug": {
+  "page": "/multimodal/Model/Flamingo",
+  "title": "Flamingo",
+  "chars": 810,
+  "date": null
+ },
+ "OSXPwuXr2iQGWikLn7UcnpmVnkf": {
+  "page": "/multimodal/Model/BLIP",
+  "title": "BLIP",
+  "chars": 5465,
+  "date": null
+ },
+ "ReCGwtzGgiIhNzkiqcecdDFfnNc": {
+  "page": "/multimodal/Model/LLAVA",
+  "title": "LLAVA",
+  "chars": 2650,
+  "date": null
+ },
+ "UIRBwe6w0iqZDvkaCH3c8HnVn9f": {
+  "page": "/multimodal/Model/InternVL",
+  "title": "InternVL",
+  "chars": 2402,
+  "date": null
+ },
+ "TWLuwJFu8ixlZhkf6o5cVNe6n2c": {
+  "page": "/multimodal/Model/QwenVL",
+  "title": "QwenVL",
+  "chars": 6161,
+  "date": null
+ },
+ "NvFawIYroi4ODIkVwOFc26sznIe": {
+  "page": "/multimodal/VLM 问题",
+  "title": "VLM 问题",
+  "chars": 0,
+  "date": null
+ },
+ "VtJOwo3DTiaJd6kdaoJcG5JhnSb": {
+  "page": "/llm-vlm",
+  "title": "Deep Dive LLM & VLM",
+  "chars": 0,
+  "date": null
+ },
+ "TdldwI4L9iGVALkQgescnuEinfb": {
+  "page": "/llm-vlm/Open Source",
+  "title": "Open Source",
+  "chars": 0,
+  "date": null
+ },
+ "KZALw5Rl1iNOQPkLRtCc7CmMn5c": {
+  "page": "/llm-vlm/Open Source/Intern",
+  "title": "Intern",
+  "chars": 0,
+  "date": null
+ },
+ "B56UwXzI4iq8DtkIvKpcGgMZn0b": {
+  "page": "/llm-vlm/Open Source/GLM",
+  "title": "GLM",
+  "chars": 0,
+  "date": null
+ },
+ "FWBIwbygIiYga3kaNYFcge9hnbc": {
+  "page": "/llm-vlm/Open Source/KIMI",
+  "title": "KIMI",
+  "chars": 0,
+  "date": null
+ },
+ "YKu0wx87ii0M2SksI1ZcghCRnAb": {
+  "page": "/llm-vlm/Open Source/DeepSeek",
+  "title": "DeepSeek",
+  "chars": 15277,
+  "date": null
+ },
+ "GxdywHOLTiSnLZk8aUKcfANQneg": {
+  "page": "/llm-vlm/Open Source/DeepSeek/Adam优化器问题",
+  "title": "Adam优化器问题",
+  "chars": 1418,
+  "date": null
+ },
+ "T5Y2wSpjJiXnXRkQXxjcE0HHnUe": {
+  "page": "/llm-vlm/Open Source/LLaMA",
+  "title": "LLaMA",
+  "chars": 0,
+  "date": null
+ },
+ "CegowTvZbiIpsMkNLGocYmUmnNb": {
+  "page": "/llm-vlm/Open Source/MiniMax",
+  "title": "MiniMax",
+  "chars": 0,
+  "date": null
+ },
+ "HPtowpcwmiMbLKkZOB3cZ6XYnRh": {
+  "page": "/llm-vlm/Open Source/Mistral",
+  "title": "Mistral",
+  "chars": 0,
+  "date": null
+ },
+ "KSijwmK7dilsyokV3glcubwNnOe": {
+  "page": "/llm-vlm/API",
+  "title": "API",
+  "chars": 0,
+  "date": null
+ },
+ "MQgswY9LlibTJOk6aFhcgn8Rnwc": {
+  "page": "/llm-vlm/API/GPT",
+  "title": "GPT",
+  "chars": 0,
+  "date": null
+ },
+ "QAYzwAwJ2iwtjRkmaD2cZkqonxh": {
+  "page": "/llm-vlm/API/Gemini",
+  "title": "Gemini",
+  "chars": 0,
+  "date": null
+ },
+ "DFBNwy7vciwlNEkXikecDPzRnNe": {
+  "page": "/context-engineering",
+  "title": "上下文工程",
+  "chars": 0,
+  "date": null
+ },
+ "LHXzwoM09iIK51kI6HBcnl0xnFc": {
+  "page": "/context-engineering/Prompt Engineering",
+  "title": "Prompt Engineering",
+  "chars": 1286,
+  "date": null
+ },
+ "Ycs8wGkgZiPjKbkaNsCcJRRgnbd": {
+  "page": "/context-engineering/Prompt Engineering/Chain-of-Thought, CoT",
+  "title": "Chain-of-Thought, CoT",
+  "chars": 7367,
+  "date": null
+ },
+ "LE6mwu5cAisT2Ekyy7wcQ07inBb": {
+  "page": "/context-engineering/RAG",
+  "title": "RAG",
+  "chars": 3195,
+  "date": null
+ },
+ "MmGcwMVLJiwvOPkV8RbccHWHn0d": {
+  "page": "/context-engineering/RAG/LSH",
+  "title": "LSH",
+  "chars": 6499,
+  "date": null
+ },
+ "OVoBwhYnEiDfyEkfwbZcietsnkf": {
+  "page": "/agent",
+  "title": "Agent",
+  "chars": 665,
+  "date": null
+ },
+ "Ut9Bw7VFii737NkFeg2caEX1nKV": {
+  "page": "/agent/Agent Paradigm",
+  "title": "Agent Paradigm",
+  "chars": 4803,
+  "date": null
+ },
+ "NBbmw0lXRi3JKYk92e7cwLK7nnu": {
+  "page": "/agent/Agent框架开发",
+  "title": "Agent框架开发",
+  "chars": 1674,
+  "date": null
+ },
+ "AcfGwmqRDifyjrkbDtRcm6xpnnb": {
+  "page": "/agent/Agent框架开发/AutoGen",
+  "title": "AutoGen",
+  "chars": 14053,
+  "date": null
+ },
+ "EhCBwYlPliyPSakrjBJcqf2FnGe": {
+  "page": "/agent/Agent框架开发/AgentScope",
+  "title": "AgentScope",
+  "chars": 2682,
+  "date": null
+ },
+ "C3mnwXeHtixiPukkKuOcpIwen1K": {
+  "page": "/agent/Agent框架开发/Qwen-Agent",
+  "title": "Qwen-Agent",
+  "chars": 13821,
+  "date": null
+ },
+ "VG2ewpAx7iyrr1kMgvqcXIlLnch": {
+  "page": "/agent/Agent框架开发/LangGraph",
+  "title": "LangGraph",
+  "chars": 1571,
+  "date": null
+ },
+ "NSVHwaMYGi2QHPk0VW4cVCLinog": {
+  "page": "/agent/Agent框架开发/Langchain",
+  "title": "Langchain",
+  "chars": 0,
+  "date": null
+ },
+ "D07XwzZ0VirKp5kaxafceARjnLd": {
+  "page": "/agent/Perception",
+  "title": "Perception",
+  "chars": 0,
+  "date": null
+ },
+ "TIsDwvIQ6iUsnbkrNT6cddhfn9f": {
+  "page": "/agent/Skills",
+  "title": "Skills",
+  "chars": 0,
+  "date": null
+ },
+ "GNkXwScVTi83EBksHX4c1OnPnpf": {
+  "page": "/agent/Tool",
+  "title": "Tool",
+  "chars": 207,
+  "date": null
+ },
+ "ANu4wpViciYnHFkHAFBcR7Bvn4b": {
+  "page": "/agent/Tool/Function calling",
+  "title": "Function calling",
+  "chars": 0,
+  "date": null
+ },
+ "JwXnwEy5rieWG7k1PcXcVl87nPh": {
+  "page": "/agent/Tool/MCP，Model Context Protocol，模型上下文协议",
+  "title": "MCP，Model Context Protocol，模型上下文协议",
+  "chars": 0,
+  "date": null
+ },
+ "CNaCwNJBziUn2hkVBj5cvGd1n7g": {
+  "page": "/agent/Tool/MCP，Model Context Protocol，模型上下文协议/FastMCP",
+  "title": "FastMCP",
+  "chars": 0,
+  "date": null
+ },
+ "Vx8IwmoFcigZL4k7FiMc1RtfnGe": {
+  "page": "/agent/Memory",
+  "title": "Memory",
+  "chars": 0,
+  "date": null
+ },
+ "IU3GwfC7sipoB2kHEkHcQQMqntg": {
+  "page": "/agent/Channel",
+  "title": "Channel",
+  "chars": 0,
+  "date": null
+ },
+ "UYh4w6j1KiJkSRkxHilcvYVFnZc": {
+  "page": "/agent/Workflow",
+  "title": "Workflow",
+  "chars": 0,
+  "date": null
+ },
+ "MEtWwyYRBit1Adku4lkcsEIrnle": {
+  "page": "/agent/MultiAgent",
+  "title": "MultiAgent",
+  "chars": 0,
+  "date": null
+ },
+ "RVEKwM0mAiPWo5kG1T9clalNnh5": {
+  "page": "/agent/OpenCode",
+  "title": "OpenCode",
+  "chars": 0,
+  "date": null
+ },
+ "WaunwOcBDiUGNkkphxhcEhQUnjd": {
+  "page": "/agent/OpenCode/oh-my-opencode",
+  "title": "oh-my-opencode",
+  "chars": 0,
+  "date": null
+ },
+ "SYAQweWltigdjikQlr7cMrGnnPE": {
+  "page": "/agent/OpenCode/opencode-dcp",
+  "title": "opencode-dcp",
+  "chars": 0,
+  "date": null
+ },
+ "FGwPwXBqpiOvIOkQAmKczrTAnld": {
+  "page": "/agent/Pydantic AI",
+  "title": "Pydantic AI",
+  "chars": 0,
+  "date": null
+ },
+ "BAdswmHVGiKja4k8OdjczO66nAb": {
+  "page": "/agent/实践",
+  "title": "实践",
+  "chars": 0,
+  "date": null
+ },
+ "GKQCwXMQXiLLw3kEz5YchUPHnPe": {
+  "page": "/rec-sys",
+  "title": "Recommender Systems",
+  "chars": 778,
+  "date": null
+ },
+ "Kuq5w1MFGiEYEykLNZAcvp6InKg": {
+  "page": "/rec-sys/特征工程",
+  "title": "特征工程",
+  "chars": 8475,
+  "date": null
+ },
+ "A2yOw5odZiMKAGkC6lRcRx8gnTh": {
+  "page": "/rec-sys/Embedding",
+  "title": "Embedding",
+  "chars": 0,
+  "date": null
+ },
+ "DiqzwBG8JiTxO5k2jRGcPhn1nie": {
+  "page": "/rec-sys/召回",
+  "title": "召回",
+  "chars": 0,
+  "date": null
+ },
+ "Eggdwx4lWifm61kibo0cjvWLnBh": {
+  "page": "/rec-sys/召回/传统召回算法",
+  "title": "传统召回算法",
+  "chars": 0,
+  "date": null
+ },
+ "SsR3w4LIaifyNEkOnqJctS3Wneh": {
+  "page": "/rec-sys/召回/传统召回算法/协同过滤(Collaborative Filtering, CF)",
+  "title": "协同过滤(Collaborative Filtering, CF)",
+  "chars": 4683,
+  "date": null
+ },
+ "XmUXw4tbbiCXfNkIwbVcJuRbnod": {
+  "page": "/rec-sys/召回/传统召回算法/矩阵分解（Matrix Factorization, MF）",
+  "title": "矩阵分解（Matrix Factorization, MF）",
+  "chars": 0,
+  "date": null
+ },
+ "CI2bwVxLxiasFokV2zkcUsDjn5b": {
+  "page": "/rec-sys/召回/负采样",
+  "title": "负采样",
+  "chars": 0,
+  "date": null
+ },
+ "MxIwwASVxiOnmkkYJCccRE5XnJf": {
+  "page": "/rec-sys/召回/深度学习召回算法",
+  "title": "深度学习召回算法",
+  "chars": 0,
+  "date": null
+ },
+ "QOxTwRIsdi7DDbk9AtDc7WrOnuf": {
+  "page": "/rec-sys/精排",
+  "title": "精排",
+  "chars": 0,
+  "date": null
+ },
+ "Tcw3wAae8ikm63kmNixcp6OXnZc": {
+  "page": "/rec-sys/精排/传统算法",
+  "title": "传统算法",
+  "chars": 0,
+  "date": null
+ },
+ "FZcpwaFfzi9CDnk54a9c7Uo4n3d": {
+  "page": "/rec-sys/精排/传统算法/逻辑回归（Logistics Regression, LR）",
+  "title": "逻辑回归（Logistics Regression, LR）",
+  "chars": 2107,
+  "date": null
+ },
+ "PPtxwcnYoiIcH8ktUQacHmX8n7e": {
+  "page": "/rec-sys/重排&粗排",
+  "title": "重排&粗排",
+  "chars": 0,
+  "date": null
+ },
+ "B5omwLN1siiWu7kt4M6ce6vpn0b": {
+  "page": "/rec-sys/多任务&多场景",
+  "title": "多任务&多场景",
+  "chars": 0,
+  "date": null
+ },
+ "QvcTw3qzrixU4KkacnlcDB3qnzg": {
+  "page": "/rec-sys/冷启动",
+  "title": "冷启动",
+  "chars": 0,
+  "date": null
+ },
+ "X2W2wwzQsi4g6SkGXtEccOlxnvg": {
+  "page": "/rec-sys/评估&调试",
+  "title": "评估&调试",
+  "chars": 0,
+  "date": null
+ },
+ "MpepwVh7Zi76W5kiGO9cZayInGc": {
+  "page": "/rl",
+  "title": "Reinforcement Learning",
+  "chars": 3032,
+  "date": null
+ },
+ "ABrrwZgEMi4FvCkfdqQcz2gpn10": {
+  "page": "/rl/Policy Gradient",
+  "title": "Policy Gradient",
+  "chars": 5581,
+  "date": null
+ },
+ "G53GwhbVyiwvyVkXMg2cE0sGnPe": {
+  "page": "/rl/RL4X",
+  "title": "RL4X",
+  "chars": 1050,
+  "date": null
+ },
+ "Bb0WwnkgiisY1GklXNmck4QYn47": {
+  "page": "/rl/RLVR",
+  "title": "RLVR",
+  "chars": 0,
+  "date": null
+ },
+ "MVwtw0v3sifQBpkhiEjc0E9Rn0n": {
+  "page": "/rl/马尔可夫决策过程（MDP）",
+  "title": "马尔可夫决策过程（MDP）",
+  "chars": 5743,
+  "date": null
+ },
+ "OYFwwer3wiYPlokPuwYce10WnUf": {
+  "page": "/continual-learning",
+  "title": "CL/LL",
+  "chars": 4249,
+  "date": null
+ },
+ "IT7PwCdMGir95hkEp6ucd22Wnah": {
+  "page": "/continual-learning/RiCL",
+  "title": "RiCL",
+  "chars": 2617,
+  "date": null
+ },
+ "NkQpwUHYai43vFkfhG9cblkGnOf": {
+  "page": "/continual-learning/A Survey of Continual Reinforcement Learning",
+  "title": "A Survey of Continual Reinforcement Learning",
+  "chars": 3234,
+  "date": null
+ },
+ "HSNqwVlUXibZG3k79tPcKXCtnSg": {
+  "page": "/continual-learning/CPPO",
+  "title": "CPPO",
+  "chars": 0,
+  "date": null
+ },
+ "Wfeww4D04idCnvkQ4fkc8Rcfnbh": {
+  "page": "/aigc",
+  "title": "AIGC",
+  "chars": 225,
+  "date": null
+ },
+ "Sr6qwiOEziFvFQkMpivciEecnbc": {
+  "page": "/aigc/VAE, Variational AutoEncoder",
+  "title": "VAE, Variational AutoEncoder",
+  "chars": 5719,
+  "date": null
+ },
+ "ZD36wr23qiySXakADowcgyzan0g": {
+  "page": "/aigc/DLP, Deep Latent Particle",
+  "title": "DLP, Deep Latent Particle",
+  "chars": 3918,
+  "date": null
+ },
+ "DcvYwfLdoiuah5kSWAnc8XGdnNg": {
+  "page": "/aigc/GAN",
+  "title": "GAN",
+  "chars": 0,
+  "date": null
+ },
+ "IipNw1dhiiC43qke9RPcGibonvg": {
+  "page": "/aigc/Diffusion Model",
+  "title": "Diffusion Model",
+  "chars": 609,
+  "date": null
+ },
+ "MfxlwYbIOiERv1k103fcX29inmh": {
+  "page": "/aigc/Diffusion Model/DDPM",
+  "title": "DDPM",
+  "chars": 8996,
+  "date": null
+ },
+ "XaGYwNyKGicYd6kz2sDcZYNzn2e": {
+  "page": "/aigc/Diffusion Model/Score-based",
+  "title": "Score-based",
+  "chars": 0,
+  "date": null
+ },
+ "Q5WGwuReCi8VD5k5uQqcQ9nYnae": {
+  "page": "/aigc/Diffusion Model/DIT",
+  "title": "DIT",
+  "chars": 0,
+  "date": null
+ },
+ "ScENwg0OEiWwqBkvZQscHAYhntf": {
+  "page": "/aigc/Diffusion Model/Flow Matching",
+  "title": "Flow Matching",
+  "chars": 0,
+  "date": null
+ },
+ "HXhhwuY8AiURNwknLyhclqd9n2e": {
+  "page": "/aigc/ID控制",
+  "title": "ID控制",
+  "chars": 0,
+  "date": null
+ },
+ "Q1YuwF18miFsL9kKi3scnIVbnfh": {
+  "page": "/aigc/AIGC 如何控制手部生成",
+  "title": "AIGC 如何控制手部生成",
+  "chars": 236,
+  "date": null
+ },
+ "VaPAwScI7iBpERkwRmUcm0Tonkf": {
+  "page": "/embodied-ai",
+  "title": "Embodied AI",
+  "chars": 122,
+  "date": null
+ },
+ "UUXHwHzyaiPEGykqynZc3r84nfc": {
+  "page": "/embodied-ai/数据采集",
+  "title": "数据采集",
+  "chars": 0,
+  "date": null
+ },
+ "YoEpwCa7ViYW19kPuSrchI26nGg": {
+  "page": "/embodied-ai/ROS 2",
+  "title": "ROS 2",
+  "chars": 2780,
+  "date": null
+ },
+ "GLo4w82dDi9BMckKLiWcJUmlnUd": {
+  "page": "/embodied-ai/机器人基础",
+  "title": "机器人基础",
+  "chars": 3403,
+  "date": null
+ },
+ "MHRUwhapjiRdKMkZLqqcbSDtnif": {
+  "page": "/embodied-ai/机器人基础/运动学 & 坐标变换",
+  "title": "运动学 & 坐标变换",
+  "chars": 4383,
+  "date": null
+ },
+ "NrVHwPOoTis41gkCbQ5cuAdpnTe": {
+  "page": "/embodied-ai/机器人基础/机器人控制",
+  "title": "机器人控制",
+  "chars": 3990,
+  "date": null
+ },
+ "ABG3wkGGXiuLU0kL1L7c9Z3znid": {
+  "page": "/embodied-ai/End2End 算法",
+  "title": "End2End 算法",
+  "chars": 273,
+  "date": null
+ },
+ "SWDCwfrHEiudmkkWNdqcERTBn4e": {
+  "page": "/embodied-ai/Sim2real",
+  "title": "Sim2real",
+  "chars": 1436,
+  "date": null
+ },
+ "OHrtwkpqSiToPwkDBTFcR4aInPE": {
+  "page": "/embodied-ai/BEV感知",
+  "title": "BEV感知",
+  "chars": 0,
+  "date": null
+ },
+ "UlxhwFxqoiIfFqkUbiQcGMvHnqb": {
+  "page": "/embodied-ai/VLA",
+  "title": "VLA",
+  "chars": 0,
+  "date": null
+ },
+ "AAHGwILSKibsZHkQyFCcsmLRnSV": {
+  "page": "/embodied-ai/VLA/Action Tokenization",
+  "title": "Action Tokenization",
+  "chars": 13923,
+  "date": null
+ },
+ "RO8Hw7KCUinM6IkfxXMcwAimnhY": {
+  "page": "/embodied-ai/VLA/Embodied VLM",
+  "title": "Embodied VLM",
+  "chars": 0,
+  "date": null
+ },
+ "SnlmwCBcUiwN5Ykqnmucw88HnUb": {
+  "page": "/embodied-ai/VLA/Embodied VLM/RynnBrain",
+  "title": "RynnBrain",
+  "chars": 1327,
+  "date": null
+ },
+ "UYm0w9joTiTdaxkfVtVc2Cr4nPf": {
+  "page": "/embodied-ai/VLA/VLA Model",
+  "title": "VLA Model",
+  "chars": 721,
+  "date": null
+ },
+ "MnUzwTQMHiCXSxkjKx7cpDuRnHf": {
+  "page": "/embodied-ai/VLA/VLA Model/Π系列",
+  "title": "Π系列",
+  "chars": 0,
+  "date": null
+ },
+ "NclbwcdOQijC2WkGO3ScGlAbnqv": {
+  "page": "/embodied-ai/VLA/VLA Model/Π系列/Pi_0",
+  "title": "Pi_0",
+  "chars": 4069,
+  "date": null
+ },
+ "WUKZwkGKYipkbck6CMqc8VllnKb": {
+  "page": "/embodied-ai/VLA/Evaluation",
+  "title": "Evaluation",
+  "chars": 6441,
+  "date": null
+ },
+ "TOlKw33MFiTIzFkICe0cmpohn7e": {
+  "page": "/embodied-ai/VLA/SFT4VLA",
+  "title": "SFT4VLA",
+  "chars": 0,
+  "date": null
+ },
+ "WMMswgzP7i5rqrkQVKZcKJoPnId": {
+  "page": "/embodied-ai/VLA/RL4VLA",
+  "title": "RL4VLA",
+  "chars": 0,
+  "date": null
+ },
+ "L5Oownk29iuppPkGbMwc0cAOnlc": {
+  "page": "/embodied-ai/Plan",
+  "title": "Plan",
+  "chars": 0,
+  "date": null
+ },
+ "B1VBw3K1MiFslgkAaA2cuOtlnHE": {
+  "page": "/embodied-ai/模仿学习",
+  "title": "模仿学习",
+  "chars": 0,
+  "date": null
+ },
+ "ZujPwRZEJiFKA4k2SsLcksQvnsi": {
+  "page": "/embodied-ai/模仿学习/Diffusion Policy",
+  "title": "Diffusion Policy",
+  "chars": 5408,
+  "date": null
+ },
+ "Vtnnw5HdMiGurPkkOSVcbpDznDb": {
+  "page": "/embodied-ai/模仿学习/ACT, action chunk transformer",
+  "title": "ACT, action chunk transformer",
+  "chars": 4219,
+  "date": null
+ },
+ "EzGdw4NDgiEpOck8O0RcPbzgnRe": {
+  "page": "/embodied-ai/模仿学习/Flow matching",
+  "title": "Flow matching",
+  "chars": 5187,
+  "date": null
+ },
+ "D5rgwGm8uiWEsZkCZjEc6kpyn4e": {
+  "page": "/embodied-ai/World Model",
+  "title": "World Model",
+  "chars": 0,
+  "date": null
+ },
+ "Xs46wWfqUiFJPzkgsOOcWKtanWg": {
+  "page": "/embodied-ai/Simulation",
+  "title": "Simulation",
+  "chars": 1416,
+  "date": null
+ },
+ "RfMkwXykCixz27k2CNjcBq7yn8c": {
+  "page": "/embodied-ai/Simulation/Libero",
+  "title": "Libero",
+  "chars": 1690,
+  "date": null
+ },
+ "JCOWwRCMiiCgE7kXbqfcAQILn8c": {
+  "page": "/embodied-ai/Simulation/RoboTwin 2.0",
+  "title": "RoboTwin 2.0",
+  "chars": 0,
+  "date": null
+ },
+ "FHqCwhWJSikIcpkKazLc2dtUnpc": {
+  "page": "/embodied-ai/Simulation/MuJoCo (Multi-Joint dynamics with Contact)",
+  "title": "MuJoCo (Multi-Joint dynamics with Contact)",
+  "chars": 0,
+  "date": null
+ },
+ "SXhJwcbhyiQL12kBIFAcHrQUnqc": {
+  "page": "/embodied-ai/Simulation/BEHAVIOR (基于 OmniGibson 仿真器)",
+  "title": "BEHAVIOR (基于 OmniGibson 仿真器)",
+  "chars": 0,
+  "date": null
+ },
+ "Og1Lwahu1iNZT4kK0LpctubFnuB": {
+  "page": "/embodied-ai/Simulation/Habitat (Habitat-Sim · Habitat-Lab)",
+  "title": "Habitat (Habitat-Sim / Habitat-Lab)",
+  "chars": 0,
+  "date": null
+ },
+ "DuWXw8SHEiiQhjkgnC5ckeB3nAN": {
+  "page": "/embodied-ai/Benchmark",
+  "title": "Benchmark",
+  "chars": 0,
+  "date": null
+ },
+ "RP4KwsHsMid5z5ksaZOcPp17nwc": {
+  "page": "/embodied-ai/Embodied Agent",
+  "title": "Embodied Agent",
+  "chars": 0,
+  "date": null
+ },
+ "ZKIXwfj2Fiso0akG4X0cOuQVnJb": {
+  "page": "/embodied-ai/Embodied Agent/Paper",
+  "title": "Paper",
+  "chars": 0,
+  "date": null
+ },
+ "FdFpwjZfticvyCkA3yocjDP2nUc": {
+  "page": "/world-model/World Model",
+  "title": "World Model",
+  "chars": 0,
+  "date": null
+ },
+ "KnQAwb83tiBuy0kQomkcBpJ0nVg": {
+  "page": "/infra",
+  "title": "AI Infra",
+  "chars": 0,
+  "date": null
+ },
+ "O4rIwgTGdi1pk3kt6gzc1Z6wnDg": {
+  "page": "/infra/硬件知识",
+  "title": "硬件知识",
+  "chars": 6432,
+  "date": null
+ },
+ "LXqOwhE4WisLTok6CJDcHAfinjf": {
+  "page": "/infra/CUDA",
+  "title": "CUDA",
+  "chars": 0,
+  "date": null
+ },
+ "Zsx7wlHv8itKyokC1Fkc0doxnfd": {
+  "page": "/infra/推理加速",
+  "title": "推理加速",
+  "chars": 0,
+  "date": null
+ },
+ "WWH2w7NSbiYhYUk4mJgcxDEsnFf": {
+  "page": "/infra/推理加速/Attention加速",
+  "title": "Attention加速",
+  "chars": 2492,
+  "date": null
+ },
+ "SXXTwV6X2i0AcokD9tjcqcTWn5f": {
+  "page": "/infra/推理加速/Flash Attention",
+  "title": "Flash Attention",
+  "chars": 1074,
+  "date": null
+ },
+ "PBA0wFxWcisw1oksuzecDkJhnDb": {
+  "page": "/infra/推理加速/Ollama",
+  "title": "Ollama",
+  "chars": 0,
+  "date": null
+ },
+ "PQjVwLNazinsOAkzmc0cXNGYnO5": {
+  "page": "/infra/推理加速/VLLM",
+  "title": "VLLM",
+  "chars": 2475,
+  "date": null
+ },
+ "AzaewgyTei3V2hkBdhUcbC88nDh": {
+  "page": "/infra/推理加速/Sglang",
+  "title": "Sglang",
+  "chars": 0,
+  "date": null
+ },
+ "GOrAwCx42i4FuXkVgtqcvw4qnDh": {
+  "page": "/infra/分布式训练",
+  "title": "分布式训练",
+  "chars": 2369,
+  "date": null
+ },
+ "O82DwHJjBiZ8O6k7ybHcq0JBneg": {
+  "page": "/infra/分布式训练/Torch 分布式",
+  "title": "Torch 分布式",
+  "chars": 21831,
+  "date": null
+ },
+ "RVbfwRoWZiwp6XkySiucr5npnUb": {
+  "page": "/infra/分布式训练/deepspeed",
+  "title": "deepspeed",
+  "chars": 506,
+  "date": null
+ },
+ "Vw1qw3dXiiYvWSkJjx8cuzu8nQd": {
+  "page": "/infra/分布式训练/accelerator",
+  "title": "accelerator",
+  "chars": 0,
+  "date": null
+ },
+ "UbBEwzySoiuRIqk6T4bcCEVCnlb": {
+  "page": "/tools",
+  "title": "AI Tool",
+  "chars": 0,
+  "date": null
+ },
+ "G42ww1YkAiIzGFkEwcIcJLvTn2q": {
+  "page": "/tools/HuggingFace",
+  "title": "HuggingFace",
+  "chars": 0,
+  "date": null
+ },
+ "Mlr7wfMuHiUZlMkx0IScUG5jnDh": {
+  "page": "/tools/HuggingFace/tokenizers",
+  "title": "tokenizers",
+  "chars": 2740,
+  "date": null
+ },
+ "Eiy4wYiASiLWaNkoE37c8y32nkw": {
+  "page": "/tools/HuggingFace/transfomer",
+  "title": "transfomer",
+  "chars": 3122,
+  "date": null
+ },
+ "JnKtwNfy1iy68akplHZcgDC9nLg": {
+  "page": "/tools/HuggingFace/trl",
+  "title": "trl",
+  "chars": 0,
+  "date": null
+ },
+ "F9Y7wNMJUivSvlk88Ehci03pnXf": {
+  "page": "/tools/HuggingFace/peft",
+  "title": "peft",
+  "chars": 0,
+  "date": null
+ },
+ "HT1XwsdJ6iQC8skDKXDc95Cvnkc": {
+  "page": "/tools/Dataset",
+  "title": "Dataset",
+  "chars": 0,
+  "date": null
+ },
+ "JCnnw69obiTm3qkJSw9cU025n0N": {
+  "page": "/tools/Dataset/Dataset",
+  "title": "Dataset",
+  "chars": 0,
+  "date": null
+ },
+ "PUgUwJMY8iPf35kp21xcSsA4nZd": {
+  "page": "/tools/Dataset/Pytorch dataset",
+  "title": "Pytorch dataset",
+  "chars": 0,
+  "date": null
+ },
+ "InNdw4ny8i1w6VkagJwcKsnNnhh": {
+  "page": "/tools/Dataset/TF dataset",
+  "title": "TF dataset",
+  "chars": 0,
+  "date": null
+ },
+ "Ot0SweY64iZCo3kzFiXcxGUunIg": {
+  "page": "/tools/Wandb",
+  "title": "Wandb",
+  "chars": 4501,
+  "date": null
+ },
+ "IxIIwXdvxivMUfkmhvtcEY5vnWc": {
+  "page": "/tools/ffmpeg",
+  "title": "ffmpeg",
+  "chars": 0,
+  "date": null
+ },
+ "PZqMwZPhWiM3AmkifExcs16jn8b": {
+  "page": "/tools/Torchsummary",
+  "title": "Torchsummary",
+  "chars": 0,
+  "date": null
+ },
+ "YlFywn925ih4gPk1z39caYurnAc": {
+  "page": "/code",
+  "title": "Code",
+  "chars": 0,
+  "date": null
+ },
+ "EfK4w44C9iQmfFksmTtc8zhNnSb": {
+  "page": "/code/深度学习项目模板",
+  "title": "深度学习项目模板",
+  "chars": 8681,
+  "date": null
+ },
+ "Bq9WwxvLniyE6GkJDnccFosanne": {
+  "page": "/code/Pytorch",
+  "title": "Pytorch",
+  "chars": 0,
+  "date": null
+ },
+ "XQtVwh7haipHXukwabKcWcnIn3f": {
+  "page": "/code/Pytorch/torch.nn.Module",
+  "title": "torch.nn.Module",
+  "chars": 624,
+  "date": null
+ },
+ "M5VYwBbWfikj9wkkpTtct0Wcntc": {
+  "page": "/code/Pytorch/torch.autograd.grad()",
+  "title": "torch.autograd.grad()",
+  "chars": 3267,
+  "date": null
+ },
+ "XvaDw7b62ifcHykUQ4Hcbmq0nxe": {
+  "page": "/code/Pytorch/torch.einsum()",
+  "title": "torch.einsum()",
+  "chars": 6039,
+  "date": null
+ },
+ "OoiZw0vAAigdcRk9sx5cfGbTnRd": {
+  "page": "/code/Pytorch/Torch 维度变换",
+  "title": "Torch 维度变换",
+  "chars": 835,
+  "date": null
+ },
+ "RjQSwqjm9iUKckkcc39cz2k6nle": {
+  "page": "/code/Pytorch/Pytorch中clone(),copy_(),detach(),.data的辨析与应用",
+  "title": "Pytorch中clone(),copy_(),detach(),.data的辨析与应用",
+  "chars": 0,
+  "date": null
+ },
+ "QH4HwjpiJiI0XOkJYGuc73Q0nih": {
+  "page": "/code/Python",
+  "title": "Python",
+  "chars": 3863,
+  "date": null
+ },
+ "RV7JwPVQoiHGeLkqaQDcUx0Tn9g": {
+  "page": "/code/Python/类",
+  "title": "类",
+  "chars": 0,
+  "date": null
+ },
+ "DpHxwkCJciU718kmZugch6y7nUc": {
+  "page": "/code/Python/调试",
+  "title": "调试",
+  "chars": 1591,
+  "date": null
+ },
+ "EXjMwjnEXi2jlrkdNd6cLZSJnCh": {
+  "page": "/code/Python/项目管理·python工程",
+  "title": "项目管理/python工程",
+  "chars": 0,
+  "date": null
+ },
+ "F2ZKwb3tgiLJu7k6oGpcxGWYn3b": {
+  "page": "/code/Python/项目管理·python工程/包管理",
+  "title": "包管理",
+  "chars": 3143,
+  "date": null
+ },
+ "NQ60wZumXijKcmk8YRDcBi2wnBf": {
+  "page": "/code/Python/项目管理·python工程/变量管理",
+  "title": "变量管理",
+  "chars": 461,
+  "date": null
+ },
+ "MdynwhnY9iebYik9mlfccL7Tnvd": {
+  "page": "/code/Python/项目管理·python工程/项目管理",
+  "title": "项目管理",
+  "chars": 6379,
+  "date": null
+ },
+ "QqV1wJpuaiqiIzkZ0TacVoodnIe": {
+  "page": "/code/Python/进程，线程，协程",
+  "title": "进程，线程，协程",
+  "chars": 7169,
+  "date": null
+ },
+ "MJGwwBDU2i2uljki5pucovlKnmh": {
+  "page": "/code/Numpy",
+  "title": "Numpy",
+  "chars": 0,
+  "date": null
+ },
+ "Nk0UwvAitiT43dktCrjcbfQYnXe": {
+  "page": "/code/C++",
+  "title": "C++",
+  "chars": 375,
+  "date": null
+ },
+ "X0a7wrcMMiZEm2k3YJtc458nnVe": {
+  "page": "/code/C++/项目管理",
+  "title": "项目管理",
+  "chars": 3483,
+  "date": null
+ },
+ "Ahh7w3EaKi2uGckHo4fcQGJGnIc": {
+  "page": "/data-formats",
+  "title": "数据存储",
+  "chars": 0,
+  "date": null
+ },
+ "TkOywhKUxiiD8wkxPVjcj9Y0nnh": {
+  "page": "/data-formats/HDF5",
+  "title": "HDF5",
+  "chars": 1734,
+  "date": null
+ },
+ "AoPJwMhVTi3CxRkDKMJcePQVnrP": {
+  "page": "/data-formats/json&jsonl",
+  "title": "json&jsonl",
+  "chars": 0,
+  "date": null
+ },
+ "NfGswfryWiDL03keWvxc8biYnnb": {
+  "page": "/data-formats/.npy",
+  "title": ".npy",
+  "chars": 0,
+  "date": null
+ },
+ "E8CIw8I7YiB46lkV2VRcFHlqnWe": {
+  "page": "/data-formats/.yml",
+  "title": ".yml",
+  "chars": 0,
+  "date": null
+ },
+ "Xywyw5WIdi20lqkJnIjcmAK2niU": {
+  "page": "/data-formats/pickle(.pkl)",
+  "title": "pickle(.pkl)",
+  "chars": 1675,
+  "date": null
+ },
+ "LG0wwzWEYiqQnlkXr5wcYnmfnyc": {
+  "page": "/training",
+  "title": "训练",
+  "chars": 1060,
+  "date": null
+ },
+ "Zj1SwvEe4ivGMFkAaXicu9CMnRd": {
+  "page": "/training/SFT",
+  "title": "SFT",
+  "chars": 1733,
+  "date": null
+ },
+ "ZA9BwakTpi5cc1kIgBecyjODnSg": {
+  "page": "/training/RL",
+  "title": "RL",
+  "chars": 0,
+  "date": null
+ },
+ "Q5hHwklxLiiVhqkvOeicSY38nPd": {
+  "page": "/ensembles/Ensembles",
+  "title": "Ensembles",
+  "chars": 2878,
+  "date": null
+ },
+ "DWMBwPcdLiFOw0k2mfucikrPnqk": {
+  "page": "/uncertainty/Uncertainty",
+  "title": "Uncertainty",
+  "chars": 2802,
+  "date": null
+ },
+ "Y3kKwPqmmikZYQknNaqch5PFnCS": {
+  "page": "/optimizer-scheduler/Optimizer&scheduler",
+  "title": "Optimizer&scheduler",
+  "chars": 95,
+  "date": null
+ },
+ "Q80ewnX8himQL9kTOz1c1M9Pn6Y": {
+  "page": "/misc/其他笔记文件",
+  "title": "其他笔记文件",
+  "chars": 0,
+  "date": null
+ },
+ "NCo9wVTZMicgAekh19QcpOyHnCe": {
+  "page": "/projects",
+  "title": "My Project",
+  "chars": 0,
+  "date": null
+ },
+ "IIBBwvxCtidbl8k4okhcmGnfnye": {
+  "page": "/projects/SimulationClaw",
+  "title": "SimulationClaw",
+  "chars": 0,
+  "date": null
+ },
+ "AUbLwcHkcimja0kZvPycJzqmnYH": {
+  "page": "/continual-learning-2",
+  "title": "持续学习",
+  "chars": 0,
+  "date": null
+ },
+ "NTLXwhEusiuQiek3vbAccrMFnPL": {
+  "page": "/continual-learning-2/Simple Recipe Works Vision-Language-Action Models ",
+  "title": "Simple Recipe Works: Vision-Language-Action Models are Natural Continual Learners with Reinforcement Learning",
+  "chars": 0,
+  "date": null
+ }
+}

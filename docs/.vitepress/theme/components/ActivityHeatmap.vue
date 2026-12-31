@@ -111,8 +111,8 @@ const recentDocs = computed(() => (activity.docs || []).slice(0, 5))
 
     <h2 class="list-title">最近更新</h2>
     <ul class="doc-list">
-      <li v-for="d in recentDocs" :key="d.token">
-        <a :href="`/ai-knowledge/${d.token}.html`">{{ d.title }}</a>
+      <li v-for="d in recentDocs" :key="d.path">
+        <a :href="`/ai-knowledge/${d.path}.html`">{{ d.title }}</a>
         <span class="meta">{{ d.date }}</span>
         <span v-if="d.chars" class="meta">{{ d.chars.toLocaleString() }} 字</span>
       </li>

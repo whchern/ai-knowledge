@@ -11,31 +11,31 @@ hero:
       link: /map
     - theme: alt
       text: "LLM 与 Attention"
-      link: /OiwWwKIhgi3aH2kRHqBc6VFynvb
+      link: /nlp
 
 features:
   - icon: "∑"
     title: "AI 数学"
     details: "线性代数、概率统计、因果推断、信息论、最优化"
-    link: /OxDUwNB3JiKkqyk3SM1cSom5nye
+    link: /math
   - icon: "🧠"
     title: "NLP / LLM"
     details: "Attention、位置编码、Tokenizer、Scaling Laws、RLHF、推理生成"
-    link: /OiwWwKIhgi3aH2kRHqBc6VFynvb
+    link: /nlp
   - icon: "👁"
     title: "CV / MultiModal"
     details: "Vision Transformer、分割、CLIP、BLIP、LLaVA、InternVL、Qwen-VL"
-    link: /IwWOwJoQuiZeLokQc4jch3mHnAe
+    link: /multimodal
   - icon: "🤖"
     title: "Agent / Embodied AI"
     details: "Agent 框架、MCP、VLA、模仿学习、Sim2Real、ROS 2"
-    link: /OVoBwhYnEiDfyEkfwbZcietsnkf
+    link: /agent
   - icon: "🎛"
     title: "RL / 训练"
     details: "MDP、策略梯度、SFT、LoRA、分布式训练、DeepSpeed"
-    link: /MpepwVh7Zi76W5kiGO9cZayInGc
+    link: /rl
   - icon: "🛠"
     title: "AI Infra / 工程"
     details: "GPU 硬件、FlashAttention、vLLM、PyTorch、Python 工程实践"
-    link: /KnQAwb83tiBuy0kQomkcBpJ0nVg
+    link: /infra
 ---

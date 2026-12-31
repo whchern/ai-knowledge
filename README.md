@@ -3,44 +3,55 @@
 个人 AI 知识库站点（VitePress），从飞书知识库迁移而来。
 
 - 站点地址（推送后）：`https://<你的GitHub用户名>.github.io/ai-knowledge/`
-- 内容源：飞书知识库快照（`ai-knowledge/_meta/snapshots/`，54 万字）
+- 内容已转入本仓库维护，飞书仅作历史存档（快照在 `ai-knowledge/_meta/snapshots/`）
 
 ## 目录结构
 
 ```
 ai-knowledge-site/
 ├── docs/
-│   ├── .vitepress/config.mts   # 站点配置（搜索/公式/Mermaid/base）
-│   ├── .vitepress/generated/   # 转换脚本生成的 sidebar 等产物
-│   ├── index.md                # 首页
-│   ├── map.md                  # 全站地图（生成）
-│   └── <token>.md              # 每个飞书节点一个页面（token 为稳定标识）
-├── scripts/build_content.py    # 快照 → 站点内容 转换脚本
-└── .github/workflows/deploy.yml
+│   ├── .vitepress/          # 站点配置（config.mts）+ 自定义主题（theme/）+ 动态侧边栏（sidebar.mts）
+│   ├── assets/              # 全部图片（380 张）
+│   ├── math/ nlp/ cv/ ...   # 28 个主题域目录（沿用原飞书知识库层级）
+│   ├── notes/               # 自由笔记区
+│   ├── index.md             # 首页（含更新热力图）
+│   └── map.md               # 全站地图
+├── scripts/                 # 迁移/数据脚本（build_content.py 为历史迁移脚本，日常不用）
+└── .github/workflows/deploy.yml   # push 自动部署
 ```
+
+## 如何新增 / 修改文档
+
+**两步完成**：把 `.md` 文件放进对应主题目录（或 `notes/`），顶部写上标题：
+
+```markdown
+---
+title: 你的文档标题
+---
+
+正文……
+```
+
+- **侧边栏自动出现**新文档（扫描目录动态生成，无需注册）
+- **文件名 = URL**：`docs/nlp/位置编码.md` → `/nlp/位置编码.html`
+- 目录里放 `index.md` 可作为该分组的介绍页
+- frontmatter 加 `order: 数字` 可控制排序（越小越靠前）
+- 图片放 `docs/assets/`，引用 `![说明](/assets/图片名.png)`
+- Markdown 里可直接内嵌 Vue 组件做动态可视化
+
+详细说明见站内「我的笔记 → 如何新增文档」。
 
 ## 常用命令
 
 ```bash
-# 重新生成内容（飞书快照更新后执行）
-python3 scripts/build_content.py
-
-# 本地开发预览
-npm run dev
-
-# 构建生产版本
-npm run build
+npm run dev           # 本地实时预览
+npm run build         # 构建验证（同时刷新热力图数据）
+npm run gen:activity  # 单独刷新更新热力图数据
+git add -A && git commit -m "更新内容" && git push   # 发布上线
 ```
 
-## 写新内容
-
-直接在 `docs/` 下新建 `.md` 文件即可。要加动态可视化，可以在 Markdown 里内嵌 Vue 组件：
-
-```md
-<MyChart :data="[1, 2, 3]" />
-```
-
-组件放在 `docs/.vitepress/theme/` 下（需配 `theme/index.ts` 注册）。
+- 每篇文档的「最后更新」日期来自 **git 提交时间**
+- 首页热力图 = 飞书历史编辑记录 + git 提交记录的合并
 
 ## 部署
 

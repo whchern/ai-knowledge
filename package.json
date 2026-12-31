@@ -4,8 +4,9 @@
   "type": "module",
   "scripts": {
     "dev": "vitepress dev docs",
-    "build": "vitepress build docs",
-    "preview": "vitepress preview docs"
+    "build": "node scripts/gen_activity.mjs && vitepress build docs",
+    "preview": "vitepress preview docs",
+    "gen:activity": "node scripts/gen_activity.mjs"
   },
   "devDependencies": {
     "markdown-it-mathjax3": "^4.3.2",

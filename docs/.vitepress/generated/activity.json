@@ -1,1620 +1,189 @@
 {
- "generatedAt": "2026-12-30",
+ "generatedAt": "2026-12-31",
+ "days": {
+  "2026-12-31": 388
+ },
  "docs": [
   {
-   "token": "GLo4w82dDi9BMckKLiWcJUmlnUd",
-   "title": "机器人基础",
-   "date": "2026-10-31",
-   "chars": 3403
-  },
-  {
-   "token": "MHRUwhapjiRdKMkZLqqcbSDtnif",
-   "title": "运动学 & 坐标变换",
-   "date": "2026-10-31",
-   "chars": 4383
-  },
-  {
-   "token": "NrVHwPOoTis41gkCbQ5cuAdpnTe",
-   "title": "机器人控制",
-   "date": "2026-10-31",
-   "chars": 3990
-  },
-  {
-   "token": "MpepwVh7Zi76W5kiGO9cZayInGc",
-   "title": "Reinforcement Learning",
-   "date": "2026-10-18",
-   "chars": 3032
-  },
-  {
-   "token": "W0DywEJyoi6m5SkqIiacnSfAnze",
-   "title": "Loss function",
-   "date": "2026-10-14",
-   "chars": 2874
-  },
-  {
-   "token": "MVwtw0v3sifQBpkhiEjc0E9Rn0n",
-   "title": "马尔可夫决策过程（MDP）",
-   "date": "2026-10-14",
-   "chars": 5743
-  },
-  {
-   "token": "RP4KwsHsMid5z5ksaZOcPp17nwc",
-   "title": "Embodied Agent",
-   "date": "2026-09-15",
-   "chars": 0
-  },
-  {
-   "token": "ZKIXwfj2Fiso0akG4X0cOuQVnJb",
-   "title": "Paper",
-   "date": "2026-09-15",
-   "chars": 0
-  },
-  {
-   "token": "UlxhwFxqoiIfFqkUbiQcGMvHnqb",
-   "title": "VLA",
-   "date": "2026-09-12",
-   "chars": 0
-  },
-  {
-   "token": "UYm0w9joTiTdaxkfVtVc2Cr4nPf",
-   "title": "VLA Model",
-   "date": "2026-09-12",
-   "chars": 721
-  },
-  {
-   "token": "TkwawUmWEimTjakh9l5clrw8nXg",
-   "title": "Activate Funtion",
-   "date": "2026-05-21",
-   "chars": 8224
-  },
-  {
-   "token": "ZujPwRZEJiFKA4k2SsLcksQvnsi",
-   "title": "Diffusion Policy",
-   "date": "2026-05-21",
-   "chars": 5408
-  },
-  {
-   "token": "Vtnnw5HdMiGurPkkOSVcbpDznDb",
-   "title": "ACT, action chunk transformer",
-   "date": "2026-05-21",
-   "chars": 4219
-  },
-  {
-   "token": "SWDCwfrHEiudmkkWNdqcERTBn4e",
-   "title": "Sim2real",
-   "date": "2026-05-17",
-   "chars": 1436
-  },
-  {
-   "token": "NclbwcdOQijC2WkGO3ScGlAbnqv",
-   "title": "Pi_0",
-   "date": "2026-04-23",
-   "chars": 4069
-  },
-  {
-   "token": "EzGdw4NDgiEpOck8O0RcPbzgnRe",
-   "title": "Flow matching",
-   "date": "2026-04-23",
-   "chars": 5187
-  },
-  {
-   "token": "Zj1SwvEe4ivGMFkAaXicu9CMnRd",
-   "title": "SFT",
-   "date": "2026-04-19",
-   "chars": 1733
-  },
-  {
-   "token": "TOlKw33MFiTIzFkICe0cmpohn7e",
-   "title": "SFT4VLA",
-   "date": "2026-04-18",
-   "chars": 0
-  },
-  {
-   "token": "ZA9BwakTpi5cc1kIgBecyjODnSg",
-   "title": "RL",
-   "date": "2026-04-18",
-   "chars": 0
-  },
-  {
-   "token": "F05iwksaZicBP1kSgbSc1Kwrnog",
-   "title": "SFT",
-   "date": "2026-04-17",
-   "chars": 0
-  },
-  {
-   "token": "PQjVwLNazinsOAkzmc0cXNGYnO5",
-   "title": "VLLM",
-   "date": "2026-04-14",
-   "chars": 2475
-  },
-  {
-   "token": "OiwWwKIhgi3aH2kRHqBc6VFynvb",
-   "title": "Natural Language Processing",
-   "date": "2026-04-10",
-   "chars": 4108
-  },
-  {
-   "token": "VtJOwo3DTiaJd6kdaoJcG5JhnSb",
-   "title": "Deep Dive LLM & VLM",
-   "date": "2026-04-10",
-   "chars": 0
-  },
-  {
-   "token": "TdldwI4L9iGVALkQgescnuEinfb",
-   "title": "Open Source",
-   "date": "2026-04-10",
-   "chars": 0
-  },
-  {
-   "token": "KZALw5Rl1iNOQPkLRtCc7CmMn5c",
-   "title": "Intern",
-   "date": "2026-04-10",
-   "chars": 0
-  },
-  {
-   "token": "B56UwXzI4iq8DtkIvKpcGgMZn0b",
-   "title": "GLM",
-   "date": "2026-04-10",
-   "chars": 0
-  },
-  {
-   "token": "FWBIwbygIiYga3kaNYFcge9hnbc",
-   "title": "KIMI",
-   "date": "2026-04-10",
-   "chars": 0
-  },
-  {
-   "token": "CegowTvZbiIpsMkNLGocYmUmnNb",
-   "title": "MiniMax",
-   "date": "2026-04-10",
-   "chars": 0
-  },
-  {
-   "token": "HPtowpcwmiMbLKkZOB3cZ6XYnRh",
-   "title": "Mistral",
-   "date": "2026-04-10",
-   "chars": 0
-  },
-  {
-   "token": "KSijwmK7dilsyokV3glcubwNnOe",
-   "title": "API",
-   "date": "2026-04-10",
-   "chars": 0
-  },
-  {
-   "token": "MQgswY9LlibTJOk6aFhcgn8Rnwc",
-   "title": "GPT",
-   "date": "2026-04-10",
-   "chars": 0
-  },
-  {
-   "token": "QAYzwAwJ2iwtjRkmaD2cZkqonxh",
-   "title": "Gemini",
-   "date": "2026-04-10",
-   "chars": 0
-  },
-  {
-   "token": "CNaCwNJBziUn2hkVBj5cvGd1n7g",
-   "title": "FastMCP",
-   "date": "2026-04-01",
-   "chars": 0
-  },
-  {
-   "token": "GWlJwqhQyi3cHikJSOOc2RULnHg",
-   "title": "RL4LLM",
-   "date": "2026-03-31",
-   "chars": 38073
-  },
-  {
-   "token": "G53GwhbVyiwvyVkXMg2cE0sGnPe",
-   "title": "RL4X",
-   "date": "2026-03-31",
-   "chars": 1050
-  },
-  {
-   "token": "Sr6qwiOEziFvFQkMpivciEecnbc",
-   "title": "VAE, Variational AutoEncoder",
-   "date": "2026-03-31",
-   "chars": 5719
-  },
-  {
-   "token": "ScENwg0OEiWwqBkvZQscHAYhntf",
-   "title": "Flow Matching",
-   "date": "2026-03-31",
-   "chars": 0
-  },
-  {
-   "token": "MnUzwTQMHiCXSxkjKx7cpDuRnHf",
-   "title": "Π系列",
-   "date": "2026-03-31",
-   "chars": 0
-  },
-  {
-   "token": "WMMswgzP7i5rqrkQVKZcKJoPnId",
-   "title": "RL4VLA",
-   "date": "2026-03-31",
-   "chars": 0
-  },
-  {
-   "token": "TWLuwJFu8ixlZhkf6o5cVNe6n2c",
-   "title": "QwenVL",
-   "date": "2026-03-24",
-   "chars": 6161
-  },
-  {
-   "token": "PkqcwhX5xiyMRYkxXzLc1xfenRd",
-   "title": "LLM 疑难杂症",
-   "date": "2026-03-20",
-   "chars": 9956
-  },
-  {
-   "token": "OYFwwer3wiYPlokPuwYce10WnUf",
-   "title": "CL/LL",
-   "date": "2026-03-20",
-   "chars": 4249
-  },
-  {
-   "token": "L5Oownk29iuppPkGbMwc0cAOnlc",
-   "title": "Plan",
-   "date": "2026-03-20",
-   "chars": 0
-  },
-  {
-   "token": "FHqCwhWJSikIcpkKazLc2dtUnpc",
-   "title": "MuJoCo (Multi-Joint dynamics with Contact)",
-   "date": "2026-03-20",
-   "chars": 0
-  },
-  {
-   "token": "SXhJwcbhyiQL12kBIFAcHrQUnqc",
-   "title": "BEHAVIOR (基于 OmniGibson 仿真器)",
-   "date": "2026-03-20",
-   "chars": 0
-  },
-  {
-   "token": "Og1Lwahu1iNZT4kK0LpctubFnuB",
-   "title": "Habitat (Habitat-Sim / Habitat-Lab)",
-   "date": "2026-03-20",
-   "chars": 0
-  },
-  {
-   "token": "Ad8twUrEmiadWYksVv0cnRRfn5b",
-   "title": "Training Strategy",
-   "date": "2026-03-19",
-   "chars": 3177
-  },
-  {
-   "token": "IT7PwCdMGir95hkEp6ucd22Wnah",
-   "title": "RiCL",
-   "date": "2026-03-19",
-   "chars": 2617
-  },
-  {
-   "token": "NkQpwUHYai43vFkfhG9cblkGnOf",
-   "title": "A Survey of Continual Reinforcement Learning",
-   "date": "2026-03-19",
-   "chars": 3234
-  },
-  {
-   "token": "HSNqwVlUXibZG3k79tPcKXCtnSg",
-   "title": "CPPO",
-   "date": "2026-03-19",
-   "chars": 0
-  },
-  {
-   "token": "ABrrwZgEMi4FvCkfdqQcz2gpn10",
-   "title": "Policy Gradient",
-   "date": "2026-03-18",
-   "chars": 5581
-  },
-  {
-   "token": "Bb0WwnkgiisY1GklXNmck4QYn47",
-   "title": "RLVR",
-   "date": "2026-03-18",
-   "chars": 0
-  },
-  {
-   "token": "SnlmwCBcUiwN5Ykqnmucw88HnUb",
-   "title": "RynnBrain",
-   "date": "2026-03-18",
-   "chars": 1327
-  },
-  {
-   "token": "CIVbwTw2gi8O2rkRcJ6c5rwdnnc",
-   "title": "Training Data",
-   "date": "2026-03-17",
-   "chars": 0
-  },
-  {
-   "token": "Dz6Xw1AfKiVzRGkRyQ5cwGG9ngm",
-   "title": "LLM Context Windows",
-   "date": "2026-03-17",
-   "chars": 1488
-  },
-  {
-   "token": "FGwPwXBqpiOvIOkQAmKczrTAnld",
-   "title": "Pydantic AI",
-   "date": "2026-03-17",
-   "chars": 0
-  },
-  {
-   "token": "RO8Hw7KCUinM6IkfxXMcwAimnhY",
-   "title": "Embodied VLM",
-   "date": "2026-03-17",
-   "chars": 0
-  },
-  {
-   "token": "AUbLwcHkcimja0kZvPycJzqmnYH",
-   "title": "持续学习",
-   "date": "2026-03-17",
-   "chars": 0
-  },
-  {
-   "token": "NTLXwhEusiuQiek3vbAccrMFnPL",
-   "title": "Simple Recipe Works: Vision-Language-Action Models are Natural Continual Learners with Reinforcement Learning",
-   "date": "2026-03-17",
-   "chars": 0
-  },
-  {
-   "token": "ZD36wr23qiySXakADowcgyzan0g",
-   "title": "DLP, Deep Latent Particle",
-   "date": "2026-03-16",
-   "chars": 3918
-  },
-  {
-   "token": "RVEKwM0mAiPWo5kG1T9clalNnh5",
-   "title": "OpenCode",
-   "date": "2026-03-15",
-   "chars": 0
-  },
-  {
-   "token": "WaunwOcBDiUGNkkphxhcEhQUnjd",
-   "title": "oh-my-opencode",
-   "date": "2026-03-15",
-   "chars": 0
-  },
-  {
-   "token": "SYAQweWltigdjikQlr7cMrGnnPE",
-   "title": "opencode-dcp",
-   "date": "2026-03-15",
-   "chars": 0
-  },
-  {
-   "token": "VG2ewpAx7iyrr1kMgvqcXIlLnch",
-   "title": "LangGraph",
-   "date": "2026-03-14",
-   "chars": 1571
-  },
-  {
-   "token": "NSVHwaMYGi2QHPk0VW4cVCLinog",
-   "title": "Langchain",
-   "date": "2026-03-14",
-   "chars": 0
-  },
-  {
-   "token": "NCo9wVTZMicgAekh19QcpOyHnCe",
-   "title": "My Project",
-   "date": "2026-03-13",
-   "chars": 0
-  },
-  {
-   "token": "IIBBwvxCtidbl8k4okhcmGnfnye",
-   "title": "SimulationClaw",
-   "date": "2026-03-13",
-   "chars": 0
-  },
-  {
-   "token": "KRFOwNYXxikj4qkKrOOc9ZBInen",
-   "title": "概率论/数理统计",
-   "date": "2026-03-11",
-   "chars": 4593
-  },
-  {
-   "token": "Ut9Bw7VFii737NkFeg2caEX1nKV",
-   "title": "Agent Paradigm",
-   "date": "2026-03-08",
-   "chars": 4803
-  },
-  {
-   "token": "NBbmw0lXRi3JKYk92e7cwLK7nnu",
-   "title": "Agent框架开发",
-   "date": "2026-03-08",
-   "chars": 1674
-  },
-  {
-   "token": "AcfGwmqRDifyjrkbDtRcm6xpnnb",
-   "title": "AutoGen",
-   "date": "2026-03-08",
-   "chars": 14053
-  },
-  {
-   "token": "EhCBwYlPliyPSakrjBJcqf2FnGe",
-   "title": "AgentScope",
-   "date": "2026-03-08",
-   "chars": 2682
-  },
-  {
-   "token": "C3mnwXeHtixiPukkKuOcpIwen1K",
-   "title": "Qwen-Agent",
-   "date": "2026-03-08",
-   "chars": 13821
-  },
-  {
-   "token": "OVoBwhYnEiDfyEkfwbZcietsnkf",
-   "title": "Agent",
-   "date": "2026-03-06",
-   "chars": 665
-  },
-  {
-   "token": "D07XwzZ0VirKp5kaxafceARjnLd",
-   "title": "Perception",
-   "date": "2026-03-06",
-   "chars": 0
-  },
-  {
-   "token": "GNkXwScVTi83EBksHX4c1OnPnpf",
-   "title": "Tool",
-   "date": "2026-03-06",
-   "chars": 207
-  },
-  {
-   "token": "ANu4wpViciYnHFkHAFBcR7Bvn4b",
-   "title": "Function calling",
-   "date": "2026-03-06",
-   "chars": 0
-  },
-  {
-   "token": "Vx8IwmoFcigZL4k7FiMc1RtfnGe",
-   "title": "Memory",
-   "date": "2026-03-06",
-   "chars": 0
-  },
-  {
-   "token": "BAdswmHVGiKja4k8OdjczO66nAb",
-   "title": "实践",
-   "date": "2026-03-06",
-   "chars": 0
-  },
-  {
-   "token": "UAU7wRO9QiB3jNkwYWUcnsObnbg",
-   "title": "Old School Model",
-   "date": "2026-03-05",
-   "chars": 468
-  },
-  {
-   "token": "ME0xwUPL1iaCgZk8e0hccNhinTc",
-   "title": "Scaling Laws",
-   "date": "2026-03-05",
-   "chars": 5983
-  },
-  {
-   "token": "Zsx7wlHv8itKyokC1Fkc0doxnfd",
-   "title": "推理加速",
-   "date": "2026-03-05",
-   "chars": 0
-  },
-  {
-   "token": "GXd5w42BpixDJGkUQ5gcLuPPn4A",
-   "title": "评估指标",
-   "date": "2026-03-04",
-   "chars": 738
-  },
-  {
-   "token": "MmGcwMVLJiwvOPkV8RbccHWHn0d",
-   "title": "LSH",
-   "date": "2026-03-04",
-   "chars": 6499
-  },
-  {
-   "token": "OHDawokrDigiiqk8yRXc0H9xnwh",
-   "title": "Tokenizer",
-   "date": "2026-03-02",
-   "chars": 6162
-  },
-  {
-   "token": "NfVkwLWYniWyqgkA83lchVI4nFa",
-   "title": "LLM",
-   "date": "2026-03-02",
-   "chars": 2737
-  },
-  {
-   "token": "Ycs8wGkgZiPjKbkaNsCcJRRgnbd",
-   "title": "Chain-of-Thought, CoT",
-   "date": "2026-03-02",
-   "chars": 7367
-  },
-  {
-   "token": "S3qcw34Mqim2yvka7gOcIJMInMf",
-   "title": "PEFT",
-   "date": "2026-03-01",
-   "chars": 556
-  },
-  {
-   "token": "KqrawPdsDi4Zofkv0XdcNAsSnIh",
-   "title": "Prompt Tuning & Prefix Tuning",
-   "date": "2026-03-01",
-   "chars": 681
-  },
-  {
-   "token": "IU3GwfC7sipoB2kHEkHcQQMqntg",
-   "title": "Channel",
-   "date": "2026-03-01",
-   "chars": 0
-  },
-  {
-   "token": "UYh4w6j1KiJkSRkxHilcvYVFnZc",
-   "title": "Workflow",
-   "date": "2026-03-01",
-   "chars": 0
-  },
-  {
-   "token": "HZILwSv7CipEnck0Bixc1HqSnqh",
-   "title": "Beam Search",
-   "date": "2026-02-28",
-   "chars": 11300
-  },
-  {
-   "token": "MEtWwyYRBit1Adku4lkcsEIrnle",
-   "title": "MultiAgent",
-   "date": "2026-02-28",
-   "chars": 0
-  },
-  {
-   "token": "DFBNwy7vciwlNEkXikecDPzRnNe",
-   "title": "上下文工程",
-   "date": "2026-02-27",
-   "chars": 0
-  },
-  {
-   "token": "LHXzwoM09iIK51kI6HBcnl0xnFc",
-   "title": "Prompt Engineering",
-   "date": "2026-02-27",
-   "chars": 1286
-  },
-  {
-   "token": "Gutww6Upyi9yPKk0j1lcicqbnde",
-   "title": "Attention",
-   "date": "2026-02-26",
-   "chars": 28383
-  },
-  {
-   "token": "AVzEwfvBcixuzMk6z70cONmAnwc",
-   "title": "模型参数",
-   "date": "2026-02-26",
-   "chars": 3829
-  },
-  {
-   "token": "ACc1wt2mGipIkrkdQTMcSPzxnme",
-   "title": "Evaluation",
-   "date": "2026-02-26",
-   "chars": 2229
-  },
-  {
-   "token": "TIsDwvIQ6iUsnbkrNT6cddhfn9f",
-   "title": "Skills",
-   "date": "2026-02-25",
-   "chars": 0
-  },
-  {
-   "token": "Yy0TwzhXxiZuR1ktCbEcWpz3n2e",
-   "title": "线性代数",
-   "date": "2026-02-23",
-   "chars": 14905
-  },
-  {
-   "token": "PHiWw9RuVi5zL3kGlITcKrYfnWf",
-   "title": "数值分析",
-   "date": "2026-02-23",
-   "chars": 0
-  },
-  {
-   "token": "WEeowOl6dinQAqkBcaecslBBnp3",
-   "title": "卷积网络系列",
-   "date": "2026-02-23",
-   "chars": 0
-  },
-  {
-   "token": "XvaDw7b62ifcHykUQ4Hcbmq0nxe",
-   "title": "torch.einsum()",
-   "date": "2026-02-23",
-   "chars": 6039
-  },
-  {
-   "token": "RLRlwzL3DiWHXokTQfDccUobnEC",
-   "title": "LLM训练成本",
-   "date": "2026-02-18",
-   "chars": 1859
-  },
-  {
-   "token": "OlQbwZNCAiwkzWkAP58cZ08hn2b",
-   "title": "分析",
-   "date": "2026-02-07",
-   "chars": 1106
-  },
-  {
-   "token": "RD2swnohYi7jyVkv2iCcu8F3nKg",
-   "title": "熵",
-   "date": "2026-01-29",
-   "chars": 6970
-  },
-  {
-   "token": "GX14wUL6TimaRlk34f8cSHDknts",
-   "title": "因果推断",
-   "date": "2026-01-22",
-   "chars": 3984
-  },
-  {
-   "token": "IipNw1dhiiC43qke9RPcGibonvg",
-   "title": "Diffusion Model",
-   "date": "2026-01-20",
-   "chars": 609
-  },
-  {
-   "token": "O82DwHJjBiZ8O6k7ybHcq0JBneg",
-   "title": "Torch 分布式",
-   "date": "2025-12-29",
-   "chars": 21831
-  },
-  {
-   "token": "BCkJwgjR6iHZcpkO3WEcFpnCnec",
-   "title": "Computer Vision",
-   "date": "2025-12-21",
-   "chars": 0
-  },
-  {
-   "token": "EqJwwg6EaixmehkmTXvc3IZOnCf",
-   "title": "数据",
-   "date": "2025-12-21",
-   "chars": 303
-  },
-  {
-   "token": "Q8zSwvBwUioGUnk4Yybc6ZMlnng",
-   "title": "注意力机制系列",
-   "date": "2025-12-21",
-   "chars": 0
-  },
-  {
-   "token": "K2ZZwBug0iuMKEkQT8cctbaAndb",
-   "title": "Swin-Transformer",
-   "date": "2025-12-21",
-   "chars": 0
-  },
-  {
-   "token": "MfxlwYbIOiERv1k103fcX29inmh",
-   "title": "DDPM",
-   "date": "2025-12-17",
-   "chars": 8996
-  },
-  {
-   "token": "XaGYwNyKGicYd6kz2sDcZYNzn2e",
-   "title": "Score-based",
-   "date": "2025-12-17",
-   "chars": 0
-  },
-  {
-   "token": "Q5WGwuReCi8VD5k5uQqcQ9nYnae",
-   "title": "DIT",
-   "date": "2025-12-17",
-   "chars": 0
-  },
-  {
-   "token": "F2ZKwb3tgiLJu7k6oGpcxGWYn3b",
-   "title": "包管理",
-   "date": "2025-12-14",
-   "chars": 3143
-  },
-  {
-   "token": "YlFywn925ih4gPk1z39caYurnAc",
-   "title": "Code",
-   "date": "2025-12-09",
-   "chars": 0
-  },
-  {
-   "token": "QH4HwjpiJiI0XOkJYGuc73Q0nih",
-   "title": "Python",
-   "date": "2025-12-09",
-   "chars": 3863
-  },
-  {
-   "token": "RV7JwPVQoiHGeLkqaQDcUx0Tn9g",
-   "title": "类",
-   "date": "2025-12-09",
-   "chars": 0
-  },
-  {
-   "token": "DpHxwkCJciU718kmZugch6y7nUc",
-   "title": "调试",
-   "date": "2025-12-09",
-   "chars": 1591
-  },
-  {
-   "token": "EXjMwjnEXi2jlrkdNd6cLZSJnCh",
-   "title": "项目管理/python工程",
-   "date": "2025-12-09",
-   "chars": 0
-  },
-  {
-   "token": "NQ60wZumXijKcmk8YRDcBi2wnBf",
-   "title": "变量管理",
-   "date": "2025-12-09",
-   "chars": 461
-  },
-  {
-   "token": "MdynwhnY9iebYik9mlfccL7Tnvd",
-   "title": "项目管理",
-   "date": "2025-12-09",
-   "chars": 6379
-  },
-  {
-   "token": "QqV1wJpuaiqiIzkZ0TacVoodnIe",
-   "title": "进程，线程，协程",
-   "date": "2025-12-09",
-   "chars": 7169
-  },
-  {
-   "token": "AJiHwjf0uisbUykHYTzcPkTqnKe",
-   "title": "训练范式",
-   "date": "2025-12-08",
-   "chars": 156
-  },
-  {
-   "token": "LpMSwKjl9ipZSCkAVsRc7nQ2n9f",
-   "title": "训练策略",
-   "date": "2025-12-08",
-   "chars": 160
-  },
-  {
-   "token": "FdFpwjZfticvyCkA3yocjDP2nUc",
-   "title": "World Model",
-   "date": "2025-12-08",
-   "chars": 0
-  },
-  {
-   "token": "Zl0bw6KeKiVq4mkOll5cVD9vnOd",
-   "title": "Deep Learning 基础",
-   "date": "2025-12-07",
-   "chars": 593
-  },
-  {
-   "token": "Uhcqwsb5TiMNLNkRtaIcnDMcn3d",
-   "title": "Model",
-   "date": "2025-12-07",
-   "chars": 0
-  },
-  {
-   "token": "Q80ewnX8himQL9kTOz1c1M9Pn6Y",
-   "title": "其他笔记文件",
-   "date": "2025-11-11",
-   "chars": 0
-  },
-  {
-   "token": "RfMkwXykCixz27k2CNjcBq7yn8c",
-   "title": "Libero",
-   "date": "2025-10-21",
-   "chars": 1690
-  },
-  {
-   "token": "XsDNwm5U9imWrTkuiIPcle1vnbe",
-   "title": "Linux",
-   "date": "2025-10-16",
-   "chars": 0
-  },
-  {
-   "token": "FUeUwMYlPik5fLkxcIQcug5Sn6S",
-   "title": "OpenCV",
-   "date": "2025-10-16",
-   "chars": 0
-  },
-  {
-   "token": "InNdw4ny8i1w6VkagJwcKsnNnhh",
-   "title": "TF dataset",
-   "date": "2025-10-16",
-   "chars": 0
-  },
-  {
-   "token": "Xs46wWfqUiFJPzkgsOOcWKtanWg",
-   "title": "Simulation",
-   "date": "2025-10-12",
-   "chars": 1416
-  },
-  {
-   "token": "TkOywhKUxiiD8wkxPVjcj9Y0nnh",
-   "title": "HDF5",
-   "date": "2025-10-12",
-   "chars": 1734
-  },
-  {
-   "token": "Xywyw5WIdi20lqkJnIjcmAK2niU",
-   "title": "pickle(.pkl)",
-   "date": "2025-10-12",
-   "chars": 1675
-  },
-  {
-   "token": "JCOWwRCMiiCgE7kXbqfcAQILn8c",
-   "title": "RoboTwin 2.0",
-   "date": "2025-10-11",
-   "chars": 0
-  },
-  {
-   "token": "RjQSwqjm9iUKckkcc39cz2k6nle",
-   "title": "Pytorch中clone(),copy_(),detach(),.data的辨析与应用",
-   "date": "2025-09-25",
-   "chars": 0
-  },
-  {
-   "token": "J5IzwGxnNil2RekqdAzcN55Fnid",
-   "title": "Chat template",
-   "date": "2025-09-24",
-   "chars": 824
-  },
-  {
-   "token": "GOrAwCx42i4FuXkVgtqcvw4qnDh",
-   "title": "分布式训练",
-   "date": "2025-09-24",
-   "chars": 2369
-  },
-  {
-   "token": "RVbfwRoWZiwp6XkySiucr5npnUb",
-   "title": "deepspeed",
-   "date": "2025-09-23",
-   "chars": 506
-  },
-  {
-   "token": "SXXTwV6X2i0AcokD9tjcqcTWn5f",
-   "title": "Flash Attention",
-   "date": "2025-09-22",
-   "chars": 1074
-  },
-  {
-   "token": "WUKZwkGKYipkbck6CMqc8VllnKb",
-   "title": "Evaluation",
-   "date": "2025-09-21",
-   "chars": 6441
-  },
-  {
-   "token": "DuWXw8SHEiiQhjkgnC5ckeB3nAN",
-   "title": "Benchmark",
-   "date": "2025-09-21",
-   "chars": 0
-  },
-  {
-   "token": "O4rIwgTGdi1pk3kt6gzc1Z6wnDg",
-   "title": "硬件知识",
-   "date": "2025-09-21",
-   "chars": 6432
-  },
-  {
-   "token": "LEQVwZiEziBVuikZ0BLcZQkWnQe",
-   "title": "计算机知识拾遗",
-   "date": "2025-09-20",
-   "chars": 0
-  },
-  {
-   "token": "AuKSwmVIhiBVP0krAlTcOti5nkf",
-   "title": "计算机组成原理",
-   "date": "2025-09-20",
-   "chars": 0
-  },
-  {
-   "token": "LHI7w170hifScWk7qU7cJ8Hznag",
-   "title": "计算机网络",
-   "date": "2025-09-20",
-   "chars": 0
-  },
-  {
-   "token": "WP9Hwv9cjiX6fgkPqGlcNCkEnEb",
-   "title": "操作系统",
-   "date": "2025-09-20",
-   "chars": 0
-  },
-  {
-   "token": "WWH2w7NSbiYhYUk4mJgcxDEsnFf",
-   "title": "Attention加速",
-   "date": "2025-09-20",
-   "chars": 2492
-  },
-  {
-   "token": "Ot0SweY64iZCo3kzFiXcxGUunIg",
-   "title": "Wandb",
-   "date": "2025-09-20",
-   "chars": 4501
-  },
-  {
-   "token": "PEQFwteN8iSZxwkow9XcJXBlnde",
-   "title": "MiniMind&hand on llm",
-   "date": "2025-09-18",
-   "chars": 0
-  },
-  {
-   "token": "EDB5wQ3dbiQFmakwPltcdRFzngb",
-   "title": "Structure",
-   "date": "2025-09-18",
-   "chars": 0
-  },
-  {
-   "token": "JPDtwUu4riDQESkv9N3c7pycnyb",
-   "title": "Training",
-   "date": "2025-09-18",
-   "chars": 0
-  },
-  {
-   "token": "JwXnwEy5rieWG7k1PcXcVl87nPh",
-   "title": "MCP，Model Context Protocol，模型上下文协议",
-   "date": "2025-09-14",
-   "chars": 0
-  },
-  {
-   "token": "EfK4w44C9iQmfFksmTtc8zhNnSb",
-   "title": "深度学习项目模板",
-   "date": "2025-09-10",
-   "chars": 8681
-  },
-  {
-   "token": "Nk0UwvAitiT43dktCrjcbfQYnXe",
-   "title": "C++",
-   "date": "2025-09-09",
-   "chars": 375
-  },
-  {
-   "token": "X0a7wrcMMiZEm2k3YJtc458nnVe",
-   "title": "项目管理",
-   "date": "2025-09-09",
-   "chars": 3483
-  },
-  {
-   "token": "PZqMwZPhWiM3AmkifExcs16jn8b",
-   "title": "Torchsummary",
-   "date": "2025-08-31",
-   "chars": 0
-  },
-  {
-   "token": "ZbcFwFIxHizXQxkgrNJcip1Anvb",
-   "title": "Benchmark",
-   "date": "2025-08-30",
-   "chars": 0
-  },
-  {
-   "token": "R6QNwCqW7ilCDCk7ZRbcd6Y0nWc",
-   "title": "Time series",
-   "date": "2025-08-29",
-   "chars": 0
-  },
-  {
-   "token": "PqYKwFSUliVjoDkGP0hcBAOVnnX",
-   "title": "LSTM",
-   "date": "2025-08-29",
-   "chars": 0
-  },
-  {
-   "token": "NvFawIYroi4ODIkVwOFc26sznIe",
-   "title": "VLM 问题",
-   "date": "2025-08-29",
-   "chars": 0
-  },
-  {
-   "token": "HXhhwuY8AiURNwknLyhclqd9n2e",
-   "title": "ID控制",
-   "date": "2025-08-28",
-   "chars": 0
-  },
-  {
-   "token": "Q1YuwF18miFsL9kKi3scnIVbnfh",
-   "title": "AIGC 如何控制手部生成",
-   "date": "2025-08-28",
-   "chars": 236
-  },
-  {
-   "token": "XQtVwh7haipHXukwabKcWcnIn3f",
-   "title": "torch.nn.Module",
-   "date": "2025-08-28",
-   "chars": 624
-  },
-  {
-   "token": "Ahh7w3EaKi2uGckHo4fcQGJGnIc",
-   "title": "数据存储",
-   "date": "2025-08-27",
-   "chars": 0
-  },
-  {
-   "token": "AoPJwMhVTi3CxRkDKMJcePQVnrP",
-   "title": "json&jsonl",
-   "date": "2025-08-27",
-   "chars": 0
-  },
-  {
-   "token": "NfGswfryWiDL03keWvxc8biYnnb",
-   "title": ".npy",
-   "date": "2025-08-27",
-   "chars": 0
-  },
-  {
-   "token": "E8CIw8I7YiB46lkV2VRcFHlqnWe",
-   "title": ".yml",
-   "date": "2025-08-27",
-   "chars": 0
-  },
-  {
-   "token": "MJGwwBDU2i2uljki5pucovlKnmh",
-   "title": "Numpy",
-   "date": "2025-08-26",
-   "chars": 0
-  },
-  {
-   "token": "IxIIwXdvxivMUfkmhvtcEY5vnWc",
-   "title": "ffmpeg",
-   "date": "2025-08-20",
-   "chars": 0
-  },
-  {
-   "token": "Cdvmwqw7eiOZIKkTucmcVR8Bnpg",
-   "title": "预训练",
-   "date": "2025-08-18",
-   "chars": 0
-  },
-  {
-   "token": "GMkYw2zgainOtlkeDS2c69qHnXd",
-   "title": "image segmentation",
-   "date": "2025-08-18",
-   "chars": 6475
-  },
-  {
-   "token": "XWItw4RsEiDcejkxzz3cURzknEe",
-   "title": "Pretrain",
-   "date": "2025-08-18",
-   "chars": 0
-  },
-  {
-   "token": "Hyfjwn6rZiG0NbkxLA0cWP9ynxg",
+   "path": "about/DocDescribe",
    "title": "DocDescribe",
-   "date": "2025-08-17",
-   "chars": 767
+   "date": "2026-12-31",
+   "chars": 283
   },
   {
-   "token": "VHPJwKQ6CiBfOxk0BORcGf9Bnyg",
-   "title": "Machine Learning",
-   "date": "2025-08-17",
-   "chars": 0
+   "path": "agent/Agent Paradigm",
+   "title": "Agent Paradigm",
+   "date": "2026-12-31",
+   "chars": 4537
   },
   {
-   "token": "BBhqw84YKiqDPAkVnkjczNLBnJe",
-   "title": "梯度回传",
-   "date": "2025-08-17",
-   "chars": 0
+   "path": "agent/Agent框架开发/AgentScope",
+   "title": "AgentScope",
+   "date": "2026-12-31",
+   "chars": 2273
   },
   {
-   "token": "A9vfwG6lrijLZBkIGescZNEjntc",
-   "title": "正则化",
-   "date": "2025-08-17",
-   "chars": 0
+   "path": "agent/Agent框架开发/AutoGen",
+   "title": "AutoGen",
+   "date": "2026-12-31",
+   "chars": 12414
   },
   {
-   "token": "XHz1w9XzeipnytkURqAc7uu8nze",
-   "title": "Spatial Vision",
-   "date": "2025-08-17",
-   "chars": 7529
+   "path": "agent/Agent框架开发/LangGraph",
+   "title": "LangGraph",
+   "date": "2026-12-31",
+   "chars": 1181
   },
   {
-   "token": "YoEpwCa7ViYW19kPuSrchI26nGg",
-   "title": "ROS 2",
-   "date": "2025-08-16",
-   "chars": 2780
+   "path": "agent/Agent框架开发/Langchain",
+   "title": "Langchain",
+   "date": "2026-12-31",
+   "chars": 22
   },
   {
-   "token": "I05Vw5JUUirCfrkO9dScQAw0nWf",
-   "title": "Generation",
-   "date": "2025-08-15",
-   "chars": 0
+   "path": "agent/Agent框架开发/Qwen-Agent",
+   "title": "Qwen-Agent",
+   "date": "2026-12-31",
+   "chars": 8668
   },
   {
-   "token": "B1VBw3K1MiFslgkAaA2cuOtlnHE",
-   "title": "模仿学习",
-   "date": "2025-08-14",
-   "chars": 0
+   "path": "agent/Agent框架开发/index",
+   "title": "Agent框架开发",
+   "date": "2026-12-31",
+   "chars": 1585
   },
   {
-   "token": "Eiy4wYiASiLWaNkoE37c8y32nkw",
-   "title": "transfomer",
-   "date": "2025-08-14",
-   "chars": 3122
+   "path": "agent/Channel",
+   "title": "Channel",
+   "date": "2026-12-31",
+   "chars": 22
   },
   {
-   "token": "M5VYwBbWfikj9wkkpTtct0Wcntc",
-   "title": "torch.autograd.grad()",
-   "date": "2025-08-14",
-   "chars": 3267
+   "path": "agent/Memory",
+   "title": "Memory",
+   "date": "2026-12-31",
+   "chars": 34
   },
   {
-   "token": "OoiZw0vAAigdcRk9sx5cfGbTnRd",
-   "title": "Torch 维度变换",
-   "date": "2025-08-14",
-   "chars": 835
+   "path": "agent/MultiAgent",
+   "title": "MultiAgent",
+   "date": "2026-12-31",
+   "chars": 22
   },
   {
-   "token": "IhS5wtFZciCp3DkAJxKcwYV3nRh",
-   "title": "MOE",
-   "date": "2025-08-13",
-   "chars": 3027
+   "path": "agent/OpenCode/index",
+   "title": "OpenCode",
+   "date": "2026-12-31",
+   "chars": 48
   },
   {
-   "token": "Vw1qw3dXiiYvWSkJjx8cuzu8nQd",
-   "title": "accelerator",
-   "date": "2025-08-13",
-   "chars": 0
+   "path": "agent/OpenCode/oh-my-opencode",
+   "title": "oh-my-opencode",
+   "date": "2026-12-31",
+   "chars": 22
   },
   {
-   "token": "UbBEwzySoiuRIqk6T4bcCEVCnlb",
-   "title": "AI Tool",
-   "date": "2025-08-13",
-   "chars": 0
+   "path": "agent/OpenCode/opencode-dcp",
+   "title": "opencode-dcp",
+   "date": "2026-12-31",
+   "chars": 22
   },
   {
-   "token": "G42ww1YkAiIzGFkEwcIcJLvTn2q",
-   "title": "HuggingFace",
-   "date": "2025-08-13",
-   "chars": 0
+   "path": "agent/Perception",
+   "title": "Perception",
+   "date": "2026-12-31",
+   "chars": 38
   },
   {
-   "token": "Mlr7wfMuHiUZlMkx0IScUG5jnDh",
-   "title": "tokenizers",
-   "date": "2025-08-13",
-   "chars": 2740
+   "path": "agent/Pydantic AI",
+   "title": "Pydantic AI",
+   "date": "2026-12-31",
+   "chars": 27
   },
   {
-   "token": "JnKtwNfy1iy68akplHZcgDC9nLg",
-   "title": "trl",
-   "date": "2025-08-13",
-   "chars": 0
+   "path": "agent/Skills",
+   "title": "Skills",
+   "date": "2026-12-31",
+   "chars": 22
   },
   {
-   "token": "F9Y7wNMJUivSvlk88Ehci03pnXf",
-   "title": "peft",
-   "date": "2025-08-13",
-   "chars": 0
+   "path": "agent/Tool/Function calling",
+   "title": "Function calling",
+   "date": "2026-12-31",
+   "chars": 22
   },
   {
-   "token": "HT1XwsdJ6iQC8skDKXDc95Cvnkc",
-   "title": "Dataset",
-   "date": "2025-08-13",
-   "chars": 0
+   "path": "agent/Tool/MCP，Model Context Protocol，模型上下文协议/FastMCP",
+   "title": "FastMCP",
+   "date": "2026-12-31",
+   "chars": 22
   },
   {
-   "token": "JCnnw69obiTm3qkJSw9cU025n0N",
-   "title": "Dataset",
-   "date": "2025-08-13",
-   "chars": 0
+   "path": "agent/Tool/MCP，Model Context Protocol，模型上下文协议/index",
+   "title": "MCP，Model Context Protocol，模型上下文协议",
+   "date": "2026-12-31",
+   "chars": 92
   },
   {
-   "token": "PUgUwJMY8iPf35kp21xcSsA4nZd",
-   "title": "Pytorch dataset",
-   "date": "2025-08-13",
-   "chars": 0
+   "path": "agent/Tool/index",
+   "title": "Tool",
+   "date": "2026-12-31",
+   "chars": 188
   },
   {
-   "token": "Bq9WwxvLniyE6GkJDnccFosanne",
-   "title": "Pytorch",
-   "date": "2025-08-13",
-   "chars": 0
+   "path": "agent/Workflow",
+   "title": "Workflow",
+   "date": "2026-12-31",
+   "chars": 22
   },
   {
-   "token": "CNxOw4WnnirODMkoUPGch6efntd",
-   "title": "Dropout",
-   "date": "2025-08-12",
-   "chars": 0
+   "path": "agent/index",
+   "title": "Agent",
+   "date": "2026-12-31",
+   "chars": 634
   },
   {
-   "token": "VYDWwHLLKiRUfCkEnRxckgGKnoh",
-   "title": "Positional Encoding",
-   "date": "2025-08-12",
-   "chars": 25349
+   "path": "agent/实践",
+   "title": "实践",
+   "date": "2026-12-31",
+   "chars": 23
   },
   {
-   "token": "ABG3wkGGXiuLU0kL1L7c9Z3znid",
-   "title": "End2End 算法",
-   "date": "2025-08-12",
-   "chars": 273
+   "path": "aigc/AIGC 如何控制手部生成",
+   "title": "AIGC 如何控制手部生成",
+   "date": "2026-12-31",
+   "chars": 229
   },
   {
-   "token": "PBA0wFxWcisw1oksuzecDkJhnDb",
-   "title": "Ollama",
-   "date": "2025-08-11",
-   "chars": 0
+   "path": "aigc/DLP, Deep Latent Particle",
+   "title": "DLP, Deep Latent Particle",
+   "date": "2026-12-31",
+   "chars": 3569
   },
   {
-   "token": "AzaewgyTei3V2hkBdhUcbC88nDh",
-   "title": "Sglang",
-   "date": "2025-08-11",
-   "chars": 0
+   "path": "aigc/Diffusion Model/DDPM",
+   "title": "DDPM",
+   "date": "2026-12-31",
+   "chars": 8252
   },
   {
-   "token": "KnQAwb83tiBuy0kQomkcBpJ0nVg",
-   "title": "AI Infra",
-   "date": "2025-08-10",
-   "chars": 0
+   "path": "aigc/Diffusion Model/DIT",
+   "title": "DIT",
+   "date": "2026-12-31",
+   "chars": 22
   },
   {
-   "token": "LXqOwhE4WisLTok6CJDcHAfinjf",
-   "title": "CUDA",
-   "date": "2025-08-10",
-   "chars": 0
+   "path": "aigc/Diffusion Model/Flow Matching",
+   "title": "Flow Matching",
+   "date": "2026-12-31",
+   "chars": 22
   },
   {
-   "token": "DcvYwfLdoiuah5kSWAnc8XGdnNg",
-   "title": "GAN",
-   "date": "2025-08-08",
-   "chars": 0
-  },
-  {
-   "token": "NORvwmVKYiIsQTkNw20ciO2tnfc",
-   "title": "CLIP",
-   "date": "2025-08-07",
-   "chars": 2608
-  },
-  {
-   "token": "KLd7wc2cuitw8ekXZ8Cc7YLonug",
-   "title": "Flamingo",
-   "date": "2025-08-07",
-   "chars": 810
-  },
-  {
-   "token": "OSXPwuXr2iQGWikLn7UcnpmVnkf",
-   "title": "BLIP",
-   "date": "2025-08-07",
-   "chars": 5465
-  },
-  {
-   "token": "UIRBwe6w0iqZDvkaCH3c8HnVn9f",
-   "title": "InternVL",
-   "date": "2025-08-07",
-   "chars": 2402
-  },
-  {
-   "token": "OHrtwkpqSiToPwkDBTFcR4aInPE",
-   "title": "BEV感知",
-   "date": "2025-08-07",
-   "chars": 0
-  },
-  {
-   "token": "AAHGwILSKibsZHkQyFCcsmLRnSV",
-   "title": "Action Tokenization",
-   "date": "2025-08-07",
-   "chars": 13923
-  },
-  {
-   "token": "D5rgwGm8uiWEsZkCZjEc6kpyn4e",
-   "title": "World Model",
-   "date": "2025-08-07",
-   "chars": 0
-  },
-  {
-   "token": "ZlJ1w9eNTidjxRkMdnPcWzblnoe",
-   "title": "Normalization Method",
-   "date": "2025-08-06",
-   "chars": 6172
-  },
-  {
-   "token": "XyUJwB1pSiaGMkkcXlQcpvecnTc",
-   "title": "Vision Transformer",
-   "date": "2025-08-06",
-   "chars": 3799
-  },
-  {
-   "token": "ReCGwtzGgiIhNzkiqcecdDFfnNc",
-   "title": "LLAVA",
-   "date": "2025-08-06",
-   "chars": 2650
-  },
-  {
-   "token": "EazlweiBgiriKZk8Fk7cDzNhnZH",
-   "title": "不确定性建模的多粒度图文组合检索",
-   "date": "2025-08-05",
-   "chars": 0
-  },
-  {
-   "token": "VaPAwScI7iBpERkwRmUcm0Tonkf",
-   "title": "Embodied AI",
-   "date": "2025-08-05",
-   "chars": 122
-  },
-  {
-   "token": "UUXHwHzyaiPEGykqynZc3r84nfc",
-   "title": "数据采集",
-   "date": "2025-08-05",
-   "chars": 0
-  },
-  {
-   "token": "CI2bwVxLxiasFokV2zkcUsDjn5b",
-   "title": "负采样",
-   "date": "2025-05-13",
-   "chars": 0
-  },
-  {
-   "token": "AYQBwyg8BiHndCkn3CyccKTnnPh",
-   "title": "信息论",
-   "date": "2025-03-23",
-   "chars": 0
-  },
-  {
-   "token": "PlLyw5u9ii9b9zkN6YgcEnVTnxc",
-   "title": "LoRA",
-   "date": "2025-02-23",
-   "chars": 5117
-  },
-  {
-   "token": "MbH5w4l2cifo9nkJ4OvccKZLntg",
-   "title": "Loss Function",
-   "date": "2025-02-22",
-   "chars": 2634
-  },
-  {
-   "token": "LG0wwzWEYiqQnlkXr5wcYnmfnyc",
-   "title": "训练",
-   "date": "2025-02-11",
-   "chars": 1060
-  },
-  {
-   "token": "Wfeww4D04idCnvkQ4fkc8Rcfnbh",
-   "title": "AIGC",
-   "date": "2025-02-07",
-   "chars": 225
-  },
-  {
-   "token": "YKu0wx87ii0M2SksI1ZcghCRnAb",
-   "title": "DeepSeek",
-   "date": "2025-02-05",
-   "chars": 15277
-  },
-  {
-   "token": "Y3kKwPqmmikZYQknNaqch5PFnCS",
-   "title": "Optimizer&scheduler",
-   "date": "2025-02-03",
-   "chars": 95
-  },
-  {
-   "token": "T5Y2wSpjJiXnXRkQXxjcE0HHnUe",
-   "title": "LLaMA",
-   "date": "2025-01-31",
-   "chars": 0
-  },
-  {
-   "token": "GxdywHOLTiSnLZk8aUKcfANQneg",
-   "title": "Adam优化器问题",
-   "date": "2025-01-22",
-   "chars": 1418
-  },
-  {
-   "token": "Kuq5w1MFGiEYEykLNZAcvp6InKg",
-   "title": "特征工程",
-   "date": "2024-12-31",
-   "chars": 8475
-  },
-  {
-   "token": "DWMBwPcdLiFOw0k2mfucikrPnqk",
-   "title": "Uncertainty",
-   "date": "2024-11-20",
-   "chars": 2802
-  },
-  {
-   "token": "Q5hHwklxLiiVhqkvOeicSY38nPd",
-   "title": "Ensembles",
-   "date": "2024-11-13",
-   "chars": 2878
-  },
-  {
-   "token": "IwWOwJoQuiZeLokQc4jch3mHnAe",
-   "title": "MultiModal",
-   "date": "2024-10-26",
-   "chars": 386
-  },
-  {
-   "token": "RZvFw1cHgilccWkam7EcA1APnQc",
-   "title": "训练任务",
-   "date": "2024-10-11",
-   "chars": 647
-  },
-  {
-   "token": "LE6mwu5cAisT2Ekyy7wcQ07inBb",
-   "title": "RAG",
-   "date": "2024-09-29",
-   "chars": 3195
-  },
-  {
-   "token": "GKQCwXMQXiLLw3kEz5YchUPHnPe",
-   "title": "Recommender Systems",
-   "date": "2024-09-19",
-   "chars": 778
-  },
-  {
-   "token": "DiqzwBG8JiTxO5k2jRGcPhn1nie",
-   "title": "召回",
-   "date": "2024-09-19",
-   "chars": 0
-  },
-  {
-   "token": "Eggdwx4lWifm61kibo0cjvWLnBh",
-   "title": "传统召回算法",
-   "date": "2024-09-19",
-   "chars": 0
-  },
-  {
-   "token": "SsR3w4LIaifyNEkOnqJctS3Wneh",
-   "title": "协同过滤(Collaborative Filtering, CF)",
-   "date": "2024-09-19",
-   "chars": 4683
-  },
-  {
-   "token": "XmUXw4tbbiCXfNkIwbVcJuRbnod",
-   "title": "矩阵分解（Matrix Factorization, MF）",
-   "date": "2024-09-19",
-   "chars": 0
-  },
-  {
-   "token": "MxIwwASVxiOnmkkYJCccRE5XnJf",
-   "title": "深度学习召回算法",
-   "date": "2024-09-19",
-   "chars": 0
-  },
-  {
-   "token": "QOxTwRIsdi7DDbk9AtDc7WrOnuf",
-   "title": "精排",
-   "date": "2024-09-19",
-   "chars": 0
-  },
-  {
-   "token": "Tcw3wAae8ikm63kmNixcp6OXnZc",
-   "title": "传统算法",
-   "date": "2024-09-19",
-   "chars": 0
-  },
-  {
-   "token": "PPtxwcnYoiIcH8ktUQacHmX8n7e",
-   "title": "重排&粗排",
-   "date": "2024-09-19",
-   "chars": 0
-  },
-  {
-   "token": "B5omwLN1siiWu7kt4M6ce6vpn0b",
-   "title": "多任务&多场景",
-   "date": "2024-09-19",
-   "chars": 0
-  },
-  {
-   "token": "QvcTw3qzrixU4KkacnlcDB3qnzg",
-   "title": "冷启动",
-   "date": "2024-09-19",
-   "chars": 0
-  },
-  {
-   "token": "X2W2wwzQsi4g6SkGXtEccOlxnvg",
-   "title": "评估&调试",
-   "date": "2024-09-19",
-   "chars": 0
-  },
-  {
-   "token": "OxDUwNB3JiKkqyk3SM1cSom5nye",
-   "title": "AI 数学",
-   "date": "2024-09-09",
-   "chars": 380
-  },
-  {
-   "token": "F6QLwmCMHimPkdkcjl3cuEcJndd",
-   "title": "最优化",
-   "date": "2024-09-09",
-   "chars": 0
-  },
-  {
-   "token": "A2yOw5odZiMKAGkC6lRcRx8gnTh",
-   "title": "Embedding",
-   "date": "2024-09-09",
-   "chars": 0
-  },
-  {
-   "token": "FZcpwaFfzi9CDnk54a9c7Uo4n3d",
-   "title": "逻辑回归（Logistics Regression, LR）",
-   "date": "2024-09-09",
-   "chars": 2107
+   "path": "aigc/Diffusion Model/Score-based",
+   "title": "Score-based",
+   "date": "2026-12-31",
+   "chars": 22
   }
  ],
- "days": {
-  "2025-08-17": 5,
-  "2024-09-09": 4,
-  "2026-02-23": 4,
-  "2026-02-07": 1,
-  "2025-03-23": 1,
-  "2026-01-29": 1,
-  "2026-03-11": 1,
-  "2026-01-22": 1,
-  "2025-09-20": 6,
-  "2025-10-16": 3,
-  "2025-12-07": 2,
-  "2026-05-21": 3,
-  "2026-10-14": 2,
-  "2025-08-12": 3,
-  "2025-08-06": 3,
-  "2025-12-08": 3,
-  "2025-08-29": 3,
-  "2025-12-21": 4,
-  "2025-08-07": 7,
-  "2025-08-18": 3,
-  "2025-02-22": 1,
-  "2026-04-10": 11,
-  "2026-03-02": 3,
-  "2026-03-05": 3,
-  "2026-02-26": 3,
-  "2025-08-13": 11,
-  "2026-03-17": 6,
-  "2025-08-30": 1,
-  "2026-03-04": 2,
-  "2026-02-18": 1,
-  "2026-03-19": 4,
-  "2026-04-17": 1,
-  "2026-03-01": 4,
-  "2025-02-23": 1,
-  "2026-03-31": 6,
-  "2025-08-15": 1,
-  "2026-02-28": 2,
-  "2026-03-20": 6,
-  "2025-09-18": 3,
-  "2025-09-24": 2,
-  "2024-10-26": 1,
-  "2024-10-11": 1,
-  "2025-08-05": 3,
-  "2026-03-24": 1,
-  "2025-02-05": 1,
-  "2025-01-22": 1,
-  "2025-01-31": 1,
-  "2026-02-27": 2,
-  "2024-09-29": 1,
-  "2026-03-06": 6,
-  "2026-03-08": 5,
-  "2026-03-14": 2,
-  "2026-02-25": 1,
-  "2025-09-14": 1,
-  "2026-04-01": 1,
-  "2026-03-15": 3,
-  "2024-09-19": 12,
-  "2024-12-31": 1,
-  "2025-05-13": 1,
-  "2026-10-18": 1,
-  "2026-03-18": 3,
-  "2025-02-07": 1,
-  "2026-03-16": 1,
-  "2025-08-08": 1,
-  "2026-01-20": 1,
-  "2025-12-17": 3,
-  "2025-08-28": 3,
-  "2025-08-16": 1,
-  "2026-10-31": 3,
-  "2026-05-17": 1,
-  "2026-09-12": 2,
-  "2026-04-23": 2,
-  "2025-09-21": 3,
-  "2026-04-18": 2,
-  "2025-08-14": 4,
-  "2025-10-12": 3,
-  "2025-10-21": 1,
-  "2025-10-11": 1,
-  "2026-09-15": 2,
-  "2025-08-10": 2,
-  "2025-09-22": 1,
-  "2025-08-11": 2,
-  "2026-04-14": 1,
-  "2025-12-29": 1,
-  "2025-09-23": 1,
-  "2025-08-20": 1,
-  "2025-08-31": 1,
-  "2025-12-09": 8,
-  "2025-09-10": 1,
-  "2025-09-25": 1,
-  "2025-12-14": 1,
-  "2025-08-26": 1,
-  "2025-09-09": 2,
-  "2025-08-27": 4,
-  "2025-02-11": 1,
-  "2026-04-19": 1,
-  "2024-11-13": 1,
-  "2024-11-20": 1,
-  "2025-02-03": 1,
-  "2025-11-11": 1,
-  "2026-03-13": 2
- }
+ "totalDocs": 251
 }

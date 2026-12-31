@@ -1,6 +1,6 @@
 import { defineConfig } from 'vitepress'
 import { withMermaid } from 'vitepress-plugin-mermaid'
-import { sidebar } from './generated/sidebar.mjs'
+import { sidebar } from './sidebar.mts'
 
 // CJK 感知分词：中文按字切分 + 英文 camelCase 切分，索引端与查询端保持一致
 const cjkTokenize = (text: string): string[] =>

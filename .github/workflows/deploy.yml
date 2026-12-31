@@ -19,11 +19,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # 完整历史：更新日期与热力图依赖 git log
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: node scripts/gen_activity.mjs  # 从 git 历史生成热力图数据
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:

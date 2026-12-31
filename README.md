@@ -5,6 +5,8 @@
 - 在线站点：https://whchern.github.io/ai-knowledge/
 - 代码仓库：https://github.com/whchern/ai-knowledge
 
+> 说明：本知识库大部分内容为个人对互联网公开资料的整理与总结，部分文章标注了参考文献，部分存在遗漏；另有部分内容来自个人工作总结。
+
 ## 本地运行
 
 ```bash

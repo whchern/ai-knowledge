@@ -1,0 +1,118 @@
+/* ============================================================
+ * 自定义布局覆盖：解决三个问题
+ *  1. 本地导航（菜单 / Return to top）被内容遮挡
+ *  2. 右侧大纲缩放时不跟手（fixed -> sticky 严格对齐 flex 布局）
+ *  3. 正文固定 688px -> 按百分比自适应铺满；超宽公式块内滚动
+ * ============================================================ */
+
+/* ---------- 1. 悬浮元素层级：本地导航提到内容之上 ---------- */
+/* 默认 local-nav 是 20，低于 layout-top(40)/backdrop(50)/sidebar(60)，
+   提到 55：高于所有正文内容，仍保留侧边栏遮罩(60)在菜单打开时盖住它的行为 */
+:root:root {
+  --vp-z-index-local-nav: 55;
+  /* 解除默认主题 1440px 整页限宽：内容按视口百分比铺满
+     （想留边距可改为具体值，如 1200px） */
+  --vp-layout-max-width: 100%;
+  /* 正文最大宽度做成变量，后续想限宽改这里即可（如 1100px） */
+  --ak-content-max-width: 100%;
+}
+
+/* ---------- 2. 右侧大纲：sticky 替代 fixed，缩放严格对齐 ---------- */
+@media (min-width: 1280px) {
+  /* 大纲列定宽、不参与伸缩；内容列吃掉剩余空间 */
+  .VPDoc .aside {
+    flex: 0 0 256px;
+    width: 256px;
+    max-width: 256px;
+    padding-left: 32px;
+  }
+
+  /* 原 fixed 相对视口定位，缩放时与文档列脱节；sticky 始终跟随 flex 布局 */
+  .VPDoc .aside-container {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    width: 100%;
+    padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + var(--vp-doc-top-height, 0px) + 48px);
+  }
+
+  .VPDoc .aside-curtain {
+    width: 100%;
+  }
+
+  /* 内容列：占据剩余宽度，允许收缩防止溢出 */
+  .VPDoc .content {
+    min-width: 0;
+    flex: 1 1 auto;
+  }
+}
+
+/* ---------- 3. 正文自适应铺满 ---------- */
+/* 默认主题写死 688px，改为跟随列宽自适应（!important：与默认主题同优先级时保证胜出） */
+.VPDoc.has-aside .content-container {
+  max-width: var(--ak-content-max-width) !important;
+}
+
+.VPDoc:not(.has-sidebar) .content-container {
+  max-width: 100% !important;
+}
+
+/* ---------- 3b. 超宽内容兜底：公式/表格在块内滚动，不再撑破页面 ---------- */
+/* 段间公式：块内横向滚动，居中显示 */
+mjx-container[jax="CHTML"][display="true"] {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 2px;
+}
+
+/* 行内公式：超宽时允许滚动，不把段落撑开 */
+.vp-doc p mjx-container,
+.vp-doc li mjx-container {
+  max-width: 100%;
+}
+
+/* 表格兜底（部分版本默认主题已处理，重复声明无害） */
+.vp-doc table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+/* 正文横向溢出彻底裁剪，杜绝盖住左右悬浮元素 */
+.vp-doc {
+  overflow-x: clip;
+}
+
+/* ---------- 4. 图片排版：自适应大小 + 居中 ---------- */
+/* 大图等比缩放限宽（最长 720px，不超过正文列），限高 480px；小图保持原尺寸，一律水平居中 */
+.vp-doc p img,
+.vp-doc li img {
+  display: block;
+  margin: 14px auto;
+  max-width: min(100%, 720px);
+  max-height: 480px;
+  width: auto;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* 图片题注（如 [图注](url) 形式生成的 em 段）也居中 */
+.vp-doc p:has(> img) {
+  text-align: center;
+}
+
+/* 独立成段的图片与前后文字留出呼吸感 */
+.vp-doc p:has(> img:only-child) {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+/* ---------- 5. 首页更新记录矩阵（features 下方） ---------- */
+.home-activity {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 24px 24px 48px;
+  width: 100%;
+}

@@ -1,0 +1,260 @@
+---
+title: "全站地图"
+---
+
+# 全站地图
+
+图例：● 有实质内容 ｜ ◐ 提纲级 ｜ ○ 空壳待补
+
+- ● [DocDescribe](/Hyfjwn6rZiG0NbkxLA0cWP9ynxg)（767 字）
+- ● [AI 数学](/OxDUwNB3JiKkqyk3SM1cSom5nye)（380 字）
+  - ● [线性代数](/Yy0TwzhXxiZuR1ktCbEcWpz3n2e)（14,905 字）
+  - ● [分析](/OlQbwZNCAiwkzWkAP58cZ08hn2b)（1,106 字）
+  - ○ [信息论](/AYQBwyg8BiHndCkn3CyccKTnnPh)
+    - ● [熵](/RD2swnohYi7jyVkv2iCcu8F3nKg)（6,970 字）
+  - ○ [最优化](/F6QLwmCMHimPkdkcjl3cuEcJndd)
+  - ● [概率论/数理统计](/KRFOwNYXxikj4qkKrOOc9ZBInen)（4,593 字）
+  - ● [因果推断](/GX14wUL6TimaRlk34f8cSHDknts)（3,984 字）
+  - ○ [数值分析](/PHiWw9RuVi5zL3kGlITcKrYfnWf)
+- ○ [计算机知识拾遗](/LEQVwZiEziBVuikZ0BLcZQkWnQe)
+  - ○ [计算机组成原理](/AuKSwmVIhiBVP0krAlTcOti5nkf)
+  - ○ [计算机网络](/LHI7w170hifScWk7qU7cJ8Hznag)
+  - ○ [操作系统](/WP9Hwv9cjiX6fgkPqGlcNCkEnEb)
+    - ○ [Linux](/XsDNwm5U9imWrTkuiIPcle1vnbe)
+- ○ [Machine Learning](/VHPJwKQ6CiBfOxk0BORcGf9Bnyg)
+- ● [Deep Learning 基础](/Zl0bw6KeKiVq4mkOll5cVD9vnOd)（593 字）
+  - ○ [梯度回传](/BBhqw84YKiqDPAkVnkjczNLBnJe)
+  - ● [Activate Funtion](/TkwawUmWEimTjakh9l5clrw8nXg)（8,224 字）
+  - ● [Loss function](/W0DywEJyoi6m5SkqIiacnSfAnze)（2,874 字）
+  - ○ [正则化](/A9vfwG6lrijLZBkIGescZNEjntc)
+    - ○ [Dropout](/CNxOw4WnnirODMkoUPGch6efntd)
+    - ● [Normalization Method](/ZlJ1w9eNTidjxRkMdnPcWzblnoe)（6,172 字）
+  - ● [训练范式](/AJiHwjf0uisbUykHYTzcPkTqnKe)（156 字）
+  - ● [训练策略](/LpMSwKjl9ipZSCkAVsRc7nQ2n9f)（160 字）
+- ○ [Time series](/R6QNwCqW7ilCDCk7ZRbcd6Y0nWc)
+  - ○ [LSTM](/PqYKwFSUliVjoDkGP0hcBAOVnnX)
+- ○ [Computer Vision](/BCkJwgjR6iHZcpkO3WEcFpnCnec)
+  - ○ [OpenCV](/FUeUwMYlPik5fLkxcIQcug5Sn6S)
+    - ● [数据](/EqJwwg6EaixmehkmTXvc3IZOnCf)（303 字）
+  - ◐ [卷积网络系列](/WEeowOl6dinQAqkBcaecslBBnp3)
+  - ○ [注意力机制系列](/Q8zSwvBwUioGUnk4Yybc6ZMlnng)
+    - ● [Vision Transformer](/XyUJwB1pSiaGMkkcXlQcpvecnTc)（3,799 字）
+    - ○ [Swin-Transformer](/K2ZZwBug0iuMKEkQT8cctbaAndb)
+    - ● [CLIP](/NORvwmVKYiIsQTkNw20ciO2tnfc)（2,608 字）
+  - ◐ [预训练](/Cdvmwqw7eiOZIKkTucmcVR8Bnpg)
+  - ● [image segmentation](/GMkYw2zgainOtlkeDS2c69qHnXd)（6,475 字）
+  - ● [Spatial Vision](/XHz1w9XzeipnytkURqAc7uu8nze)（7,529 字）
+  - ● [Loss Function](/MbH5w4l2cifo9nkJ4OvccKZLntg)（2,634 字）
+- ● [Natural Language Processing](/OiwWwKIhgi3aH2kRHqBc6VFynvb)（4,108 字）
+  - ● [Tokenizer](/OHDawokrDigiiqk8yRXc0H9xnwh)（6,162 字）
+  - ● [Old School Model](/UAU7wRO9QiB3jNkwYWUcnsObnbg)（468 字）
+  - ● [Attention](/Gutww6Upyi9yPKk0j1lcicqbnde)（28,383 字）
+    - ● [Positional Encoding](/VYDWwHLLKiRUfCkEnRxckgGKnoh)（25,349 字）
+  - ● [MOE](/IhS5wtFZciCp3DkAJxKcwYV3nRh)（3,027 字）
+  - ◐ [Training Data](/CIVbwTw2gi8O2rkRcJ6c5rwdnnc)
+  - ○ [Benchmark](/ZbcFwFIxHizXQxkgrNJcip1Anvb)
+    - ● [评估指标](/GXd5w42BpixDJGkUQ5gcLuPPn4A)（738 字）
+  - ● [LLM](/NfVkwLWYniWyqgkA83lchVI4nFa)（2,737 字）
+    - ● [LLM Context Windows](/Dz6Xw1AfKiVzRGkRyQ5cwGG9ngm)（1,488 字）
+    - ● [LLM训练成本](/RLRlwzL3DiWHXokTQfDccUobnEC)（1,859 字）
+    - ● [Scaling Laws](/ME0xwUPL1iaCgZk8e0hccNhinTc)（5,983 字）
+    - ● [Training Strategy](/Ad8twUrEmiadWYksVv0cnRRfn5b)（3,177 字）
+      - ○ [Pretrain](/XWItw4RsEiDcejkxzz3cURzknEe)
+      - ◐ [SFT](/F05iwksaZicBP1kSgbSc1Kwrnog)
+      - ● [PEFT](/S3qcw34Mqim2yvka7gOcIJMInMf)（556 字）
+        - ● [LoRA](/PlLyw5u9ii9b9zkN6YgcEnVTnxc)（5,117 字）
+        - ● [Prompt Tuning & Prefix Tuning](/KqrawPdsDi4Zofkv0XdcNAsSnIh)（681 字）
+      - ● [RL4LLM](/GWlJwqhQyi3cHikJSOOc2RULnHg)（38,073 字）
+    - ○ [Generation](/I05Vw5JUUirCfrkO9dScQAw0nWf)
+      - ● [Beam Search](/HZILwSv7CipEnck0Bixc1HqSnqh)（11,300 字）
+      - ● [模型参数](/AVzEwfvBcixuzMk6z70cONmAnwc)（3,829 字）
+    - ● [LLM 疑难杂症](/PkqcwhX5xiyMRYkxXzLc1xfenRd)（9,956 字）
+    - ◐ [MiniMind&hand on llm](/PEQFwteN8iSZxwkow9XcJXBlnde)
+      - ○ [Structure](/EDB5wQ3dbiQFmakwPltcdRFzngb)
+      - ● [Chat template](/J5IzwGxnNil2RekqdAzcN55Fnid)（824 字）
+      - ○ [Training](/JPDtwUu4riDQESkv9N3c7pycnyb)
+      - ● [Evaluation](/ACc1wt2mGipIkrkdQTMcSPzxnme)（2,229 字）
+- ● [MultiModal](/IwWOwJoQuiZeLokQc4jch3mHnAe)（386 字）
+  - ● [训练任务](/RZvFw1cHgilccWkam7EcA1APnQc)（647 字）
+  - ○ [不确定性建模的多粒度图文组合检索](/EazlweiBgiriKZk8Fk7cDzNhnZH)
+  - ○ [Model](/Uhcqwsb5TiMNLNkRtaIcnDMcn3d)
+    - ● [Flamingo](/KLd7wc2cuitw8ekXZ8Cc7YLonug)（810 字）
+    - ● [BLIP](/OSXPwuXr2iQGWikLn7UcnpmVnkf)（5,465 字）
+    - ● [LLAVA](/ReCGwtzGgiIhNzkiqcecdDFfnNc)（2,650 字）
+    - ● [InternVL](/UIRBwe6w0iqZDvkaCH3c8HnVn9f)（2,402 字）
+    - ● [QwenVL](/TWLuwJFu8ixlZhkf6o5cVNe6n2c)（6,161 字）
+  - ◐ [VLM 问题](/NvFawIYroi4ODIkVwOFc26sznIe)
+- ○ [Deep Dive LLM & VLM](/VtJOwo3DTiaJd6kdaoJcG5JhnSb)
+  - ○ [Open Source](/TdldwI4L9iGVALkQgescnuEinfb)
+    - ○ [Intern](/KZALw5Rl1iNOQPkLRtCc7CmMn5c)
+    - ○ [GLM](/B56UwXzI4iq8DtkIvKpcGgMZn0b)
+    - ○ [KIMI](/FWBIwbygIiYga3kaNYFcge9hnbc)
+    - ● [DeepSeek](/YKu0wx87ii0M2SksI1ZcghCRnAb)（15,277 字）
+      - ● [Adam优化器问题](/GxdywHOLTiSnLZk8aUKcfANQneg)（1,418 字）
+    - ◐ [LLaMA](/T5Y2wSpjJiXnXRkQXxjcE0HHnUe)
+    - ○ [MiniMax](/CegowTvZbiIpsMkNLGocYmUmnNb)
+    - ○ [Mistral](/HPtowpcwmiMbLKkZOB3cZ6XYnRh)
+  - ○ [API](/KSijwmK7dilsyokV3glcubwNnOe)
+    - ○ [GPT](/MQgswY9LlibTJOk6aFhcgn8Rnwc)
+    - ○ [Gemini](/QAYzwAwJ2iwtjRkmaD2cZkqonxh)
+- ◐ [上下文工程](/DFBNwy7vciwlNEkXikecDPzRnNe)
+  - ● [Prompt Engineering](/LHXzwoM09iIK51kI6HBcnl0xnFc)（1,286 字）
+    - ● [Chain-of-Thought, CoT](/Ycs8wGkgZiPjKbkaNsCcJRRgnbd)（7,367 字）
+  - ● [RAG](/LE6mwu5cAisT2Ekyy7wcQ07inBb)（3,195 字）
+    - ● [LSH](/MmGcwMVLJiwvOPkV8RbccHWHn0d)（6,499 字）
+- ● [Agent](/OVoBwhYnEiDfyEkfwbZcietsnkf)（665 字）
+  - ● [Agent Paradigm](/Ut9Bw7VFii737NkFeg2caEX1nKV)（4,803 字）
+  - ● [Agent框架开发](/NBbmw0lXRi3JKYk92e7cwLK7nnu)（1,674 字）
+    - ● [AutoGen](/AcfGwmqRDifyjrkbDtRcm6xpnnb)（14,053 字）
+    - ● [AgentScope](/EhCBwYlPliyPSakrjBJcqf2FnGe)（2,682 字）
+    - ● [Qwen-Agent](/C3mnwXeHtixiPukkKuOcpIwen1K)（13,821 字）
+    - ● [LangGraph](/VG2ewpAx7iyrr1kMgvqcXIlLnch)（1,571 字）
+    - ○ [Langchain](/NSVHwaMYGi2QHPk0VW4cVCLinog)
+  - ◐ [Perception](/D07XwzZ0VirKp5kaxafceARjnLd)
+  - ○ [Skills](/TIsDwvIQ6iUsnbkrNT6cddhfn9f)
+  - ● [Tool](/GNkXwScVTi83EBksHX4c1OnPnpf)（207 字）
+    - ○ [Function calling](/ANu4wpViciYnHFkHAFBcR7Bvn4b)
+    - ○ [MCP，Model Context Protocol，模型上下文协议](/JwXnwEy5rieWG7k1PcXcVl87nPh)
+      - ○ [FastMCP](/CNaCwNJBziUn2hkVBj5cvGd1n7g)
+  - ◐ [Memory](/Vx8IwmoFcigZL4k7FiMc1RtfnGe)
+  - ○ [Channel](/IU3GwfC7sipoB2kHEkHcQQMqntg)
+  - ○ [Workflow](/UYh4w6j1KiJkSRkxHilcvYVFnZc)
+  - ○ [MultiAgent](/MEtWwyYRBit1Adku4lkcsEIrnle)
+  - ◐ [OpenCode](/RVEKwM0mAiPWo5kG1T9clalNnh5)
+    - ○ [oh-my-opencode](/WaunwOcBDiUGNkkphxhcEhQUnjd)
+    - ○ [opencode-dcp](/SYAQweWltigdjikQlr7cMrGnnPE)
+  - ◐ [Pydantic AI](/FGwPwXBqpiOvIOkQAmKczrTAnld)
+  - ○ [实践](/BAdswmHVGiKja4k8OdjczO66nAb)
+- ● [Recommender Systems](/GKQCwXMQXiLLw3kEz5YchUPHnPe)（778 字）
+  - ● [特征工程](/Kuq5w1MFGiEYEykLNZAcvp6InKg)（8,475 字）
+  - ○ [Embedding](/A2yOw5odZiMKAGkC6lRcRx8gnTh)
+  - ◐ [召回](/DiqzwBG8JiTxO5k2jRGcPhn1nie)
+    - ◐ [传统召回算法](/Eggdwx4lWifm61kibo0cjvWLnBh)
+      - ● [协同过滤(Collaborative Filtering, CF)](/SsR3w4LIaifyNEkOnqJctS3Wneh)（4,683 字）
+      - ◐ [矩阵分解（Matrix Factorization, MF）](/XmUXw4tbbiCXfNkIwbVcJuRbnod)
+    - ○ [负采样](/CI2bwVxLxiasFokV2zkcUsDjn5b)
+    - ○ [深度学习召回算法](/MxIwwASVxiOnmkkYJCccRE5XnJf)
+  - ○ [精排](/QOxTwRIsdi7DDbk9AtDc7WrOnuf)
+    - ○ [传统算法](/Tcw3wAae8ikm63kmNixcp6OXnZc)
+      - ● [逻辑回归（Logistics Regression, LR）](/FZcpwaFfzi9CDnk54a9c7Uo4n3d)（2,107 字）
+  - ○ [重排&粗排](/PPtxwcnYoiIcH8ktUQacHmX8n7e)
+  - ○ [多任务&多场景](/B5omwLN1siiWu7kt4M6ce6vpn0b)
+  - ○ [冷启动](/QvcTw3qzrixU4KkacnlcDB3qnzg)
+  - ○ [评估&调试](/X2W2wwzQsi4g6SkGXtEccOlxnvg)
+- ● [Reinforcement Learning](/MpepwVh7Zi76W5kiGO9cZayInGc)（3,032 字）
+  - ● [Policy Gradient](/ABrrwZgEMi4FvCkfdqQcz2gpn10)（5,581 字）
+  - ● [RL4X](/G53GwhbVyiwvyVkXMg2cE0sGnPe)（1,050 字）
+  - ○ [RLVR](/Bb0WwnkgiisY1GklXNmck4QYn47)
+  - ● [马尔可夫决策过程（MDP）](/MVwtw0v3sifQBpkhiEjc0E9Rn0n)（5,743 字）
+- ● [CL/LL](/OYFwwer3wiYPlokPuwYce10WnUf)（4,249 字）
+  - ● [RiCL](/IT7PwCdMGir95hkEp6ucd22Wnah)（2,617 字）
+  - ● [A Survey of Continual Reinforcement Learning](/NkQpwUHYai43vFkfhG9cblkGnOf)（3,234 字）
+  - ◐ [CPPO](/HSNqwVlUXibZG3k79tPcKXCtnSg)
+- ● [AIGC](/Wfeww4D04idCnvkQ4fkc8Rcfnbh)（225 字）
+  - ● [VAE, Variational AutoEncoder](/Sr6qwiOEziFvFQkMpivciEecnbc)（5,719 字）
+  - ● [DLP, Deep Latent Particle](/ZD36wr23qiySXakADowcgyzan0g)（3,918 字）
+  - ○ [GAN](/DcvYwfLdoiuah5kSWAnc8XGdnNg)
+  - ● [Diffusion Model](/IipNw1dhiiC43qke9RPcGibonvg)（609 字）
+    - ● [DDPM](/MfxlwYbIOiERv1k103fcX29inmh)（8,996 字）
+    - ○ [Score-based](/XaGYwNyKGicYd6kz2sDcZYNzn2e)
+    - ○ [DIT](/Q5WGwuReCi8VD5k5uQqcQ9nYnae)
+    - ○ [Flow Matching](/ScENwg0OEiWwqBkvZQscHAYhntf)
+  - ◐ [ID控制](/HXhhwuY8AiURNwknLyhclqd9n2e)
+  - ● [AIGC 如何控制手部生成](/Q1YuwF18miFsL9kKi3scnIVbnfh)（236 字）
+- ● [Embodied AI](/VaPAwScI7iBpERkwRmUcm0Tonkf)（122 字）
+  - ◐ [数据采集](/UUXHwHzyaiPEGykqynZc3r84nfc)
+  - ● [ROS 2](/YoEpwCa7ViYW19kPuSrchI26nGg)（2,780 字）
+  - ● [机器人基础](/GLo4w82dDi9BMckKLiWcJUmlnUd)（3,403 字）
+    - ● [运动学 & 坐标变换](/MHRUwhapjiRdKMkZLqqcbSDtnif)（4,383 字）
+    - ● [机器人控制](/NrVHwPOoTis41gkCbQ5cuAdpnTe)（3,990 字）
+  - ● [End2End 算法](/ABG3wkGGXiuLU0kL1L7c9Z3znid)（273 字）
+  - ● [Sim2real](/SWDCwfrHEiudmkkWNdqcERTBn4e)（1,436 字）
+  - ○ [BEV感知](/OHrtwkpqSiToPwkDBTFcR4aInPE)
+  - ○ [VLA](/UlxhwFxqoiIfFqkUbiQcGMvHnqb)
+    - ● [Action Tokenization](/AAHGwILSKibsZHkQyFCcsmLRnSV)（13,923 字）
+    - ○ [Embodied VLM](/RO8Hw7KCUinM6IkfxXMcwAimnhY)
+      - ● [RynnBrain](/SnlmwCBcUiwN5Ykqnmucw88HnUb)（1,327 字）
+    - ● [VLA Model](/UYm0w9joTiTdaxkfVtVc2Cr4nPf)（721 字）
+      - ○ [Π系列](/MnUzwTQMHiCXSxkjKx7cpDuRnHf)
+        - ● [Pi_0](/NclbwcdOQijC2WkGO3ScGlAbnqv)（4,069 字）
+    - ● [Evaluation](/WUKZwkGKYipkbck6CMqc8VllnKb)（6,441 字）
+    - ○ [SFT4VLA](/TOlKw33MFiTIzFkICe0cmpohn7e)
+    - ○ [RL4VLA](/WMMswgzP7i5rqrkQVKZcKJoPnId)
+  - ◐ [Plan](/L5Oownk29iuppPkGbMwc0cAOnlc)
+  - ○ [模仿学习](/B1VBw3K1MiFslgkAaA2cuOtlnHE)
+    - ● [Diffusion Policy](/ZujPwRZEJiFKA4k2SsLcksQvnsi)（5,408 字）
+    - ● [ACT, action chunk transformer](/Vtnnw5HdMiGurPkkOSVcbpDznDb)（4,219 字）
+    - ● [Flow matching](/EzGdw4NDgiEpOck8O0RcPbzgnRe)（5,187 字）
+  - ○ [World Model](/D5rgwGm8uiWEsZkCZjEc6kpyn4e)
+  - ● [Simulation](/Xs46wWfqUiFJPzkgsOOcWKtanWg)（1,416 字）
+    - ● [Libero](/RfMkwXykCixz27k2CNjcBq7yn8c)（1,690 字）
+    - ◐ [RoboTwin 2.0](/JCOWwRCMiiCgE7kXbqfcAQILn8c)
+    - ○ [MuJoCo (Multi-Joint dynamics with Contact)](/FHqCwhWJSikIcpkKazLc2dtUnpc)
+    - ○ [BEHAVIOR (基于 OmniGibson 仿真器)](/SXhJwcbhyiQL12kBIFAcHrQUnqc)
+    - ○ [Habitat (Habitat-Sim / Habitat-Lab)](/Og1Lwahu1iNZT4kK0LpctubFnuB)
+  - ◐ [Benchmark](/DuWXw8SHEiiQhjkgnC5ckeB3nAN)
+  - ○ [Embodied Agent](/RP4KwsHsMid5z5ksaZOcPp17nwc)
+    - ○ [Paper](/ZKIXwfj2Fiso0akG4X0cOuQVnJb)
+- ○ [World Model](/FdFpwjZfticvyCkA3yocjDP2nUc)
+- ○ [AI Infra](/KnQAwb83tiBuy0kQomkcBpJ0nVg)
+  - ● [硬件知识](/O4rIwgTGdi1pk3kt6gzc1Z6wnDg)（6,432 字）
+  - ○ [CUDA](/LXqOwhE4WisLTok6CJDcHAfinjf)
+  - ○ [推理加速](/Zsx7wlHv8itKyokC1Fkc0doxnfd)
+    - ● [Attention加速](/WWH2w7NSbiYhYUk4mJgcxDEsnFf)（2,492 字）
+    - ● [Flash Attention](/SXXTwV6X2i0AcokD9tjcqcTWn5f)（1,074 字）
+    - ○ [Ollama](/PBA0wFxWcisw1oksuzecDkJhnDb)
+    - ● [VLLM](/PQjVwLNazinsOAkzmc0cXNGYnO5)（2,475 字）
+    - ○ [Sglang](/AzaewgyTei3V2hkBdhUcbC88nDh)
+  - ● [分布式训练](/GOrAwCx42i4FuXkVgtqcvw4qnDh)（2,369 字）
+    - ● [Torch 分布式](/O82DwHJjBiZ8O6k7ybHcq0JBneg)（21,831 字）
+    - ● [deepspeed](/RVbfwRoWZiwp6XkySiucr5npnUb)（506 字）
+    - ○ [accelerator](/Vw1qw3dXiiYvWSkJjx8cuzu8nQd)
+- ○ [AI Tool](/UbBEwzySoiuRIqk6T4bcCEVCnlb)
+  - ○ [HuggingFace](/G42ww1YkAiIzGFkEwcIcJLvTn2q)
+    - ● [tokenizers](/Mlr7wfMuHiUZlMkx0IScUG5jnDh)（2,740 字）
+    - ● [transfomer](/Eiy4wYiASiLWaNkoE37c8y32nkw)（3,122 字）
+    - ○ [trl](/JnKtwNfy1iy68akplHZcgDC9nLg)
+    - ○ [peft](/F9Y7wNMJUivSvlk88Ehci03pnXf)
+  - ○ [Dataset](/HT1XwsdJ6iQC8skDKXDc95Cvnkc)
+    - ○ [Dataset](/JCnnw69obiTm3qkJSw9cU025n0N)
+    - ○ [Pytorch dataset](/PUgUwJMY8iPf35kp21xcSsA4nZd)
+    - ○ [TF dataset](/InNdw4ny8i1w6VkagJwcKsnNnhh)
+  - ● [Wandb](/Ot0SweY64iZCo3kzFiXcxGUunIg)（4,501 字）
+  - ○ [ffmpeg](/IxIIwXdvxivMUfkmhvtcEY5vnWc)
+  - ◐ [Torchsummary](/PZqMwZPhWiM3AmkifExcs16jn8b)
+- ○ [Code](/YlFywn925ih4gPk1z39caYurnAc)
+  - ● [深度学习项目模板](/EfK4w44C9iQmfFksmTtc8zhNnSb)（8,681 字）
+  - ○ [Pytorch](/Bq9WwxvLniyE6GkJDnccFosanne)
+    - ● [torch.nn.Module](/XQtVwh7haipHXukwabKcWcnIn3f)（624 字）
+    - ● [torch.autograd.grad()](/M5VYwBbWfikj9wkkpTtct0Wcntc)（3,267 字）
+    - ● [torch.einsum()](/XvaDw7b62ifcHykUQ4Hcbmq0nxe)（6,039 字）
+    - ● [Torch 维度变换](/OoiZw0vAAigdcRk9sx5cfGbTnRd)（835 字）
+    - ◐ [Pytorch中clone(),copy_(),detach(),.data的辨析与应用](/RjQSwqjm9iUKckkcc39cz2k6nle)
+  - ● [Python](/QH4HwjpiJiI0XOkJYGuc73Q0nih)（3,863 字）
+    - ◐ [类](/RV7JwPVQoiHGeLkqaQDcUx0Tn9g)
+    - ● [调试](/DpHxwkCJciU718kmZugch6y7nUc)（1,591 字）
+    - ○ [项目管理/python工程](/EXjMwjnEXi2jlrkdNd6cLZSJnCh)
+      - ● [包管理](/F2ZKwb3tgiLJu7k6oGpcxGWYn3b)（3,143 字）
+      - ● [变量管理](/NQ60wZumXijKcmk8YRDcBi2wnBf)（461 字）
+      - ● [项目管理](/MdynwhnY9iebYik9mlfccL7Tnvd)（6,379 字）
+    - ● [进程，线程，协程](/QqV1wJpuaiqiIzkZ0TacVoodnIe)（7,169 字）
+  - ○ [Numpy](/MJGwwBDU2i2uljki5pucovlKnmh)
+  - ● [C++](/Nk0UwvAitiT43dktCrjcbfQYnXe)（375 字）
+    - ● [项目管理](/X0a7wrcMMiZEm2k3YJtc458nnVe)（3,483 字）
+- ○ [数据存储](/Ahh7w3EaKi2uGckHo4fcQGJGnIc)
+  - ● [HDF5](/TkOywhKUxiiD8wkxPVjcj9Y0nnh)（1,734 字）
+  - ○ [json&jsonl](/AoPJwMhVTi3CxRkDKMJcePQVnrP)
+  - ○ [.npy](/NfGswfryWiDL03keWvxc8biYnnb)
+  - ○ [.yml](/E8CIw8I7YiB46lkV2VRcFHlqnWe)
+  - ● [pickle(.pkl)](/Xywyw5WIdi20lqkJnIjcmAK2niU)（1,675 字）
+- ● [训练](/LG0wwzWEYiqQnlkXr5wcYnmfnyc)（1,060 字）
+  - ● [SFT](/Zj1SwvEe4ivGMFkAaXicu9CMnRd)（1,733 字）
+  - ○ [RL](/ZA9BwakTpi5cc1kIgBecyjODnSg)
+- ● [Ensembles](/Q5hHwklxLiiVhqkvOeicSY38nPd)（2,878 字）
+- ● [Uncertainty](/DWMBwPcdLiFOw0k2mfucikrPnqk)（2,802 字）
+- ● [Optimizer&scheduler](/Y3kKwPqmmikZYQknNaqch5PFnCS)（95 字）
+- ◐ [其他笔记文件](/Q80ewnX8himQL9kTOz1c1M9Pn6Y)
+- ○ [My Project](/NCo9wVTZMicgAekh19QcpOyHnCe)
+  - ◐ [SimulationClaw](/IIBBwvxCtidbl8k4okhcmGnfnye)
+- ◐ [持续学习](/AUbLwcHkcimja0kZvPycJzqmnYH)
+  - ◐ [Simple Recipe Works: Vision-Language-Action Models are Natural Continual Learners with Reinforcement Learning](/NTLXwhEusiuQiek3vbAccrMFnPL)

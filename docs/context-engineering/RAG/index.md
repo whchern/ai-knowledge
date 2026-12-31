@@ -1,6 +1,7 @@
 ---
 title: "RAG"
 order: 1
+updated: 2024-09-29
 ---
 
 ## 检索增强生成技术（Retrieval-Augmented Generation，RAG）

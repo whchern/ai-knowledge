@@ -1,6 +1,7 @@
 ---
 title: "Flamingo"
 order: 0
+updated: 2025-08-07
 ---
 
 ## [模型结构](https://arxiv.org/pdf/2204.14198)

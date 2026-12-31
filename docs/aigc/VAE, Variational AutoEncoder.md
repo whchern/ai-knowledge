@@ -1,6 +1,7 @@
 ---
 title: "VAE, Variational AutoEncoder"
 order: 0
+updated: 2026-03-31
 ---
 
 ## AE，AutoEncoder（自编码器）

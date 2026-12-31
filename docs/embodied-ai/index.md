@@ -1,6 +1,7 @@
 ---
 title: "Embodied AI"
 order: 16
+updated: 2025-08-05
 ---
 
 机器人发展：

@@ -1,6 +1,7 @@
 ---
 title: "Activate Funtion"
 order: 1
+updated: 2026-05-21
 ---
 
 ## 非线性激活函数

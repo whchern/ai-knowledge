@@ -1,6 +1,7 @@
 ---
 title: "Torch 维度变换"
 order: 3
+updated: 2025-08-14
 ---
 
 ## .reshape/.view区别

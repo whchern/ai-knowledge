@@ -1,6 +1,7 @@
 ---
 title: "C++"
 order: 4
+updated: 2025-09-09
 ---
 
 ## c++安装

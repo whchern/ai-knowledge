@@ -1,6 +1,7 @@
 ---
 title: "Sim2real"
 order: 4
+updated: 2026-05-17
 ---
 
 sim2real的全称是simulation to reality，是强化学习的一个分支，同时也属于transfer learning的一种。主要解决的问题是机器人领域中，直接让机器人或者机械臂在现实环境中与环境进行交互、采样时，会出现以下两个比较严重的问题：

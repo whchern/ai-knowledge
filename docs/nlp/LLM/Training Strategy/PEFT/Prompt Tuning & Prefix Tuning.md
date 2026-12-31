@@ -1,6 +1,7 @@
 ---
 title: "Prompt Tuning & Prefix Tuning"
 order: 1
+updated: 2026-03-01
 ---
 
 这两种方法都属于 PEFT 中的“增加式”（Additive）微调。它们的共同点是：**冻结原始参），只在输入端或内部层增加输入前缀。**

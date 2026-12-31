@@ -80,7 +80,8 @@ function walk(dir) {
 const today = new Date().toISOString().slice(0, 10)
 const docs = walk(DOCS).map((abs) => {
   const rel = path.relative(SITE, abs).replaceAll(path.sep, '/')
-  const page = '/' + rel.slice('docs/'.length).replace(/\.md$/, '')
+  // 目录首页 index.md 归一化为目录本身，与 token_map 的 page 对齐
+  const page = '/' + rel.slice('docs/'.length).replace(/\.md$/, '').replace(/\/index$/, '')
   const raw = fs.readFileSync(abs, 'utf8')
   const title = raw.match(/^title:\s*["']?(.+?)["']?\s*$/m)?.[1]?.trim()
     || path.basename(abs, '.md')

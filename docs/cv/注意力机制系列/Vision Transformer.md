@@ -1,6 +1,7 @@
 ---
 title: "Vision Transformer"
 order: 0
+updated: 2025-08-06
 ---
 
 ## VIT

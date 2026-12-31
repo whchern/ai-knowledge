@@ -1,6 +1,7 @@
 ---
 title: "AutoGen"
 order: 0
+updated: 2026-03-08
 ---
 
 ## 核心机制 (`0.7.4`)

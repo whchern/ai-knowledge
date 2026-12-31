@@ -1,6 +1,7 @@
 ---
 title: "torch.autograd.grad()"
 order: 1
+updated: 2025-08-14
 ---
 
 ## torch.autograd.grad()[[1](https://zhuanlan.zhihu.com/p/530879775)][[2](https://blog.csdn.net/THUChina/article/details/112597379)]

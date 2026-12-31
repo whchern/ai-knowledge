@@ -1,6 +1,7 @@
 ---
 title: "VLA Model"
 order: 2
+updated: 2026-09-12
 ---
 
 ## OpenVLA

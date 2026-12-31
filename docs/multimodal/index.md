@@ -1,6 +1,7 @@
 ---
 title: "MultiModal"
 order: 8
+updated: 2024-10-26
 ---
 
 \>>>[An Introduction to Vision-Language Modeling](https://arxiv.org/pdf/2405.17247)&lt;&lt;&lt;

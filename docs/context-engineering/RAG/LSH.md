@@ -1,6 +1,7 @@
 ---
 title: "LSH"
 order: 0
+updated: 2026-03-04
 ---
 
 ## 局部敏感哈希(Locality-Sensitive Hashing，LSH)

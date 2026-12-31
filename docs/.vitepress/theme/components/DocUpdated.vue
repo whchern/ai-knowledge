@@ -2,12 +2,18 @@
 import { computed } from 'vue'
 import { useData } from 'vitepress'
 
-// git 提供的页面最后提交时间戳（config lastUpdated: true）
-const { page } = useData()
+// 日期来源优先级：
+// 1. frontmatter.updated —— 迁移文档的飞书真实编辑时间
+// 2. git 最后提交时间 —— 新写/后续编辑的文档（迁移提交固定在 2026-12-31，晚于它的 git 日期视为真实更新）
+const { page, frontmatter } = useData()
 const dateStr = computed(() => {
   const ts = page.value.lastUpdated
-  if (!ts) return ''
-  return new Date(ts).toISOString().slice(0, 10)
+  const gitDate = ts ? new Date(ts).toISOString().slice(0, 10) : ''
+  if (gitDate && gitDate > '2026-12-31') return gitDate
+  const fm = frontmatter.value.updated
+  // frontmatter 日期可能被 YAML 解析成 Date 对象，统一格式化为 YYYY-MM-DD
+  const fmDate = fm ? new Date(fm).toISOString().slice(0, 10) : ''
+  return fmDate || gitDate || ''
 })
 </script>
 

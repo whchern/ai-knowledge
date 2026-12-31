@@ -1,6 +1,7 @@
 ---
 title: "image segmentation"
 order: 4
+updated: 2025-08-18
 ---
 
 ## 图像分类（image classification）

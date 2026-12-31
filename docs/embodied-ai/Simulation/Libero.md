@@ -1,6 +1,7 @@
 ---
 title: "Libero"
 order: 0
+updated: 2025-10-21
 ---
 
 LIBERO是具身智能VLA领域常用的评测基准，其基于RoboSuite，而RoboSuite又基于Mujoco引擎。

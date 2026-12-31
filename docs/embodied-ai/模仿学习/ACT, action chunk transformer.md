@@ -1,6 +1,7 @@
 ---
 title: "ACT, action chunk transformer"
 order: 1
+updated: 2026-05-21
 ---
 
 ## 模型结构

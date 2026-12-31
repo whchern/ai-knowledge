@@ -1,6 +1,7 @@
 ---
 title: "Qwen-Agent"
 order: 2
+updated: 2026-03-08
 ---
 
 - 项目地址：https://github.com/QwenLM/Qwen-Agent

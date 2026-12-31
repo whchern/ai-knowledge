@@ -1,6 +1,7 @@
 ---
 title: "DeepSeek"
 order: 3
+updated: 2025-02-05
 ---
 
 ## [DeepSeekMOE](https://arxiv.org/pdf/2401.06066)

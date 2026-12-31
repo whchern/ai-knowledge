@@ -1,6 +1,7 @@
 ---
 title: "Flow matching"
 order: 2
+updated: 2026-04-23
 ---
 
 ## Normalization Flow

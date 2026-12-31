@@ -1,6 +1,7 @@
 ---
 title: "Agent Paradigm"
 order: 0
+updated: 2026-03-08
 ---
 
 ## [ReAct](https://arxiv.org/pdf/2210.03629)

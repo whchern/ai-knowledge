@@ -1,6 +1,7 @@
 ---
 title: "End2End 算法"
 order: 3
+updated: 2025-08-12
 ---
 
 ## 优缺点

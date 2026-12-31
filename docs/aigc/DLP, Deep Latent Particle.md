@@ -1,6 +1,7 @@
 ---
 title: "DLP, Deep Latent Particle"
 order: 1
+updated: 2026-03-16
 ---
 
 [Unsupervised Image Representation Learning with Deep Latent Particles](https://www.alphaxiv.org/abs/2205.15821)

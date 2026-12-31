@@ -1,6 +1,7 @@
 ---
 title: "Policy Gradient"
 order: 0
+updated: 2026-03-18
 ---
 
 ## 策略梯度(Vanilla Policy Gradient Methods)

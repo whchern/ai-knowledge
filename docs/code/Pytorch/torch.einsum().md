@@ -1,6 +1,7 @@
 ---
 title: "torch.einsum()"
 order: 2
+updated: 2026-02-23
 ---
 
 ## einsum is all you needed！

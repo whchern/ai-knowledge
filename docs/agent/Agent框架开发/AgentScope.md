@@ -1,6 +1,7 @@
 ---
 title: "AgentScope"
 order: 1
+updated: 2026-03-08
 ---
 
 - [Agent开源框架对比，agentscope、modelscope-agent、qwen-agent？](https://www.zhihu.com/question/663257446/answer/1966237381184185809)

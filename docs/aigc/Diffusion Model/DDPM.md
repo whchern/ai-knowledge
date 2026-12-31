@@ -1,6 +1,7 @@
 ---
 title: "DDPM"
 order: 0
+updated: 2025-12-17
 ---
 
 ## 去噪扩散概率模型（Denoising Diffusion Probabilistic Models，[DDPM](https://arxiv.org/pdf/2006.11239)）

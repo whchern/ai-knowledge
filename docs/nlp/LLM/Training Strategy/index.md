@@ -1,6 +1,7 @@
 ---
 title: "Training Strategy"
 order: 3
+updated: 2026-03-19
 ---
 
 ## Loss 判定训练效果

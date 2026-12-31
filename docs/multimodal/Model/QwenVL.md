@@ -1,6 +1,7 @@
 ---
 title: "QwenVL"
 order: 4
+updated: 2026-03-24
 ---
 
 ## [Qwen-VL](https://arxiv.org/pdf/2308.12966): A Versatile Vision-Language Model for Understanding, Localization, Text Reading, and Beyond

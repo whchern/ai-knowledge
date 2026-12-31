@@ -1,6 +1,7 @@
 ---
 title: "SFT"
 order: 1
+updated: 2026-04-17
 ---
 
 [大模型SFT 22条实践经验，干活效率翻倍](https://mp.weixin.qq.com/s/XgAIsVQotlf5dfUlbn1t0w)

@@ -1,6 +1,7 @@
 ---
 title: "LangGraph"
 order: 3
+updated: 2026-03-14
 ---
 
 <strong>[tutorial]</strong>https://langgraph.com.cn/index.html

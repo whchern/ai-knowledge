@@ -1,6 +1,7 @@
 ---
 title: "DocDescribe"
 order: 0
+updated: 2025-08-17
 ---
 
 > AI空间整理AI领域的基本知识，重构AI大厦地基。

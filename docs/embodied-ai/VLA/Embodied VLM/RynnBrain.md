@@ -1,6 +1,7 @@
 ---
 title: "RynnBrain"
 order: 0
+updated: 2026-03-18
 ---
 
 [RynnBrain: Open Embodied Foundation Models](https://www.alphaxiv.org/abs/2602.14979?chatId=019cffc7-8d95-705e-a12d-f3d1c4cd638c)

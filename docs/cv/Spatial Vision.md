@@ -1,6 +1,7 @@
 ---
 title: "Spatial Vision"
 order: 5
+updated: 2025-08-17
 ---
 
 ## Camera 

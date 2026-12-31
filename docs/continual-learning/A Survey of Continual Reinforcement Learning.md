@@ -1,6 +1,7 @@
 ---
 title: "A Survey of Continual Reinforcement Learning"
 order: 1
+updated: 2026-03-19
 ---
 
 ## continual learning 

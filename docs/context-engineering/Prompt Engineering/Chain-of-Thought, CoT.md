@@ -1,6 +1,7 @@
 ---
 title: "Chain-of-Thought, CoT"
 order: 0
+updated: 2026-03-02
 ---
 
 ## [Chain-of-Thought, CoT](https://export.arxiv.org/pdf/2201.11903v6.pdf)

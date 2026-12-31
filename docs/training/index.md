@@ -1,6 +1,7 @@
 ---
 title: "训练"
 order: 22
+updated: 2025-02-11
 ---
 
 ## 半监督（Semi-Supervised）

@@ -1,6 +1,7 @@
 ---
 title: "Diffusion Model"
 order: 3
+updated: 2026-01-20
 ---
 
 - 单粒子随机扩散方程（朗之万动力学）：

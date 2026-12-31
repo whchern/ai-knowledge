@@ -1,6 +1,7 @@
 ---
 title: "Chat template"
 order: 1
+updated: 2025-09-24
 ---
 
 ## Jinja2 

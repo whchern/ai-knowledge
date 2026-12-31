@@ -1,6 +1,7 @@
 ---
 title: "torch.nn.Module"
 order: 0
+updated: 2025-08-28
 ---
 
 ## \_\_call\_\_() 与 forward()

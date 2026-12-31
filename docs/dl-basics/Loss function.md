@@ -1,6 +1,7 @@
 ---
 title: "Loss function"
 order: 2
+updated: 2026-10-14
 ---
 
 ## Focal loss

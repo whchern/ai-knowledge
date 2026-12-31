@@ -1,6 +1,7 @@
 ---
 title: "Normalization Method"
 order: 1
+updated: 2025-08-06
 ---
 
 使用 Normalization（归一化） 的主要目的，是在深度神经网络训练过程中 稳定和加速训练，同时在一定程度上 提升模型的泛化能力。

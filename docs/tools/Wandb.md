@@ -1,6 +1,7 @@
 ---
 title: "Wandb"
 order: 2
+updated: 2025-09-20
 ---
 
 [**weights&biases**](https://blog.csdn.net/shinuone/article/details/138538792)

@@ -1,6 +1,7 @@
 ---
 title: "Loss Function"
 order: 6
+updated: 2025-02-22
 ---
 
 ## Structure Similarity Index Measure，SSIM(结构衡量指标)

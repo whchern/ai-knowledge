@@ -1,6 +1,7 @@
 ---
 title: "PEFT"
 order: 2
+updated: 2026-03-01
 ---
 
 **PEFT** 是 **Parameter-Efficient Fine-Tuning** 的缩写，即**参数高效微调**。

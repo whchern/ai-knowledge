@@ -1,6 +1,7 @@
 ---
 title: "Diffusion Policy"
 order: 0
+updated: 2026-05-21
 ---
 
 ## [Diffusion Policy](https://arxiv.org/pdf/2303.04137v4)

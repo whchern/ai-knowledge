@@ -1,6 +1,7 @@
 ---
 title: "Positional Encoding"
 order: 0
+updated: 2025-08-12
 ---
 
 RNN的结构包含了序列的时序信息，而Transformer却完全把时序信息给丢掉了，比如“他欠我100万”，和“我欠他100万”，两者的意思千差万别，因此，Transformer的位置编码(Positional Encoding)被用于解决时序位置的问题。

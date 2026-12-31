@@ -1,6 +1,7 @@
 ---
 title: "AIGC 如何控制手部生成"
 order: 5
+updated: 2025-08-28
 ---
 
 [HandRefiner：解决AI图像生成中手部畸形的问题](https://zhuanlan.zhihu.com/p/675726555)

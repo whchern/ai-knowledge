@@ -1,6 +1,7 @@
 ---
 title: "Attention"
 order: 2
+updated: 2026-02-26
 ---
 
 ### 算法原理

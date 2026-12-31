@@ -1,6 +1,7 @@
 ---
 title: "Beam Search"
 order: 0
+updated: 2026-02-28
 ---
 
 Check : https://www.cnblogs.com/dangui/p/14691132.html

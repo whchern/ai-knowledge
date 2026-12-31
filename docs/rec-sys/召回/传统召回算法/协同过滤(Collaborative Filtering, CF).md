@@ -1,6 +1,7 @@
 ---
 title: "协同过滤(Collaborative Filtering, CF)"
 order: 0
+updated: 2024-09-19
 ---
 
 ## 基于物料属性协调过滤

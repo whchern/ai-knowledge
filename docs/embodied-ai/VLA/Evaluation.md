@@ -1,6 +1,7 @@
 ---
 title: "Evaluation"
 order: 3
+updated: 2025-09-21
 ---
 
 ## VLA benchmark 常见的数据格式

@@ -1,6 +1,7 @@
 ---
 title: "InternVL"
 order: 3
+updated: 2025-08-07
 ---
 
 ## [InternVL](https://arxiv.org/pdf/2312.14238): Scaling up Vision Foundation Models and Aligning for Generic Visual-Linguistic Tasks

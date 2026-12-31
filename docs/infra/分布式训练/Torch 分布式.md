@@ -1,6 +1,7 @@
 ---
 title: "Torch 分布式"
 order: 0
+updated: 2025-12-29
 ---
 
 ## [Pytorch 分布式通信原语](https://zhuanlan.zhihu.com/p/478953028)

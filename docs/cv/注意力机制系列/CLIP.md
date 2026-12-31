@@ -1,6 +1,7 @@
 ---
 title: "CLIP"
 order: 2
+updated: 2025-08-07
 ---
 
 ## [CLIP](https://arxiv.org/pdf/2103.00020)

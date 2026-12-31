@@ -2,7 +2,9 @@
  * 动态侧边栏：扫描 docs/ 目录结构自动生成。
  * - 目录 -> 分组（目录内有 index.md 则分组可点击跳转）
  * - md 文件 -> 页面项，标题取 frontmatter title，缺失则用文件名
- * - 排序：frontmatter 的 order 字段（越小越靠前），无 order 的排后面按名称排
+ * - 排序：frontmatter 的 order 字段（越小越靠前，与飞书知识库原始顺序一致），
+ *   页面用自身 order，目录用其 index.md 的 order；无 order 的排后面按名称排
+ * - 折叠：所有层级默认折叠
  * - 新增文档只需放进对应目录，无需改配置
  */
 import fs from 'node:fs'
@@ -38,8 +40,7 @@ function readMeta(file) {
 
 function buildDir(absDir, relDir, depth) {
   const entries = fs.readdirSync(absDir, { withFileTypes: true })
-  const pages = []
-  const sections = []
+  const items = [] // 页面与分组混排，按 order 恢复原树序
   let indexLink = null
 
   for (const e of entries) {
@@ -50,11 +51,14 @@ function buildDir(absDir, relDir, depth) {
       const sub = buildDir(abs, path.join(relDir, e.name), depth + 1)
       if (sub.items.length || sub.indexLink) {
         const isTop = depth === 0
-        sections.push({
+        // 目录 order 取其 index.md frontmatter（restructure 按飞书树序写入）
+        const order = sub.indexMeta.order
+        items.push({
           text: isTop ? SECTION_TITLES[e.name] || e.name : e.name,
           link: sub.indexLink || undefined,
-          collapsed: !isTop,
+          collapsed: true, // 下级默认折叠
           items: sub.items,
+          order,
         })
       }
     } else if (e.name.endsWith('.md')) {
@@ -66,17 +70,16 @@ function buildDir(absDir, relDir, depth) {
       const meta = readMeta(abs)
       const link =
         '/' + path.join(relDir, e.name).replaceAll(path.sep, '/').replace(/\.md$/, '')
-      pages.push({ text: meta.title, link, order: meta.order })
+      items.push({ text: meta.title, link, order: meta.order })
     }
   }
 
-  pages.sort((a, b) => a.order - b.order || a.text.localeCompare(b.text, 'zh'))
-  sections.sort((a, b) => a.text.localeCompare(b.text, 'zh'))
-  // 分组排在页面之后（有 index 的分组仍保持其子项顺序）
-  return { items: [...pages, ...sections], indexLink }
+  items.sort((a, b) => a.order - b.order || a.text.localeCompare(b.text, 'zh'))
+  return {
+    items,
+    indexLink,
+    indexMeta: readMeta(path.join(absDir, 'index.md')),
+  }
 }
 
-export const sidebar = buildDir(DOCS_DIR, '', 0).items.map((s) => ({
-  ...s,
-  collapsed: false, // 顶层分组默认展开
-}))
+export const sidebar = buildDir(DOCS_DIR, '', 0).items

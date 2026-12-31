@@ -1,6 +1,7 @@
 ---
 title: "Simulation"
 order: 10
+updated: 2025-10-12
 ---
 
 ## 仿真基础概念

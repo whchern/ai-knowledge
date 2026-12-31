@@ -1,6 +1,7 @@
 ---
 title: "LLM训练成本"
 order: 1
+updated: 2026-02-18
 ---
 
 ## LLM计算量

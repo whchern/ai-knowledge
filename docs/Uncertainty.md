@@ -1,6 +1,7 @@
 ---
 title: "Uncertainty"
 order: 24
+updated: 2024-11-20
 ---
 
 ## Randomized Prior Function（RPF）

@@ -1,6 +1,7 @@
 ---
 title: "Ensembles"
 order: 23
+updated: 2024-11-13
 ---
 
 ## Boosting/串行集成学习方法

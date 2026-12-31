@@ -1,6 +1,7 @@
 ---
 title: "tokenizers"
 order: 0
+updated: 2025-08-13
 ---
 
 https://hugging-face.cn/docs/tokenizers/components

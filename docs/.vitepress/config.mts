@@ -49,7 +49,7 @@ export default withMermaid(
         }
       },
       socialLinks: [
-        { icon: 'github', link: 'https://github.com/YOUR_GITHUB_NAME/ai-knowledge' }
+        { icon: 'github', link: 'https://github.com/whchern/ai-knowledge' }
       ],
       outline: { level: [2, 4] },
       docFooter: { prev: '上一篇', next: '下一篇' },

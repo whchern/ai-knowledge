@@ -6,7 +6,7 @@ updated: 2026-03-19
 
 [R](https://www.alphaxiv.org/abs/2505.09925?chatId=019d0406-43e9-7efe-ab62-905bef1215ec)[einforced interactive continual learning via real-time noisy human feedback](https://www.alphaxiv.org/abs/2505.09925?chatId=019d0406-43e9-7efe-ab62-905bef1215ec)
 
-![](/assets/VlyNbnkMkouwkZxV8RMcZr5znnd.png)
+![](/assets/continual-learning/RiCL/01.png)
 
 1. **Insight**
 

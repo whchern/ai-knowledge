@@ -11,12 +11,12 @@
 ai-knowledge-site/
 ├── docs/
 │   ├── .vitepress/          # 站点配置（config.mts）+ 自定义主题（theme/）+ 动态侧边栏（sidebar.mts）
-│   ├── assets/              # 全部图片（380 张）
+│   ├── public/assets/       # 全部图片（380 张，按 分类/文档名/序号 归档）
 │   ├── math/ nlp/ cv/ ...   # 28 个主题域目录（沿用原飞书知识库层级）
 │   ├── notes/               # 自由笔记区
 │   ├── index.md             # 首页（含更新热力图）
 │   └── map.md               # 全站地图
-├── scripts/                 # 迁移/数据脚本（build_content.py 为历史迁移脚本，日常不用）
+├── scripts/                 # 站点数据脚本（gen_activity.mjs 生成热力图数据，构建时自动跑）
 └── .github/workflows/deploy.yml   # push 自动部署
 ```
 
@@ -36,7 +36,7 @@ title: 你的文档标题
 - **文件名 = URL**：`docs/nlp/位置编码.md` → `/nlp/位置编码.html`
 - 目录里放 `index.md` 可作为该分组的介绍页
 - frontmatter 加 `order: 数字` 可控制排序（越小越靠前）
-- 图片放 `docs/assets/`，引用 `![说明](/assets/图片名.png)`
+- 图片放 `docs/public/assets/<分类>/<文档名>/`，引用 `![说明](/assets/<分类>/<文档名>/01.png)`
 - Markdown 里可直接内嵌 Vue 组件做动态可视化
 
 详细说明见站内「我的笔记 → 如何新增文档」。

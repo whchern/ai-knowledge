@@ -54,7 +54,7 @@ Otherwise, MPI needs to be compiled and installed on the machine.
 
 ### P2P communication
 
-![](/assets/YmsIbCyP8oh7qhx65zOcdWJ6nBf.png)
+![](/assets/infra/分布式训练/Torch 分布式/01.png)
 
 ```Python
 def run(rank_id, size):tensor = torch.zeros(1)
@@ -113,7 +113,7 @@ if __name__ == "__main__":
 
 - **broadcast**
 
-  ![](/assets/IhUGbKLWEoWK2Vxmi8vcWLqQntb.png)
+  ![](/assets/infra/分布式训练/Torch 分布式/02.png)
 
   - **Rank0节点广播到所有0-3所有节点**
   - 在pytorch中通过`torch.distributed.broadcast(tensor, src, group=None, async_op=False)` 来broadcast通信。
@@ -124,7 +124,7 @@ if __name__ == "__main__":
     - `async_op`：若为 `True`，返回一个 `Work` 对象，需调用 `wait()` 等待异步操作完成。
 - **scatter**
 
-  ![](/assets/GrPWbzQCaoDt7DxeIXBcLfa8ngc.png)
+  ![](/assets/infra/分布式训练/Torch 分布式/03.png)
 
   - **rank0上的list分发到0-3节点**
   - 在pytorch中通过`torch.distributed.scatter(tensor, scatter_list=None, src=0, group=None, async_op=False)` 来实现scatter通信。
@@ -134,7 +134,7 @@ if __name__ == "__main__":
     - 参数src设置哪个rank进行scatter，默认为rank 0；
 - **gather**
 
-  ![](/assets/PGtBbN80foVc90xoY1gcj48bnec.png)
+  ![](/assets/infra/分布式训练/Torch 分布式/04.png)
 
   - **其他节点汇集到rank0**
   - 在pytorch中通过`torch.distributed.gather(tensor, gather_list=None, dst=0, group=None, async_op=False) `来实现gather的通信；
@@ -144,7 +144,7 @@ if __name__ == "__main__":
     - dst为汇聚目标节点
 - **reduce**
 
-  ![](/assets/NjIzbB8oQoGBmTxztYccgYEKnth.png)
+  ![](/assets/infra/分布式训练/Torch 分布式/05.png)
 
   - **汇集后在rank0节点运算**
   - 在pytorch中通过`torch.distributed.reduce(tensor, dst, op=&lt;ReduceOp.SUM: 0>, group=None, async_op=False)`来实现reduce通信；
@@ -154,18 +154,18 @@ if __name__ == "__main__":
     - 参数op为reduce的计算方式，pytorch中支持的计算方式有SUM, PRODUCT, MIN, MAX, BAND, BOR, and BXOR
 - **all-gather**
 
-  ![](/assets/I8ZybYJkZoTsPdx7p82cmeEXnge.png)
+  ![](/assets/infra/分布式训练/Torch 分布式/06.png)
 
   - `torch.distributed.all_gather(tensor_list, tensor, group=None, async_op=False)`
 - **all-reduce**
 
-  ![](/assets/AllybHoOho6jj7xLbHHcnyPHnrg.png)
+  ![](/assets/infra/分布式训练/Torch 分布式/07.png)
 
   - `torch.distributed.all_reduce(tensor, op=&lt;ReduceOp.SUM: 0>, group=None, async_op=False) `
 
 ## Amp, automatic mixed precision 自动混合精度
 
-![](/assets/UbTzbpgnJo7UCox6OV5c5VQPnuP.png)
+![](/assets/infra/分布式训练/Torch 分布式/08.png)
 
 ```Python
 # with torch.autocast(device_type="cuda"):
@@ -255,24 +255,24 @@ for epoch in range(num_epochs):
    
       
       
-      ![通过环状通信实现 reduce-scatter](/assets/PmaAbP3XVoB2ewx2gxccefcdnTg.png)
+      ![通过环状通信实现 reduce-scatter](/assets/infra/分布式训练/Torch 分布式/09.png)
       
       
-      ![经过四次reduce-scatter之后，每个节点都拥有某一块位置的全量数据，接下来要做的就是把每个数据块的值同步到每个节点。](/assets/XlEobT3P8oTANKxTwCyc8m0Inab.png)
+      ![经过四次reduce-scatter之后，每个节点都拥有某一块位置的全量数据，接下来要做的就是把每个数据块的值同步到每个节点。](/assets/infra/分布式训练/Torch 分布式/10.png)
       
       
    2. all-gather
    
-      ![](/assets/UUKHbVoqFoo90CxEkJgctVpenAd.png)
+      ![](/assets/infra/分布式训练/Torch 分布式/11.png)
    3. Ring All-Reduce
 
-![all-reduce 可以通过 reduce-scatter 和 all-gather 这两个更基本的集群通信操作来实现。基于 ring 状通信可以高效的实现 reduce-scatter 和 all-gather](/assets/Qp9RbUjZgoCP3oxlhuVcnUTFnTd.png)
+![all-reduce 可以通过 reduce-scatter 和 all-gather 这两个更基本的集群通信操作来实现。基于 ring 状通信可以高效的实现 reduce-scatter 和 all-gather](/assets/infra/分布式训练/Torch 分布式/12.png)
 
 1. **参数服务器，Parameter Server**
 
-   ![参数同步策略](/assets/MSkrbdkYxoZ2yWxcQspcQVLTnKe.png)
+   ![参数同步策略](/assets/infra/分布式训练/Torch 分布式/13.png)
 
-   ![将训练拆分为一个master节点和多个worker节点，其中worker节点每轮迭代执行：从master pull参数 -> 加载训练数据 -> 计算梯度训练 -> push梯度到master -> 等待master完成一次全worker同步](/assets/Yf5Hb4lWXoQIHSxXfWIcH0rXnAb.png)
+   ![将训练拆分为一个master节点和多个worker节点，其中worker节点每轮迭代执行：从master pull参数 -> 加载训练数据 -> 计算梯度训练 -> push梯度到master -> 等待master完成一次全worker同步](/assets/infra/分布式训练/Torch 分布式/14.png)
 
    - 这种简单的”同步阻断”训练会导致同步时间占比较大，反而降低了计算效率，因此基于上面的流程又有了”异步非阻断式”训练过程，即每个worker用本地模型参数完成了多次梯度的计算后再重新pull模型参数。
 
@@ -315,7 +315,7 @@ DDP在整个训练过程中始终在卡间维持着模型参数和优化器状�
 - 经过这个同步过程之后，所有的卡的 models/optimizers 就都会保持一致的状态；
 
 
-![](/assets/A6z6b0QYcoXqTxxEi2DcxDd8nmc.png)
+![](/assets/infra/分布式训练/Torch 分布式/15.png)
 
 ```Python
 import torch.distributed as dist
@@ -611,7 +611,7 @@ torhrun 参数:
 
 1. FFN
 
-![](/assets/RTK5bpxj0osbfJxiNR3cEkzRn3e.png)
+![](/assets/infra/分布式训练/Torch 分布式/16.png)
 
 
 $$A=\begin{bmatrix} A_1, A_2\end{bmatrix}$$
@@ -633,23 +633,23 @@ $$B=\begin{bmatrix} B_1\\B_2\end{bmatrix}$$
   - $A_i$ 的列数 = $B_j$ 的行数
 
 
-![](/assets/DNCMbWxcaogM0BxXFmmcoP3sn4s.png)
+![](/assets/infra/分布式训练/Torch 分布式/17.png)
 
 $$\begin{split}f(X\cdot A)\cdot B&=f\left(X\begin{bmatrix}A_1,A_2\end{bmatrix}\right)\cdot\begin{bmatrix}B_1\\B_2\end{bmatrix}\\&=\begin{bmatrix}f(XA_1),f(XA_2)\end{bmatrix}\cdot\begin{bmatrix}B_1\\B_2\end{bmatrix}\\&=f(XA_1)\cdot B_1+f(XA_2)\cdot B_2\end{split}$$
 
 
 1. Attention
 
-![](/assets/QhOxbdcmuos44YxCBgIc0x0Unhh.png)
+![](/assets/infra/分布式训练/Torch 分布式/18.png)
 
-![](/assets/JgIlbI0JdoJXZRxu7yhcnnEcnhc.png)
+![](/assets/infra/分布式训练/Torch 分布式/19.png)
 
 
 #### 切分头并行 (Head Parallelism)
 - 将 **多头注意力**中的$n_\text{heads}$按 GPU 数切分
 
 
-![](/assets/WugqbnQ1NoBC9axKAbAcJEdxnFh.png)
+![](/assets/infra/分布式训练/Torch 分布式/20.png)
 
 
 ## FSDP

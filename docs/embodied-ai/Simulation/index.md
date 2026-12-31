@@ -15,7 +15,7 @@ updated: 2025-10-12
 
 ## Robosutie
 
-![](/assets/AUsHbTZrDottWaxxYducJuSanwf.png)
+![](/assets/embodied-ai/Simulation/_index/01.png)
 
 1. controller
 

@@ -130,49 +130,49 @@ updated: 2026-10-31
 
 ### 色彩空间
 
-![](/assets/HAaQbN7T2o7jKjxYGAQcIVfGnQd.png)
+![](/assets/embodied-ai/机器人基础/_index/01.png)
 
 ### IMU
 
 ### 激光雷达测距
 
 
-![](/assets/PZXmbso9zoUFTlx5hhxcTZIkng8.png)
+![](/assets/embodied-ai/机器人基础/_index/02.png)
 
 
-![](/assets/SzQCbVWnxoDrooxKt24cJwKJnEc.png)
+![](/assets/embodied-ai/机器人基础/_index/03.png)
 
 
 ### 状态/姿态估计
 
-![](/assets/AGfPb3aOzogVbtxnkK5cPsTJngh.png)
+![](/assets/embodied-ai/机器人基础/_index/04.png)
 
 #### 滤波器
 
 ## 机器人运动学
 
-![](/assets/Z2d2bG3Wyom6X2xW2WqcCD9wnSc.png)
+![](/assets/embodied-ai/机器人基础/_index/05.png)
 
 
-![](/assets/RB7GblffJo6s2rxCFDscxoZjnAb.png)
+![](/assets/embodied-ai/机器人基础/_index/06.png)
 
 
-![](/assets/GgrCb8AxuoZpkkxyxr0cinJTnrb.png)
+![](/assets/embodied-ai/机器人基础/_index/07.png)
 
 
-![](/assets/DBndbfBg0oT7bAx92IMcXVgqnpg.png)
+![](/assets/embodied-ai/机器人基础/_index/08.png)
 
 
-![](/assets/BmQYbdAdPoErhwxfaYrcwcjknmE.png)
+![](/assets/embodied-ai/机器人基础/_index/09.png)
 
 
 麦克拉姆轮运动学模型：
 
 
-![](/assets/G1AZbanHtojFMYxCS1ncVb5znJI.png)
+![](/assets/embodied-ai/机器人基础/_index/10.png)
 
 
-![](/assets/Kg2lbJsKIo1l1Yxf5uXc64ULnqe.png)
+![](/assets/embodied-ai/机器人基础/_index/11.png)
 
 
 ## 运动控制系统

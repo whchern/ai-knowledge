@@ -11,7 +11,7 @@ updated: 2025-12-17
 1. vae 把图像可学习的方式压缩到一个latent space
 2. diffusion 把图像通过n step 压缩成噪声，噪声再通过n step 去噪成图像
 
-![](/assets/UrMxb3gBwoJPvaxEMITcYQ74nTe.jpg)
+![](/assets/aigc/Diffusion Model/DDPM/01.jpg)
 
 ### **数据加噪**
 
@@ -71,7 +71,7 @@ $$\| \bm{\varepsilon}_t - \bm{\epsilon}_\theta(\bar{\alpha}_t \bm{x}_0 + \alpha_
 
 退一步来给出 $\bm{x}_t$原因：事先采样了 $\bm{\varepsilon}_t$，而 $\bm{\varepsilon}_t$ 跟 $\bar{\bm{\varepsilon}}_t$ 不是相互独立的，所以给定 $\bm{\varepsilon}_t$ 的情况下，不能完全独立地采样 $\bar{\bm{\varepsilon}}_t$。
 
-![](/assets/Q1iGbu0MOoY6r8xOTpfcVVUInpN.png)
+![](/assets/aigc/Diffusion Model/DDPM/02.png)
 
 ---
 
@@ -90,7 +90,7 @@ $$q(x_t|x_{t-1}) = \mathcal{N}(x_t; \sqrt{1-\beta_t}x_{t-1}, \beta_t I)$$
 $x_t = \sqrt{\bar \alpha_t}x_0 + \sqrt{1-\bar \alpha_t}\epsilon$ ==>查看右图
 
 
-![](/assets/BLVmbtd2ho9PbPxCn55clsymnid.png)
+![](/assets/aigc/Diffusion Model/DDPM/03.png)
 
 
 **反向过程：**
@@ -139,7 +139,7 @@ $$\begin{aligned}&= D_{\text{KL}}(\mathcal{N}(\mathbf{x}_{t-1}; \tilde{\boldsymb
 
 - $L_0$:
 
-  ![](/assets/YU9BbFA5ZotxTzxmenNcyjnznde.png)
+  ![](/assets/aigc/Diffusion Model/DDPM/04.png)
 
 简化后损失函数为：
 

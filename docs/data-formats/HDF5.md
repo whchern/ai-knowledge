@@ -15,7 +15,7 @@ updated: 2025-10-12
 
 HDF5的dataset虽然与Numpy的数组在接口上很相近，但是支持更多对外透明的存储特征，如数据压缩，误差检测，分块传输。
 
-![](/assets/RMNebOlRFoXaTmxclUgcfTAYnvc.png)
+![](/assets/data-formats/HDF5/01.png)
 
 > h5py是Python中用于读取和写入HDF5文件格式数据的软件包，HDF指的是层次型数据格式（HDF: Hierarchical Data Format），主要用于存储和管理大数据集和复杂数据对象的工具。存储后数据后缀为 **.hdf5**
 

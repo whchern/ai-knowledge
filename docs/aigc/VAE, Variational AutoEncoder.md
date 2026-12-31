@@ -9,7 +9,7 @@ updated: 2026-03-31
 - 编码器：数据$X$压缩为低微表示$z$。
 - 解码器：低维表示$z$恢复为数据$\hat{X}$。
 
-![](/assets/B2z1b7VXKoEP2PxYfVicWTImnPh.png)
+![](/assets/aigc/VAE, Variational AutoEncoder/01.png)
 
 ## VAE, Variational Auto-Encoders（变分自编码器）
 
@@ -20,7 +20,7 @@ updated: 2026-03-31
 2. 用生成器将$Z$映射到一组输出$\hat{X}=\{\hat{X}_1,\hat{X}_2,...,\hat{X}_k\}$
 
 
-![](/assets/DndSbWA70oXWLBxiH3xcaNy5nkd.png)
+![](/assets/aigc/VAE, Variational AutoEncoder/02.png)
 
 
 直接让$\hat{X}$与$X$尽量接近存在问题：
@@ -31,10 +31,10 @@ updated: 2026-03-31
 **实际实现结构**：利用两个神经网络建立两个概率密度分布模型
 
 
-![](/assets/EO4cbRnKioJTlqxeYjFc111bnDd.png)
+![](/assets/aigc/VAE, Variational AutoEncoder/03.png)
 
 
-![](/assets/HYsbbGGOboRDnaxD4uscb8n2nxc.png)
+![](/assets/aigc/VAE, Variational AutoEncoder/04.png)
 
 
 - 核心：假设$p(Z)$是正太分布，同时假设$p(Z|X_k)$也是正太分布。（每个采样点$X_k$获得一个专属它与$Z$的一个正太分布$p(Z|X_k)$）
@@ -47,7 +47,7 @@ updated: 2026-03-31
 据生成的隐变量$Z$的变分概率分布$p(Z)$，还原生成原始数据的近似概率分布$p(\hat X|Z)$，称为生成器 (生成网络)
 
 
-![](/assets/StRIbq7oVooViMxfQ5bc0jounu2.png)
+![](/assets/aigc/VAE, Variational AutoEncoder/05.png)
 
 
 - 在训练的过程中，**模型为了重构得更好，会趋向于让方差为0，模型会慢慢退化成普通的AutoEncoder**，噪声不再起作用，当方差为0，模型失去了随机性，不管怎么采样都只是得到确定的结果（也就是均值，只拟合一个均值要比拟合多个要容易）。
@@ -60,7 +60,7 @@ $$\begin{align}p(Z) &= \sum_X p(Z|X)p(X) \\     &= \sum_X \mathcal{N}(0, I)p(X) 
   - 假设所有$p(Z|X)$为标准正太分布：则$p(Z)$为标准正太分布
   
   
-  ![](/assets/PvU0bxYohoTBbTx040Ucf2EXndV.png)
+  ![](/assets/aigc/VAE, Variational AutoEncoder/06.png)
   
   
 
@@ -87,11 +87,11 @@ $$\frac{1}{\sqrt{2\pi\sigma^2}} \exp\left( -\frac{(z-\mu)^2}{2\sigma^2} \right) 
 - **计算方差的网络用于动态调节噪声的强度的**。直觉上来想，当decoder还没有训练好时（重构误差远大于KL loss），就会适当降低噪声（KL loss增加），使得拟合起来容易一些（重构误差开始下降）；反之，如果decoder训练得还不错时（重构误差小于KL loss），这时候噪声就会增加（KL loss减少），使得拟合更加困难了（重构误差又开始增加），这时候decoder就要想办法提高它的生成能力了。
 
 
-![](/assets/JjZMbbea7oauWDxKx6DcV9LQnvg.png)
+![](/assets/aigc/VAE, Variational AutoEncoder/07.png)
 
 ## CVAE, Conditional VAE
 
-![](/assets/Dhtwb2EuPoFGW6xrmXxcABninWN.png)
+![](/assets/aigc/VAE, Variational AutoEncoder/08.png)
 
 同一个类的样本都有一个专属的均值$\mu^Y$（方差不变，还是单位方差），这个$\mu^Y$让模型自己训练出来。有多少个类就有多少个正态分布，生成的时候，通过控制均值来控制生成图像的类别。
 
@@ -104,13 +104,13 @@ $$\mathcal{L}_{\mu, \sigma^2} = \frac{1}{2} \sum_{i=1}^d \left( (\mu_{(i)}-\mu_{
 > VQ-VAE的作者认为，VAE的生成图片之所以质量不高，是因为图片被编码成了连续向量。而实际上，把图片编码成离散向量会更加自然。比如我们想让画家画一个人，我们会说这个是男是女，年龄是偏老还是偏年轻，体型是胖还是壮，而不会说这个人性别是0.5，年龄是0.6，体型是0.7。因此，VQ-VAE会把图片编码成离散向量，如下图所示。
 
 
-![VE](/assets/CqJib9FFnoaPdZx5Ol7c2lBynee.png)
+![VE](/assets/aigc/VAE, Variational AutoEncoder/09.png)
 
 
-![VAE](/assets/Q6cNbJWBEoISFVxcXbOcm9HhnYb.png)
+![VAE](/assets/aigc/VAE, Variational AutoEncoder/10.png)
 
 
-![VQ-VAE](/assets/V1fWbXadSoW3p0xHSX4ca6WEneL.png)
+![VQ-VAE](/assets/aigc/VAE, Variational AutoEncoder/11.png)
 
 
 **VQ-VAE不是一个VAE，而是一个AE。它的目的是把图像压缩成离散向量**。<strong>VQ-VAE和AE的唯一区别，就是VQ-VAE会编码出离散向量，而AE会编码出连续向量。</strong>或者换个角度说，它提供了把大图像翻译成「小图像」的方法，也提供了把「小图像」翻译成大图像的方法。这样，一个随机生成大图像的问题，就被转换成了一个等价的随机生成一个较小的「图像」的问题。有一些图像生成模型，比如PixelCNN，更适合拟合离散分布。可以用它们来完成生成「小图像」的问题，填补上VQ-VAE生成图片的最后一片空缺。

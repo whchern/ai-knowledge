@@ -12,7 +12,7 @@ updated: 2025-08-06
 
 ### Batch &Layer Norm
 
-![](/assets/JZCObr8e0ocUnOxVzDJcjug7nZ2.png)
+![](/assets/dl-basics/正则化/Normalization Method/01.png)
 
 Normalization Method. Each subplot shows a feature map tensor. with $N$ as the batch axis, $C$ as the channel axis, and $(H,W)$ as the spatial axes. The pixels in blue are normalized by the same mean and variance, computed by aggregating the values of these pixels.
 
@@ -30,10 +30,10 @@ $$y=\frac{x-\mathrm{E}[x]}{\sqrt{\mathrm{Var}[x]+\epsilon}}*\gamma+\beta$$
      
         
         
-        ![](/assets/PIXqbBkOHoGXBIx1OLcc1CHunsf.png)
+        ![](/assets/dl-basics/正则化/Normalization Method/02.png)
         
         
-        ![](/assets/RajnbQzSZo7fDsxjYQscKt12nid.png)
+        ![](/assets/dl-basics/正则化/Normalization Method/03.png)
         
         
      
@@ -159,6 +159,6 @@ $$x_{l+1} = LN(\alpha x+ G_l(x_l, \theta_l))$$
 - <strong>残差连接的缩放因子 (</strong>$α$)：在将当前层的输入加到模块输出之前，先用一个常数$α$对其进行缩放。
 - <strong>权重矩阵的缩放因子 (</strong>$β$)：在初始化时，对自注意力模块和前馈网络的权重矩阵进行缩放，通常用一个常数$β$
 
-![](/assets/FBcGbBu4Po2Nogx71wGcNf0GnMN.png)
+![](/assets/dl-basics/正则化/Normalization Method/04.png)
 
-![](/assets/DcKlbvbMlo1a70xPSeOc3LxfnCb.png)
+![](/assets/dl-basics/正则化/Normalization Method/05.png)

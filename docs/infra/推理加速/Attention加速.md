@@ -12,7 +12,7 @@ $Attention(Q,K,V) = Softmax(\frac{QK^T}{\sqrt{d_{k}}})V$,
 
 其中$Q,K \in \mathbb{R}^{n\times d_k}$，令$S=QK^T$，$P=softmax(S)$，$O=PV$，其中$S$，$P$的空间复杂度是$O(N^2)$，另外还有几个带宽约束的操作：对$S$的scale, mask 和softmax操作，对$P$的 dropout操作。以下是HBM 与 SRAM 之间的数据传输过程：
 
-![](/assets/C8QZb4vZboWzOnxuiVLcjgCtnzg.png)
+![](/assets/infra/推理加速/Attention加速/01.png)
 
 ### FlashAttention的优化思路
 
@@ -44,7 +44,7 @@ $$\ell(x) = \ell([x^{(1)},x^{(2)}]) = e^{m(x^{(1)}) - m(x)}\ell(x^{(1)})+e^{m(x^
 $$softmax(x) = \frac{f(x)}{\ell(x)}$$
 
 
-![](/assets/TZyzb3NWkoGk6Ixd1YMcRiHdncg.png)
+![](/assets/infra/推理加速/Attention加速/02.png)
 
 算法并没有增加额外计算（只是将大的操作拆成多个分块逐步计算），因此其算法复杂度仍为$O(N^2d)$  ，另外由于增加了变量$\ell$，$m$，因此空间复杂度增加$O(N)$。
 
@@ -57,16 +57,16 @@ $$softmax(x) = \frac{f(x)}{\ell(x)}$$
 
 与传统的注意力算法不同，分页注意力允许在非连续内存空间中存储连续的键和值。分页注意力将每个序列的 KV 缓存划分为块，每个块包含固定数量 token 的键和值。在注意力计算期间，分页注意力内核有效地识别并获取这些块。
 
-![](/assets/K2zWbDf80oyks0xfC1Qc6hR0nub.gif)
+![](/assets/infra/推理加速/Attention加速/03.gif)
 
 可以将块视为页面，将 token 视为字节，将序列视为进程。序列的连续*逻辑块*通过块表映射到非连续*物理块*。物理块在生成新 token 时按需分配。
 
-![](/assets/A2MqbOfiuo7E7OxeN2Sc7ltMn3f.gif)
+![](/assets/infra/推理加速/Attention加速/04.gif)
 
 内存效率的提高被证明是非常有益的：它允许系统批量处理更多序列，提高 GPU 利用率，从而显着提高吞吐量。
 
 - 分页注意力还具有另一个关键优势：高效的内存共享。例如，在*并行采样*中，从同一提示生成多个输出序列。在这种情况下，提示的计算和内存可以在输出序列之间共享。[通透理解FlashAttention(含其2代和第3代)：全面降低显存读写、加快计算速度](https://blog.csdn.net/v_JULY_v/article/details/133619540)[LLM(17)：从 FlashAttention 到 PagedAttention, 如何进一步优化 Attention 性能](https://zhuanlan.zhihu.com/p/638468472)
 
-  ![](/assets/W3SUbipj9oUcxfxFk7oc1g6lnNf.gif)
+  ![](/assets/infra/推理加速/Attention加速/05.gif)
 
   # 参考

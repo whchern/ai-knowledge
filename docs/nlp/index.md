@@ -18,7 +18,7 @@ Prefix LM，即前缀语言模型，Prefix LM其实是Encoder-Decoder模型的�
 - Prefix（前缀）：双向注意力（可看到全部前缀 token）。
 - Generation（生成部分）：因果注意力（仅能看到前缀 + 已生成的 token）。
 
-![](/assets/JXNIbPXKNo0Mtqxy35pcF5fLn0c.png)
+![](/assets/nlp/_index/01.png)
 
 Prefix LM的代表模型有UniLM、T5、GLM。
 
@@ -26,7 +26,7 @@ Prefix LM的代表模型有UniLM、T5、GLM。
 
 Causal LM是因果语言模型，目前流行地大多数模型都是这种结构。Causal LM只涉及到Encoder-Decoder中的Decoder部分，采用Auto Regressive模式，根据历史的token来预测下一个token，也是在Attention Mask这里做的手脚。
 
-![](/assets/AbWJbPwD0oGOp1xKPVQc69swnlf.png)
+![](/assets/nlp/_index/02.png)
 
 Reference:
 
@@ -109,7 +109,7 @@ It interferes with language modeling training as an additional regularization te
 
 - **AUXILIARY-LOSS-FREE LOAD BALANCING STRATEGY**
 
-![](/assets/GTXobvf3JoU9sFx5s3sc7sLenLb.png)
+![](/assets/nlp/_index/03.png)
 
 在每个训练步骤结束的时候，如果某个专家过载，则按照某一特定比例减少其偏置量；如果某个专家负载不足，则相应的按照同一比例增加其偏置量。
 

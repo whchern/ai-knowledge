@@ -44,14 +44,14 @@ updated: 2026-03-08
 
 ## Agent类
 
-![](/assets/M8OebFFWjogCyZxkVBgcOdYYnpg.png)
+![](/assets/agent/Agent框架开发/AutoGen/01.png)
 
 - **ConversableAgent：** 通用类
 
   - AssitantAgent：子类
   - UserProxyAgent：子类
 
-![](/assets/Qn3Sbz8RdoNfqFxCSj4cYFcon5e.png)
+![](/assets/agent/Agent框架开发/AutoGen/02.png)
 
 1. **Agent**基本属性，内容：
 
@@ -289,7 +289,7 @@ def preprocess(location: Annotated[str, "The city and state, e.g. Toronto, ON."]
 
 1. **兼容OpenAI API的Agent**
 
-![](/assets/Pxzfb85wXoj7URxSTiVcqefPnle.png)
+![](/assets/agent/Agent框架开发/AutoGen/03.png)
 
 可以是云服务，也可以是本地服务。
 

@@ -8,7 +8,7 @@ updated: 2025-08-06
 
 ### 模型结构
 
-![](/assets/AwVFbGZ9YoCliuxWcwXcD5vdnMd.gif)
+![](/assets/cv/注意力机制系列/Vision Transformer/01.gif)
 
 
 ### Patch Embeddings
@@ -37,7 +37,7 @@ VIT 论文提供了以下多种位置编码方式：
 
 实际实验结果表明，不管使用哪种位置编码方式，模型的精度都很接近，甚至不适用位置编码，模型的性能损失也没有特别大。ViT 则采用**标准可学习/训练的 1-D 位置编码嵌入。**
 
-![](/assets/Sgg6bMjFXocckNxbWkEcwsWLnKg.png)
+![](/assets/cv/注意力机制系列/Vision Transformer/02.png)
 
 
 ## Swin-Transformer
@@ -47,11 +47,11 @@ VIT 论文提供了以下多种位置编码方式：
 - Swin Transformer使用了类似卷积神经网络中的层次化构建方法（Hierarchical feature maps），比如特征图尺寸中有对图像下采样4倍的，8倍的以及16倍的，这样的backbone有助于在此基础上构建目标检测，实例分割等任务。而在之前的Vision Transformer中是一开始就直接下采样16倍，后面的特征图也是维持这个下采样率不变。
 - 在Swin Transformer中使用了Windows Multi-Head Self-Attention(W-MSA)的概念，比如在下图的4倍下采样和8倍下采样中，将特征图划分成了多个不相交的区域（Window），并且Multi-Head Self-Attention只在每个窗口（Window）内进行。相对于Vision Transformer中直接对整个（Global）特征图进行Multi-Head Self-Attention，这样做的目的是能够减少计算量的，尤其是在浅层特征图很大的时候。这样做虽然减少了计算量但也会隔绝不同窗口之间的信息传递，所以在论文中作者又提出了 Shifted Windows Multi-Head Self-Attention(SW-MSA)的概念，通过此方法能够让信息在相邻的窗口中进行传递。
 
-![](/assets/FGekbPhXRo91ucxynXucSqKUnz2.png)
+![](/assets/cv/注意力机制系列/Vision Transformer/03.png)
 
 ### 算法流程
 
-![](/assets/Ip9pbl9taoWnSixGElxcCuSEnrd.png)
+![](/assets/cv/注意力机制系列/Vision Transformer/04.png)
 
 1. 首先将图片输入到Patch Partition模块中进行分块，即每4x4相邻的像素为一个Patch，然后在channel方向展平（flatten）。假设输入的是RGB三通道图片，那么每个patch就有4x4=16个像素，然后每个像素有R、G、B三个值所以展平后是16x3=48，所以通过Patch Partition后图像shape由`[H, W, 3]`变成了`[H/4, W/4, 48]`。然后在通过Linear Embeding层对每个像素的channel数据做线性变换，由48变成C，即图像shape再由`[H/4, W/4, 48]`变成了`[H/4, W/4, C]`。其实在源码中Patch Partition和Linear Embeding就是直接通过一个卷积层实现的。
 2. 然后就是通过四个Stage构建不同大小的特征图，除了Stage1中先通过一个Linear Embeding层外，剩下三个stage都是先通过一个Patch Merging层进行下采样。然后都是重复堆叠Swin Transformer Block，W-MSA结构与SW-MSA结构将被成对使用的，先使用一个W-MSA结构再使用一个SW-MSA结构。
@@ -61,31 +61,31 @@ VIT 论文提供了以下多种位置编码方式：
 
 - Merge的好处是可以增大感受野
 
-![](/assets/LFj1bZn6QohjLAx2OxXc1wTRnde.png)
+![](/assets/cv/注意力机制系列/Vision Transformer/05.png)
 
 ### MSA
 
 1. W-MSA, Windows Multi-head Self-AttentionWindows Multi-head Self-Attention（W-MSA）模块是为了减少计算量。ViT中的MSA是所有像素之间进行Self-Attention计算，而W-MSA只有再同一个(7\*7大小)窗口内的像素之间计算Self-Attention。M代表每个窗口（Windows）的大小
 
-   ![](/assets/AUDibR2txo9pJPxp29JcoN7Onqh.png)
+   ![](/assets/cv/注意力机制系列/Vision Transformer/06.png)
 2. SW-MSA, Shifted Windows Multi-Head Self-Attention
 
 采用W-MSA模块时，只会在每个窗口内进行自注意力计算，所以窗口与窗口之间是无法进行信息传递的。为了解决这个问题，作者引入了SW-MSA模块。
 
-![](/assets/EQqkbNcTjo8VlxxPdBzceqPPndt.png)
+![](/assets/cv/注意力机制系列/Vision Transformer/07.png)
 
 
-![](/assets/OJRWbocQgoobP8xwrh2cDYPln1e.png)
+![](/assets/cv/注意力机制系列/Vision Transformer/08.png)
 
 
 ### Relative Position Bias
 
-![](/assets/Ec7ubmAx6oh5q1xCulPck3N5nSd.png)
+![](/assets/cv/注意力机制系列/Vision Transformer/09.png)
 
 这个B就是相对位置偏执，是一个可学习的参数。
 
 
-![](/assets/U4b3b2XdRoeEeNxTJBQcLtNGnmg.png)
+![](/assets/cv/注意力机制系列/Vision Transformer/10.png)
 
 ## Training Task
 

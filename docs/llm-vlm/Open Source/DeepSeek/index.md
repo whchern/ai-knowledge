@@ -27,7 +27,7 @@ $$\begin{aligned}\mathbf{h}_t^l &= \sum_{i=1}^{N} \left( g_{i,t} \, \text{FFN}_i
   - $\text{Topk}(\cdot, K)$ denotes the set comprising $K$ highest affinity scores among those calculated for the $t$-th token and all $N$ experts
   - $e^l_i$ is the centroid of the $i$-th expert in the $l$-th layer.
 
-![](/assets/NMlAbvDb7ojeCSxu2MjcJHdtn5f.png)
+![](/assets/llm-vlm/Open Source/DeepSeek/_index/01.png)
 
 ### **DeepSeekMoE**
 
@@ -77,18 +77,18 @@ DeepSeek LLM 7B is a 30-layer network, while DeepSeek LLM 67B has 95 layers.
 
 ## [DeepSeek V2 (19 June 2024)](https://arxiv.org/pdf/2405.04434)
 
-![](/assets/F7BUbJhCwowHSaxnz5qcaGAenLd.png)
+![](/assets/llm-vlm/Open Source/DeepSeek/_index/02.png)
 
 ### Basic Architecture
 
-![MLA ensures efficient inference by significantly reducing the KV cache for generation, and DeepSeekMoE enables training strong models at an economical cost through the sparse architecture.](/assets/WYHybWp7EoK9CExhxyMctfHqn9c.png)
+![MLA ensures efficient inference by significantly reducing the KV cache for generation, and DeepSeekMoE enables training strong models at an economical cost through the sparse architecture.](/assets/llm-vlm/Open Source/DeepSeek/_index/03.png)
 
 
 $$\begin{aligned}\mathbf{c}_t^{KV} &= W^{DKV} \mathbf{h}_t, \\\mathbf{k}_t^C &= W^{UK} \mathbf{c}_t^{KV}, \\\mathbf{v}_t^C &= W^{UV} \mathbf{c}_t^{KV},\\\mathbf{c}_t^Q &= W^{DQ} \mathbf{h}_t,\\\mathbf{q}_t^C &= W^{UQ} \mathbf{c}_t^Q,\end{aligned}$$
 
 - **MLA:**
 
-  ![](/assets/V0MabESJQokvUtxjDQ0c4YcUnEg.png)
+  ![](/assets/llm-vlm/Open Source/DeepSeek/_index/04.png)
 
 
 $$\begin{aligned}[\mathbf{q}_{t,1}^R; \mathbf{q}_{t,2}^R; \ldots; \mathbf{q}_{t,n_h}^R] &= \mathbf{q}_t^R = \text{RoPE}(W^{QR} \mathbf{c}_t^Q), \\\mathbf{k}_t^R &= \text{RoPE}(W^{KR} \mathbf{h}_t), \\\mathbf{q}_{t,i} &= [\mathbf{q}_{t,i}^C; \mathbf{q}_{t,i}^R], \\\mathbf{k}_{t,i} &= [\mathbf{k}_{t,i}^C; \mathbf{k}_t^R], \\\mathbf{o}_{t,i} &= \sum_{j=1}^{t} \text{Softmax}_j \left( \frac{\mathbf{q}_{t,i}^T \mathbf{k}_{j,i}}{\sqrt{d_h + d_h^R}} \right) \mathbf{v}_{j,i}^C, \\\mathbf{u}_t &= W^O [\mathbf{o}_{t,1}; \mathbf{o}_{t,2}; \ldots; \mathbf{o}_{t,n_h}],\end{aligned}$$
@@ -97,7 +97,7 @@ $$\begin{aligned}[\mathbf{q}_{t,1}^R; \mathbf{q}_{t,2}^R; \ldots; \mathbf{q}_{t,
   
     - uses additional multi-head queries $\mathbf{q}^R_{t,i} \in \mathbb R^{d^R_h}$ and a shared key $\mathbf{k}^R_{t} \in \mathbb R^{d^R_h}$ to carry RoPE. $d^R_h$ denotes the per-head dimension of the decoupled queries and key.
 
-  ![Comparison of the KV cache per token among different attention mechanisms](/assets/PtJGb5DtRobmRexlKuxc0iiynBf.png)
+  ![Comparison of the KV cache per token among different attention mechanisms](/assets/llm-vlm/Open Source/DeepSeek/_index/05.png)
 - **DeepSeekMoE**
 
   - **Device-Limited Routing**
@@ -160,7 +160,7 @@ More detail：[RL4LLM](/nlp/LLM/Training Strategy/RL4LLM)
 
 ### Basic Architecture
 
-![](/assets/UU9JbXZRVoHsMcxGbQ0cK21sn4d.png)
+![](/assets/llm-vlm/Open Source/DeepSeek/_index/06.png)
 
 
 #### Multi-head Latent Attention (MLA) 
@@ -215,7 +215,7 @@ More detail: [Natural Language Processing](/nlp) - Load Balance
 
 参考：https://zhuanlan.zhihu.com/p/18056041194
 
-![](/assets/KF7JbR2GuoXZQexCXsvcUaKJnLd.png)
+![](/assets/llm-vlm/Open Source/DeepSeek/_index/07.png)
 
 The $k$-th MTP module consists of **a shared embedding layer $\text{Emb}(\cdot)$, a shared output head $\text{OutHead}(\cdot)$, a Transformer block $TRM_k (\cdot)$, and a projection matrix.**
 
@@ -223,7 +223,7 @@ The $k$-th MTP module consists of **a shared embedding layer $\text{Emb}(\cdot)$
 $$\mathbf{h}_i^{'k} = M_k \left[ \text{RMSNorm}(\mathbf{h}_i^{k-1}); \text{RMSNorm}(\text{Emb}(t_{i+k})) \right],$$
 
 
-![](/assets/QZLMbilFcoUpsJx21KDcEqL8nkf.png)
+![](/assets/llm-vlm/Open Source/DeepSeek/_index/08.png)
 
 - **Loss**
 
@@ -234,7 +234,7 @@ $\mathcal{L}_{\text{MTP}}^k = \text{CrossEntropy}(P_{2+k:T+1}^k, t_{2+k:T+1}) = 
   1. 直接把MTP Model头全部删掉，模型变成了一个Predict Next Token的 Main Model。然后部署模型做推理，这个就跟正常LLM模型推理一样。没有什么加速效果。
   2. 保留MTP Model 做self-speculative decoding，这样充分使用多Head预测能力，提升推理加速性能。
 
-  ![](/assets/IV2Xb0DH9o8HSpxE6wDcmX1uncb.png)
+  ![](/assets/llm-vlm/Open Source/DeepSeek/_index/09.png)
 
 ###  Yarn
 
@@ -245,11 +245,11 @@ Setting:
 
 ### FP8 training
 
-![](/assets/SRn0beU2ro19ylx1Ci7cbn90nGe.png)
+![](/assets/llm-vlm/Open Source/DeepSeek/_index/10.png)
 
 1. Fprop
 
-![](/assets/NlmVbDGwkog72rxEP16cZ8Chn9e.png)
+![](/assets/llm-vlm/Open Source/DeepSeek/_index/11.png)
 
 Y=WX+B
 
@@ -263,7 +263,7 @@ Y: WX+B(FP32)->Y(BF16)
 
 1. Dgrad
 
-![](/assets/FbsQbhZSvoAuByxXzolc1JbHn1d.png)
+![](/assets/llm-vlm/Open Source/DeepSeek/_index/12.png)
 
 Grad: dL/dX = dL/dY \* dY/dX= dL/dY \* W
 
@@ -271,7 +271,7 @@ dL/dY: OutputGradient(BF16)->dL/dY(FP8)
 
 1. Wgrad
 
-![](/assets/TqSjbktjqor1h5xzXRycIkhlnLd.png)
+![](/assets/llm-vlm/Open Source/DeepSeek/_index/13.png)
 
 dL/dW = dL/dY \* dY/dW= dL/dY \* X
 
@@ -283,11 +283,11 @@ dL/dW = dL/dY \* dY/dW= dL/dY \* X
 
 https://mp.weixin.qq.com/s/N9N7R-r_l6sBL2fsRXRGAw
 
-![](/assets/GqV1biokcoOoS3xA33ycRj65nCf.png)
+![](/assets/llm-vlm/Open Source/DeepSeek/_index/14.png)
 
 ### R1-Zero
 
-![](/assets/BDd1bjt4koSq4uxbSaFcLmNynAc.png)
+![](/assets/llm-vlm/Open Source/DeepSeek/_index/15.png)
 
 **与通用聊天或写作请求不同，推理问题可以通过自动化方式进行验证或标注**。
 
@@ -295,28 +295,28 @@ https://mp.weixin.qq.com/s/N9N7R-r_l6sBL2fsRXRGAw
 
 ### DeepSeek-R1
 
-![](/assets/Hx2HbqQ81o9v0QxN5Ehc3jSSnCd.png)
+![](/assets/llm-vlm/Open Source/DeepSeek/_index/16.png)
 
 1. 冷启动：为了防止基础模型在强化学习训练的初期阶段出现不稳定的冷启动问题，对于 DeepSeek-R1，构建并收集了一小部分长链推理（CoT）数据，以微调模型作为初始的 RL 行为者。
 
 数据收集方法：使用少量示例提示（few-shot prompting）来提供长链推理作为示范，直接提示模型生成详细的答案，并进行反思和验证收集 DeepSeek-R1-Zero 输出的可读格式，并通过人工标注者进行后处理以改进结果。
 
-![](/assets/DVVEbg3A7oa7Ryxvcg7c3awwnxf.png)
+![](/assets/llm-vlm/Open Source/DeepSeek/_index/17.png)
 
 1. 推理导向的强化学习
 
-![](/assets/R5sDbNrCSo9LWJxLtokcGDMWnhb.png)
+![](/assets/llm-vlm/Open Source/DeepSeek/_index/18.png)
 
 1. 拒绝采样与监督微调
 
 拒绝采样：https://zhuanlan.zhihu.com/p/3907736367
 
-![](/assets/QnTpbEIsmoc7pqxyvZJczE5dnIg.png)
+![](/assets/llm-vlm/Open Source/DeepSeek/_index/19.png)
 
 1. 通用场景强化学习
 
-![](/assets/YZ3vb6cS3ocpWixvTjLck60Wnnc.png)
+![](/assets/llm-vlm/Open Source/DeepSeek/_index/20.png)
 
 #### DeepSeek-R1知识蒸馏：将推理能力赋予小型模型
 
-![](/assets/Gz21bwEMlolgDIxuXsuc2M4inby.png)
+![](/assets/llm-vlm/Open Source/DeepSeek/_index/21.png)

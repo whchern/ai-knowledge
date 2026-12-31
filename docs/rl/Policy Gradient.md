@@ -30,7 +30,7 @@ $$\bar{R}_\theta=\sum_\tau R(\tau)p_\theta(\tau)=\mathbb{E}_{\tau\sim p_\theta(\
 
 一次完整的交互过程如图所示，环境初始状态为$s_1$，演员依据初始状态$s_1$采取动作$a_1$，奖励函数依据$(s_1,a_1)$给出奖励$r_1$，环境接受动作$a_1$的影响修改自身状态为$s_2$，如此不断重复这一过程直到交互结束。
 
-![](/assets/AuEfbpp9JoCuPnxwEEnc0Kw6nPh.png)
+![](/assets/rl/Policy Gradient/01.png)
 
 给定一条轨迹，回报总是固定的，因此只能调整策略函数参数$\theta$**使得高回报的轨迹发生概率尽可能大**，而低回报的轨迹发生概率尽可能小。为了优化参数$\theta$，可以使用**梯度上升方法**，优化$\theta$使得期望回报$\bar{R}_\theta$尽可能大：
 
@@ -80,17 +80,17 @@ $$\theta\leftarrow\theta+\eta\nabla\bar{R}_\theta$$
 > 
 > 把采样到的数据代到梯度公式里面，计算梯度（对采样到的数据中的每一个`s-a`的对计算对数概率，即计算在某一个状态采取某一个动作的对数概率，对它取梯度，再将梯度乘一个权重（奖励））更新模型。
 
-![](/assets/W8QsbKFZIoaimkxta4xcBZq2nXb.png)
+![](/assets/rl/Policy Gradient/02.png)
 
 ### 策略梯度存在问题
 
 1. <strong>在实践中往往会出现这样的情况，即回报总是正的。</strong>这样一来$R(\tau^n)$项总是正的，因此会总是提升策略在$s_t^n$状态下采取动作$a_t^n$的概率。但是为了保证在$s_t^n$状态下所有可能动作的概率和为1，因此在**提升概率之后会做归一化**。结果就是那些提升幅度比较小的动作概率最终会下降，如图所示，由于动作a, c 的概率提升更多，尽管动作b的概率也会提升，但经过归一化后动作b概率会下降。
 
-![](/assets/BSlGb4j1RonQEHxkPJUcF77KnDc.png)
+![](/assets/rl/Policy Gradient/03.png)
 
 由于动作b获得的回报相对更小，所以获得更低的概率，似乎上述过程没有什么问题。但是这是在理想情况下而言的，**在实际计算梯度的时候，总是采样有限的$N$条轨迹来更新参数$\theta$， 所以某些状态-动作对可能不会被采样到。因而会造成训练过程的不稳定。**
 
-![](/assets/Sy1TbzSrpoes8MxlTRLcmLaTnjf.png)
+![](/assets/rl/Policy Gradient/04.png)
 
 解决这个问题的方法是**在回报项$R(\tau^n)$上减去一个基线 (Baseline) $b$，使得这一项的期望为0，** <strong>这样在实际更新的时候概率值更新会有正有负，最终概率更新幅度之和大致为 0。</strong>从而避免因为某些动作没有被采样而动作概率下降的问题。回报的梯度如下所示：
 

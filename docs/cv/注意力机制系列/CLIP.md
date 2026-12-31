@@ -6,7 +6,7 @@ updated: 2025-08-07
 
 ## [CLIP](https://arxiv.org/pdf/2103.00020)
 
-![](/assets/IrIFbfgOKoG3LVxjh3nckyQpnlf.png)
+![](/assets/cv/注意力机制系列/CLIP/01.png)
 
 CLIP（Contrastive Language-Image Pretraining）中的 **交叉熵损失** 是一种 **对比学习（Contrastive Learning）损失**，用于最大化**图文对（image-text pairs）的一致性**，并最小化不匹配对之间的相似度。
 
@@ -96,17 +96,17 @@ loss = (loss_i2t + loss_t2i) / 2
 SLIP是一种结合语言监督和图像自监督的框架，以学习没有类别标签的视觉表征。
 
 
-![](/assets/RtVHb6jXVoMZXxx2AV5cwsPtnYg.png)
+![](/assets/cv/注意力机制系列/CLIP/02.png)
 
 
-![](/assets/AMOzbwmHFoQKCJxzvCNc0AOLnth.png)
+![](/assets/cv/注意力机制系列/CLIP/03.png)
 
 
 ###  SLIP-SimCLR
 
 通过拉近增强后的同一图像的表示，拉远不同图像的表示，来学习一个有判别性的图像编码器，无需任何标签。
 
-![](/assets/ZLh6b7Igvok14oxxT1WcR8qJn1c.png)
+![](/assets/cv/注意力机制系列/CLIP/04.png)
 
 ```Python
 li = CrossEntropy(logit, label)     # 图像到文本（I2T）

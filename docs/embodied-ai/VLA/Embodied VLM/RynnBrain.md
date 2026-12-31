@@ -6,7 +6,7 @@ updated: 2026-03-18
 
 [RynnBrain: Open Embodied Foundation Models](https://www.alphaxiv.org/abs/2602.14979?chatId=019cffc7-8d95-705e-a12d-f3d1c4cd638c)
 
-![](/assets/QC7UbWviQoVbxix0YTicWd7FnEh.png)
+![](/assets/embodied-ai/VLA/Embodied VLM/RynnBrain/01.png)
 
 ## Physics-Aware Spatio-temporal Pretraining
 

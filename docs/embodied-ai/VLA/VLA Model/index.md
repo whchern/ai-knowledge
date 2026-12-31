@@ -8,7 +8,7 @@ updated: 2026-09-12
 
 ### 模型结构
 
-![](/assets/GdbnbipykokTVjxoNS2cDAMtnmg.png)
+![](/assets/embodied-ai/VLA/VLA Model/_index/01.png)
 
 - Prismatic-7B VLM 架构：
 - Prismatic VLM 是在上述组件的基础上进行微调的，使用的是 LLaVA 1.5 混合数据集。这个数据集总共约包含 100 万个来自开源数据集的图像 - 文本和纯文本数据样本 

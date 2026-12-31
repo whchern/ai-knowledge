@@ -8,11 +8,11 @@ updated: 2024-09-29
 
 **本质：借助于在大模型输入时携带相关的私有知识上下文，通过获取外部数据来响应查询来补充模型，从而确保更准确和最新的输出。**
 
-![](/assets/DQ2ibcyPpo1fjtxA3zucWRbZn8d.png)
+![](/assets/context-engineering/RAG/_index/01.png)
 
 ### Naive RAG
 
-![](/assets/ZqWubozySoQ8XIxEyU4cTpJ7nlc.png)
+![](/assets/context-engineering/RAG/_index/02.png)
 
 **完整的RAG应用流程主要包含两个阶段：**
 
@@ -82,4 +82,4 @@ prompt输入LLM进行答案生成。
 
 ### Advanced RAG
 
-![](/assets/JIcibO2mcoonG1x4Vvucuswunjg.png)
+![](/assets/context-engineering/RAG/_index/03.png)

@@ -83,7 +83,7 @@ It interferes with language modeling training as an additional regularization te
 
 - **AUXILIARY-LOSS-FREE LOAD BALANCING STRATEGY**
 
-![](/assets/Q9Mxb0NvUoNm7ixCns0c88hmnHg.png)
+![](/assets/nlp/MOE/01.png)
 
 在每个训练步骤结束的时候，如果某个专家过载，则按照某一特定比例减少其偏置量；如果某个专家负载不足，则相应的按照同一比例增加其偏置量。
 

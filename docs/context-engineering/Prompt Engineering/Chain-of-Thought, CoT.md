@@ -8,7 +8,7 @@ updated: 2026-03-02
 
 CoT是一个三元组&lt;输入，思维链，输出>输入，在Prompt的样例中，给出CoT的形式输入，LLM在回答时会模仿CoT的形式给出中间推理的步骤，并且给出最终结果。
 
-![](/assets/Xas1bXphjooXbixWWZvc7flun0f.png)
+![](/assets/context-engineering/Prompt Engineering/Chain-of-Thought, CoT/01.png)
 
 完整的包含 CoT 的 Prompt 往往由**指令（Instruction）**，<strong>逻辑依据（Rationale），示例（Exemplars）</strong>三部分组成。一般而言指令用于描述问题并且告知大模型的输出格式，逻辑依据即指 CoT 的中间推理过程，可以包含问题的解决方案、中间推理步骤以及与问题相关的任何外部知识，而示例则指以少样本的方式为大模型提供输入输出对的基本格式，每一个示例都包含：问题，推理过程与答案。
 
@@ -23,7 +23,7 @@ CoT是一个三元组&lt;输入，思维链，输出>输入，在Prompt的样例
 
 Self-consistency是对CoT方法的改进，相比于CoT只进行一次采样回答，SC采用了多次采样的思想，最终选择consistent的回答作为最终答案。SC的成立的基础是文章认为，一个复杂的推理问题可以采用多种不同的方式进行解决，最终都可以得到正确答案。人类思考同一个问题可能会有不同的思路，但是最后可能得到相同的结论。可以理解为“一题多解”“条条大路通罗马”。SC相比于CoT性能进一步得到了更大的提升。
 
-![](/assets/CIelbRBF9ovukUxn9XDcH1fZnSg.png)
+![](/assets/context-engineering/Prompt Engineering/Chain-of-Thought, CoT/02.png)
 
 通过多次采样回答，最终选择一致性最高的结果作为最终结果，这在很大程度上可以避免LLM随机性带来的错误问题。
 
@@ -67,7 +67,7 @@ print(f"一致答案：{consistent_answer}")
 
 ## [Tree-of-Thoughts, ToT](https://export.arxiv.org/pdf/2305.10601v1.pdf)
 
-![](/assets/GFHYbH7mLonzVmxUiIBcAz6qnVc.png)
+![](/assets/context-engineering/Prompt Engineering/Chain-of-Thought, CoT/03.png)
 
 ToT将问题建模成对一棵树进行搜索的过程，树的每个节点代表着部分解决方案和当前的思路。一个ToT需要解决四个问题：
 
@@ -221,7 +221,7 @@ CoVe 的核心思想是让大模型像人类一样，通过“审校”过程检
 3. 执行验证：模型独立回答这些验证问题。关键在于，这一阶段不让模型看到原始回答，以避免重复之前的错误。研究表明，模型在回答具体、独立的事实问题时，准确性会显著提高。
 4. 生成最终验证回答：根据验证结果，模型修正初始回答中的错误或不一致之处，输出最终答案。
 
-![](/assets/C5TEbZaJkoYlZkxuW4icvYeAndd.png)
+![](/assets/context-engineering/Prompt Engineering/Chain-of-Thought, CoT/04.png)
 
 ```Python
 def cove_pipeline(query, llm):
@@ -270,7 +270,7 @@ def cove_pipeline(query, llm):
 
 - 例子
 
-![](/assets/LDblbtXQJozuJWxSEWGcdUarnnb.png)
+![](/assets/context-engineering/Prompt Engineering/Chain-of-Thought, CoT/05.png)
 
 ## Graph-of-Thoughts, GoT
 

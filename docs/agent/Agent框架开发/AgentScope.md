@@ -10,7 +10,7 @@ AgentScope 的核心差异在于其消息驱动的架构设计和工业级的工
 
 ## 架构设计
 
-![](/assets/PzhvbIKSOoxb4px0NEmc8PqGnub.png)
+![](/assets/agent/Agent框架开发/AgentScope/01.png)
 
 在这个架构中，最底层是基础组件层 (Foundational Components)，它为整个框架提供了核心的构建块。`Message` 组件定义了统一的消息格式，支持从简单的文本交互到复杂的多模态内容；`Memory` 组件提供了短期和长期记忆管理；`Model API` 层抽象了对不同大语言模型的调用；而 `Tool` 组件则封装了智能体与外部世界交互的能力。
 

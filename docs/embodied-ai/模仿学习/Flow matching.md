@@ -10,7 +10,7 @@ updated: 2026-04-23
 
 让$X$服从均匀分布$U(0,1)$, 让变量$Y=2X+1$，即$Y$是$X$的**双射**仿射变换，如图所示：
 
-![](/assets/TJvfbJfxkoEKT4xjmYUchmrlnBf.png)
+![](/assets/embodied-ai/模仿学习/Flow matching/01.png)
 
 绿色正方形和蓝色长方形分别表示两个分布$p(x)$和$p(y)$的概率分布，由于任何一个概率分布的积分均为1，所以他们的面积都是1。也就是说，当$X$水平被拉长两倍后，竖直方向上也会相应的被压缩成原来的一半。
 
@@ -26,7 +26,7 @@ $$p(x)dx=p(y)dy$$
 $$\ln p(y)=\ln p(x)+ \ln |\frac{dx}{dy}|$$
 
 
-![](/assets/Wt9nbyJcCojXxgxzaQYctylInGg.png)
+![](/assets/embodied-ai/模仿学习/Flow matching/02.png)
 
 - 考虑多变量的情况：
 

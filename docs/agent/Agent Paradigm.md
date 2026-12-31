@@ -16,7 +16,7 @@ ReAct（**Reason + Act**）范式通过一种特殊的提示工程来引导模�
 
 智能体将不断重复这个 Thought -> Action -> Observation 的循环，**将新的观察结果追加到历史记录中，形成一个不断增长的上下文，直到它在`Thought`中认为已经找到了最终答案**，然后输出结果。这个过程形成了一个强大的协同效应：推理使得行动更具目的性，而行动则为推理提供了事实依据。
 
-![](/assets/PPzbb5yF9otWGhxmigjckIgmnoh.png)
+![](/assets/agent/Agent Paradigm/01.png)
 
 ReAct本质上就是把融合了Reasoning和Acting的一种范式，推理过程是浅显易懂，仅仅包含thought-action-observation步骤，很容易判断推理的过程的正确性，使用ReAct做决策甚至超过了强化学习。**注意：该方法是针对Agent进行策略执行，不针对LLM。**
 
@@ -24,7 +24,7 @@ ReAct本质上就是把融合了Reasoning和Acting的一种范式，推理过程
 
 ReAct的想法很简单：我们将agent的动作空间扩大到$\hat A=A∪L$ ，其中$L$是语言空间。语言空间中的动作 $\hat a_t\in L$，我们将其称为**思想或推理轨迹**，不影响外部环境，因此不会导致观察反馈。相反，一个思想$\hat a_t$的目的是通过对当前上下文$c_t$的推理来组成有用的信息，并更新上下文$c_{t+1} =(c_t,\hat a_t)$以支持未来的推理或动作。
 
-![](/assets/EiN5bY3ZCot7yWx5w1qcaqRsnLg.jpg)
+![](/assets/agent/Agent Paradigm/02.jpg)
 
 上图显示的是四种prompt方法的比较
 
@@ -82,7 +82,7 @@ $$P=\pi_{plan}(q)$$
 $$s_i=\pi_{solve}(q,P,(s_1,…,s_{i−1}))$$
 
 
-![](/assets/MurwbpP9so4KouxC8TmcMtEmnmc.png)
+![](/assets/agent/Agent Paradigm/03.png)
 
 Plan-and-Solve 尤其适用于那些结构性强、可以被清晰分解的复杂任务:
 
@@ -117,7 +117,7 @@ $$F_i=\pi_{reflect}(Task,O_i)$$
 $$O_{i+1}=\pi_{refine}(Task,O_i,F_i)$$
 
 
-![](/assets/TJ1ubex8RoZArOx4QRkcBjpvnVb.png)
+![](/assets/agent/Agent Paradigm/04.png)
 
 - 它为智能体提供了一个内部纠错回路，使其不再完全依赖于外部工具的反馈（ReAct 的 Observation），从而能够修正更高层次的逻辑和策略错误。
 - 它将一次性的任务执行，转变为一个持续优化的过程，显著提升了复杂任务的最终成功率和答案质量。

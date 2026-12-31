@@ -34,7 +34,7 @@ CRL 的一般形式： $M_{CRL} := (S_t, A_t, R_t, T_t, \Omega_t, O_t)$
 
 - RL类型其中，MTRL 可以看作 CRL 的无时间版本；TRL 可以看作 CRL 的一个子集
 
-  ![](/assets/Oviob6klco3y4Lx6I6AcG43pnzh.png)
+  ![](/assets/continual-learning/A Survey of Continual Reinforcement Learning/01.png)
 
   - MTRL：一个 agent 能“同时”处理多个任务
   - TRL：将知识从已知任务迁移到一个目标任务

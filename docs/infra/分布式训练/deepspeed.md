@@ -14,4 +14,4 @@ DeepSpeed
 
 Ψ 是指模型中的参数数量，*K* 是优化器特定的常数项，例如Adam中*K=12*。（混合精度下，float16是2Byte，adam保存动量，方差，模型备份，$3\times 4$Byte）
 
-![](/assets/TwEBbJjSaoyITjx2id8cFJhtnwg.png)
+![](/assets/infra/分布式训练/deepspeed/01.png)

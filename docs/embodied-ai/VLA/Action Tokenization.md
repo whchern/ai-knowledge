@@ -18,7 +18,7 @@ updated: 2025-08-07
 - 每个维度有vocab_size个桶，根据最小/最大值均匀分布。
 
 
-![](/assets/DVhlbDogbo9bemxIQ4lc4BCNn9b.png)
+![](/assets/embodied-ai/VLA/Action Tokenization/01.png)
 
 
 ```Python
@@ -41,7 +41,7 @@ else:
 
 #### **RT-2**
 
-![](/assets/C5f6bbpkSo3icgx7b7ecbztHn1g.png)
+![](/assets/embodied-ai/VLA/Action Tokenization/02.png)
 
 **Backbone:** PaLI-X, PaLM-E -> RT-2-PaLI-X, RT-2-PaLM-E
 
@@ -59,7 +59,7 @@ PaLI-X模型下，整数到1000都有独立的token，所以作者简单地采�
 
 action vector被转换为单个字符串后简单地进行拼接，并且用空格隔开。例如：`1 128 91 241 5 101 127.`
 
-![](/assets/SXqgbeJkeoKtmkxujVpcB8TEnth.png)
+![](/assets/embodied-ai/VLA/Action Tokenization/03.png)
 
 
 **VQA format**: “Q: what action should the robot take to [task instruction]? A:”
@@ -71,7 +71,7 @@ action vector被转换为单个字符串后简单地进行拼接，并且用空�
 
 **RT-H builds an action hierarchy using language motions.**
 
-![](/assets/OxJxbWMm1oIhgYxi0y9cPnpEnYb.png)
+![](/assets/embodied-ai/VLA/Action Tokenization/04.png)
 
 1. **language motion query** $\pi_h:\mathcal{O}\times \mathcal{G} \rightarrow \mathcal{Z}$
 
@@ -85,7 +85,7 @@ $$\pi(a,z|o,g)=\pi_h(z|o,g)\pi_l(a|o,g,z)$$
 
 #### [**Openvla**](https://arxiv.org/pdf/2406.09246)
 
-![](/assets/FGiAbnICwo0e9SxYqHccrFk8nWe.png)
+![](/assets/embodied-ai/VLA/Action Tokenization/05.png)
 
 **backbone:** Llama2 7B
 
@@ -102,17 +102,17 @@ openvla预测7维机器控制动作（x、y、z、滚转、俯仰、偏航）+�
 ####  [**Interactive Language**](https://arxiv.org/pdf/2210.06407)
 
 
-![](/assets/DHcUbzJANoGfDrxkgZvcrv45n9c.png)
+![](/assets/embodied-ai/VLA/Action Tokenization/06.png)
 
 
-![](/assets/NB7WbKRWkoACNRxgdDbcR7Jjnkg.png)
+![](/assets/embodied-ai/VLA/Action Tokenization/07.png)
 
 
 直接训练条件策略$\pi_{\theta}(a|s, l)$，从图像帧$s$和language instrution$l$映射到动作$a$。
 
 #### [**Palm-e**](https://arxiv.org/pdf/2303.03378)
 
-![](/assets/JGCEbyrMkot6qVx50SVcZuy9ntc.png)
+![](/assets/embodied-ai/VLA/Action Tokenization/08.png)
 
 模型只输出语言：
 
@@ -128,10 +128,10 @@ openvla预测7维机器控制动作（x、y、z、滚转、俯仰、偏航）+�
 #### [**Pivot**](https://arxiv.org/pdf/2402.07872)
 
 
-![](/assets/RZ4AblrpyogC4LxasKucbat9nCb.png)
+![](/assets/embodied-ai/VLA/Action Tokenization/09.png)
 
 
-![](/assets/BFb0b6u6Oo7KeWxj5CfcUOnKnWc.png)
+![](/assets/embodied-ai/VLA/Action Tokenization/10.png)
 
 
 1. 视觉提示映射$\Omega(I, a_{1:M})=(\hat{I}, w_{1:M})$: 将观测得到的图像$I$与一组候选动作$a_{1:M}$转换为带注释的图像信息$\hat{I}$和文本标签$w_{1:M}$ 。
@@ -141,7 +141,7 @@ openvla预测7维机器控制动作（x、y、z、滚转、俯仰、偏航）+�
 
 ReKep的一个实例是一个函数$f:\mathbb{R}^{K\times 3}\rightarrow \mathbb{R}$，它将关键点数组（记作$k$）映射到一个无界的成本，其中$f(\boldsymbol{k}) \leq 0$表示约束已满足。
 
-![](/assets/FsnNbVgpKo9gSCxigkGcktxqnTb.png)
+![](/assets/embodied-ai/VLA/Action Tokenization/11.png)
 
 - 函数$f$实现为一个无状态的 Python 函数，包含对关键点进行的 NumPy 操作，这些操作可能是非线性和非凸的；
 - 本质上，ReKep 的一个实例编码了关键点之间的一种期望的空间关系，这些关键点可能属于机器人手臂、物体部件和其他代理；
@@ -170,7 +170,7 @@ $$\underset{\mathbf{e}_{1: T}, g_{1: N}}{\arg \min } \sum_{i=1}^{N}\left[\lambda
 
 其中，$e_t$表示在时间$t$的末端执行器姿态，$g_{i} \in\{1, \ldots, T\}$是从阶段$i$到阶段$i+ 1$的转换时间，$k_t$是时间$t$的关键点位置数组，$h$是关键点的前向模型，$\lambda_{\text {sub-goal }}^{(i)}$和$\lambda_{\text {path }}^{(i)}$，分别是子目标、及路径问题的辅助成本函数(例如，碰撞避免)。 
 
-![](/assets/GEXNbwhhQoabN0x5tlfcFIVZn1g.png)
+![](/assets/embodied-ai/VLA/Action Tokenization/12.png)
 
 对于每个阶段$i$，优化过程应找到一个末端执行器的姿态作为下一个子目标$e_{g_i}$，以及其对应的时间，同时生成一个姿态序列$\mathbf{e}_{g_{i-1}: g_{i}}$，以实现该子目标，并满足给定的ReKep约束和辅助代价。
 
@@ -179,10 +179,10 @@ $$\underset{\mathbf{e}_{1: T}, g_{1: N}}{\arg \min } \sum_{i=1}^{N}\left[\lambda
 #### **Marking Open world Keypoint Affordances，** [**Moka**](https://arxiv.org/pdf/2403.03174)
 
 
-![](/assets/K1f6bja0EocXGexxNmacOenwnnk.png)
+![](/assets/embodied-ai/VLA/Action Tokenization/13.png)
 
 
-![](/assets/KpDfbXKabo0LfKxebgScmUV9nLg.png)
+![](/assets/embodied-ai/VLA/Action Tokenization/14.png)
 
 
 1. **High-Level Task Reasoning**: 输入观察image$s_0$+语言任务描述$l$，生成结构化的$K$个子任务描述，包含“instruction”，“object grasped”, “object unattached” and “motion direction”。
@@ -202,7 +202,7 @@ $$\underset{\mathbf{e}_{1: T}, g_{1: N}}{\arg \min } \sum_{i=1}^{N}\left[\lambda
 
 1. **Keypoint token**
 
-   ![](/assets/BMVibzxTkouxNwx5X9Mc8PM8nJL.png)
+   ![](/assets/embodied-ai/VLA/Action Tokenization/15.png)
 
    1. 使用DINO Vision Transformers (DINO-ViTs)从图像抽取信息丰富的特征描述。
    2. 使用Best Buddies Nearest Neighbours获取长为$K$的特征描述序列。这些序列特征在收集的observation中普遍，代表着特定的语义和几何结构（the handle of a mug, the cap of a bottle）。
@@ -252,10 +252,10 @@ $$\underset{\mathbf{e}_{1: T}, g_{1: N}}{\arg \min } \sum_{i=1}^{N}\left[\lambda
 #### **时间序列压缩实现高效Action Tokenization**
 
 
-![](/assets/ClvObnfQPoDfBrxVUDecC9e4n6c.png)
+![](/assets/embodied-ai/VLA/Action Tokenization/16.png)
 
 
-![](/assets/HJXObIa75oaH9RxQ9y4crWifnv3.png)
+![](/assets/embodied-ai/VLA/Action Tokenization/17.png)
 
 
 1. 首先对输入动作进行标准化，使得每个动作维度在训练数据集中第1 和第99百分位的值映射到范围$[−1, . . . , 1]$；
@@ -271,7 +271,7 @@ $$\underset{\mathbf{e}_{1: T}, g_{1: N}}{\arg \min } \sum_{i=1}^{N}\left[\lambda
 
    1. tokenizer只有两个超参数：在舍入之前应用于DCT系数的比例和BPE压缩步骤的词汇量大小。作者发现这两个参数都不太敏感，并且在所有的单数据集tokenization实验中使用相同的值
 
-![](/assets/YXWpbwT2JoNYWJxAIo8cv2gFnic.png)
+![](/assets/embodied-ai/VLA/Action Tokenization/18.png)
 
 #### **FAST+**
 

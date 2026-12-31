@@ -8,7 +8,7 @@ updated: 2025-02-11
 
 ### 伪标签
 
-![](/assets/Klhlb9P0zouwWOxsufGc6xGDnsh.png)
+![](/assets/training/_index/01.png)
 
 执行方法：
 
@@ -19,7 +19,7 @@ updated: 2025-02-11
    3. 通过预测概率P筛选高置信度样本
    4. 使用有标记数据以及伪标签数据训练新模型M’
 
-![](/assets/RBJhb4xWdoxL53xMX3gcPF2tnEx.png)
+![](/assets/training/_index/02.png)
 
 1. 进阶
 
@@ -29,7 +29,7 @@ updated: 2025-02-11
    4. 使用有标记数据以及伪标签数据训练新模型M’
    5. 将M替换为M’，重复以上步骤直至模型效果不出现提升
 
-   ![](/assets/P2Qob6LLMoXKhPxdmE7cRNYEnxd.png)
+   ![](/assets/training/_index/03.png)
 2. 更进一步
 
    1. 使用标记数据训练有监督模型M
@@ -37,7 +37,7 @@ updated: 2025-02-11
    3. 将模型损失函数改为Loss = loss(labeled_data) + alpha\*loss(unlabeled_data)
    4. 使用有标记数据以及伪标签数据训练新模型M’
 
-![](/assets/WjRsbjd74ooGPTxdKWgcJbAdnTd.png)
+![](/assets/training/_index/04.png)
 
 - **伪标签为何有效**
 - 分类边界应位于低密度区域
@@ -52,4 +52,4 @@ updated: 2025-02-11
 
 后验分布的最大化估计：
 
-![](/assets/ZuInbQXVvoa2Wux5agHcLawAnlg.png)
+![](/assets/training/_index/05.png)

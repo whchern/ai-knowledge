@@ -25,10 +25,10 @@ $$f(x) = \frac{1}{1+e^{-x}} ,\,f'(x) = f(x)(1-f(x))$$
 值域：$(0,1)$
 
 
-![](/assets/AmY7bqmgaorB37xnxx8cbOV5nFc.png)
+![](/assets/dl-basics/Activate Funtion/01.png)
 
 
-![](/assets/O4CQbC4aYoKiWyxR6yEcdJmrnQg.png)
+![](/assets/dl-basics/Activate Funtion/02.png)
 
 
 1. 双曲正切函数 Tanh：
@@ -40,10 +40,10 @@ $$f(x) = \frac{e^x-e^{-x}}{e^x+e^{-x}},\,f'(x) = 1-f(x)^2$$
 值域：$(-1,1)$
 
 
-![](/assets/AESLbDtavolRw6xjmYxcr5CDnzf.png)
+![](/assets/dl-basics/Activate Funtion/03.png)
 
 
-![](/assets/SUMYbf4nRoVlwHxbpFJcHARbnif.png)
+![](/assets/dl-basics/Activate Funtion/04.png)
 
 
 1. Softplus：
@@ -55,10 +55,10 @@ $$f(x) = \ln(1+e^{x}),\,f'(x) = \frac{1}{1+e^{-x}}$$
 值域：$(0,+\infty)$
 
 
-![](/assets/GLx4bCOtEoeMbRxFlp3cZNw2nmf.png)
+![](/assets/dl-basics/Activate Funtion/05.png)
 
 
-![](/assets/J2Hzb6QgAo78bcxXQ6ncO5vynIg.png)
+![](/assets/dl-basics/Activate Funtion/06.png)
 
 
 1. Mish：
@@ -70,10 +70,10 @@ $$\begin{aligned}f(x) &= x\tanh(\text{softplus}(x))=x\tanh(\ln(1+e^{x})),\,f'(x)
 值域：$(0,+\infty)$
 
 
-![](/assets/E0IQbAh1CouPIfxI3Miczku0nVe.png)
+![](/assets/dl-basics/Activate Funtion/07.png)
 
 
-![](/assets/Hb7QbHqgboFq7CxxkP9cxGIYn4e.png)
+![](/assets/dl-basics/Activate Funtion/08.png)
 
 
 1. ReLU（修正线性单元）：
@@ -85,10 +85,10 @@ $$f(x) = \max(x,0),\,f'(x) = \begin{cases} 1, &x\geq 0\\ 0, &x&lt;0\\ \end{cases
 值域：$[0,+\infty)$
 
 
-![](/assets/XbmNbhNN0o3fOyxNimcc28d4nhf.png)
+![](/assets/dl-basics/Activate Funtion/09.png)
 
 
-![](/assets/XafFbL38koOE5yxPWAicnflqnnb.png)
+![](/assets/dl-basics/Activate Funtion/10.png)
 
 
 1. ReLU6：
@@ -100,10 +100,10 @@ $$f(x) = \min(6,\max(x,0)),\,f'(x) = \begin{cases} 1, &0\leq x\leq 6\\ 0, &\text
 值域：$[0,6]$
 
 
-![](/assets/RQeobvlhwoq9bKx3JK9cK0G5nxb.png)
+![](/assets/dl-basics/Activate Funtion/11.png)
 
 
-![](/assets/UVGsbgjOFo6PxhxUR0FcEOCpnhf.png)
+![](/assets/dl-basics/Activate Funtion/12.png)
 
 
 1. Leaky ReLU/PReLU：
@@ -117,10 +117,10 @@ $$f(x) = \begin{cases} x, &x\geq 0\\ \alpha x, &x&lt;0\\ \end{cases} ,\,f'(x) = 
 值域：$(-\infty ,+\infty)$
 
 
-![](/assets/W7TvbkbbJog5cGxx1S4cwWbSnWb.png)
+![](/assets/dl-basics/Activate Funtion/13.png)
 
 
-![](/assets/VcRLb6ypKoHkuKx3l9ZcXTh7nKg.png)
+![](/assets/dl-basics/Activate Funtion/14.png)
 
 
 1. ELU（指数线性单元）：
@@ -132,10 +132,10 @@ $$f(x) = \begin{cases} x, &x\geq 0\\ \alpha(e^x-1), &x&lt;0\\ \end{cases} ,\,f'(
 值域：$(-\alpha ,+\infty )$
 
 
-![](/assets/Tgo3bYdW2orzY9xozb0clEoMnwe.png)
+![](/assets/dl-basics/Activate Funtion/15.png)
 
 
-![](/assets/RLgVbvw3MoXfiwx8t1Wc4jNanNd.png)
+![](/assets/dl-basics/Activate Funtion/16.png)
 
 
 1. SELU（缩放指数线性单元）：
@@ -149,10 +149,10 @@ $$f(x) = \begin{cases} x, &x\geq 0\\ \lambda \alpha(e^x-1), &x&lt;0\\ \end{cases
 值域：$(-\lambda \alpha ,+\infty )$
 
 
-![](/assets/CRIkbJ8nqoRxRexdwegcWQ5gnlg.png)
+![](/assets/dl-basics/Activate Funtion/17.png)
 
 
-![](/assets/WB6fbnZlmoiHqwxDbYaczXbbnDd.png)
+![](/assets/dl-basics/Activate Funtion/18.png)
 
 
 1. GELU（高斯误差线性单元）：
@@ -164,10 +164,10 @@ $$\begin{aligned}f(x) &= 0.5x\left(1+\tanh\left(\sqrt{2/\pi}(x+0.044715x^3)\righ
 值域：$(-0.17\ldots,+\infty )$
 
 
-![](/assets/RArCbItjxoXuhYxc2YpcoyLSnUf.png)
+![](/assets/dl-basics/Activate Funtion/19.png)
 
 
-![](/assets/KkbJbWMsKoy2BOxgBAScyo0Dn4f.png)
+![](/assets/dl-basics/Activate Funtion/20.png)
 
 
 1. SiLU（Sigmoid 线性单元）：
@@ -176,10 +176,10 @@ $$\begin{aligned}f(x) &= 0.5x\left(1+\tanh\left(\sqrt{2/\pi}(x+0.044715x^3)\righ
 $$\begin{aligned}f(x) &= x\sigma (x)= \frac{x}{1+e^{-x}} \\f'(x) &= \sigma (x)+ x\sigma (x)(1-\sigma (x))\end{aligned}$$
 
 
-![](/assets/EiinbqMvHokinzx7fHEcMluDn7g.png)
+![](/assets/dl-basics/Activate Funtion/21.png)
 
 
-![](/assets/PIYEbJGX4oq6oHxESIDcfVtjnSc.png)
+![](/assets/dl-basics/Activate Funtion/22.png)
 
 
 1. Swish：
@@ -188,10 +188,10 @@ $$\begin{aligned}f(x) &= x\sigma (x)= \frac{x}{1+e^{-x}} \\f'(x) &= \sigma (x)+ 
 $$\begin{aligned}f(x) &= x\sigma (\beta x)= \frac{x}{1+e^{-\beta x}} \\f'(x) &= \sigma (\beta x)+\beta x\sigma (\beta x)(1-\sigma (\beta x))\end{aligned}$$
 
 
-![](/assets/NHhsbP7bEo7elVxM5VucHoRgnXg.png)
+![](/assets/dl-basics/Activate Funtion/23.png)
 
 
-![](/assets/Do7JbRyjJoSgx8x61NHcdJBSnTb.png)
+![](/assets/dl-basics/Activate Funtion/24.png)
 
 
 1.  GLU（门控线性单元）：
@@ -203,10 +203,10 @@ $$GLU(X,W,V,b,c)=\sigma(XW+b)\otimes (XV+c)$$
             其中 $\sigma$ 表示 Sigmoid 函数，$\otimes$ 表示逐元素乘法。
 
 
-![](/assets/ARaAbmCmpoUJxgx5UDZcMX54n5f.png)
+![](/assets/dl-basics/Activate Funtion/25.png)
 
 
-![](/assets/L73PbIZCwom6uVxPxMYcxjPknSF.png)
+![](/assets/dl-basics/Activate Funtion/26.png)
 
 
 1.  SwiGLU：

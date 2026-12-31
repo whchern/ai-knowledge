@@ -37,9 +37,9 @@ GPs can be used to model two kinds  of uncertainty:
 - Posterior: $\mathcal{GP}(\mu,k)$ 
 - For GPs, the mean and  covariance of the posterior GP on $y$ evaluated at $x$ can be expressed as  
 
-![](/assets/MC5QbzglJocf1ExnuHwcDKXxn8f.png)
+![](/assets/Uncertainty/01.png)
 
-![](/assets/C7V9bK7QIo1YUrxBEivc1jBXn6f.png)
+![](/assets/Uncertainty/02.png)
 
 **the posterior covariance does not depend on $y$. It only depends on the distance between the testing point and the training points and the strength of the prior** $(k)$.
 
@@ -52,14 +52,14 @@ $$f(X)∼N(\mu(X),k(X,X))$$
 $$Y=f(X)+\epsilon \sim N(\mu(X),k(X,X)+\sigma_A^2I)$$
 
 
-![](/assets/PVNTbK5j0odALRxFE7pcgoWCnWg.png)
+![](/assets/Uncertainty/03.png)
 
-![](/assets/SYmFbqEQTobyPhxQKHFcSHGOn7R.png)
+![](/assets/Uncertainty/04.png)
 
 **Prior：** The process of obtaining the network uncertainties involves randomly initialized prior net works, which are never trained.
 
 
-![](/assets/RD9Db8RNio2pPExQdCFcdZBench.png)
+![](/assets/Uncertainty/05.png)
 
 ## Deep Ensemble
 

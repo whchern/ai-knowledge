@@ -20,7 +20,7 @@ RLHF 使得在一般文本数据语料库上训练的语言模型能和复杂的
    2. 对训练的模型提供问题prompt，使其预测多个答案，让人标准答案好坏顺序，获取排序标注。聚合问答数据并训练一个**奖励模型 (Reward Model，RM)**，对给定的prompt输入生成多个答案的reward，满足人工标注的排序关系 ；
    3. 用<strong>强化学习 (RL) 方式微调语言模型，</strong>每次对语言模型生成的回答用RM进行打分，微调语言模型。
 
-![](/assets/QtJTbiMyookKlvxngCsceTwXnHe.png)
+![](/assets/nlp/LLM/Training Strategy/RL4LLM/01.png)
 
 
 1. RLHF主要分为**奖励模型训练**和<strong>近端策略优化(PPO)</strong>两个模块。
@@ -33,7 +33,7 @@ RLHF 使得在一般文本数据语料库上训练的语言模型能和复杂的
   3. **评论模型/价值模型（CriticModel）**，来预测回复的好坏，可以在训练过程中实时调整模型，选择对未来累积收益最大的行为。该模型应用于广义优势估计中的状态价值。
   4. **参考模型（Reference Model）**，提供了一个SFT模型的备份，帮助模型不会出现过于极端的变化。
 
-![近端策略优化算法实施流程](/assets/EZtrbCIhDoDVHAxHElzccz3Mnle.png)
+![近端策略优化算法实施流程](/assets/nlp/LLM/Training Strategy/RL4LLM/02.png)
 
 近端策略优化的实施流程：
 
@@ -131,7 +131,7 @@ $$\bar{R}_\theta=\sum_\tau R(\tau)p_\theta(\tau)=\mathbb{E}_{\tau\sim p_\theta(\
 
 一次完整的交互过程如图所示，环境初始状态为$s_1$，演员依据初始状态$s_1$采取动作$a_1$，奖励函数依据$(s_1,a_1)$给出奖励$r_1$，环境接受动作$a_1$的影响修改自身状态为$s_2$，如此不断重复这一过程直到交互结束。
 
-![](/assets/SVjEbktQuodFT7xXkq9cjixbnib.png)
+![](/assets/nlp/LLM/Training Strategy/RL4LLM/03.png)
 
 给定一条轨迹，回报总是固定的，因此只能调整策略函数参数$\theta$**使得高回报的轨迹发生概率尽可能大**，而低回报的轨迹发生概率尽可能小。为了优化参数$\theta$，可以使用**梯度上升方法**，优化$\theta$使得期望回报$\bar{R}_\theta$尽可能大：
 
@@ -181,17 +181,17 @@ $$\theta\leftarrow\theta+\eta\nabla\bar{R}_\theta$$
 > 
 > 把采样到的数据代到梯度公式里面，计算梯度（对采样到的数据中的每一个`s-a`的对计算对数概率，即计算在某一个状态采取某一个动作的对数概率，对它取梯度，再将梯度乘一个权重（奖励））更新模型。
 
-![](/assets/OH3Pbkjiho3vw2xIr2Qc4kdOn2e.png)
+![](/assets/nlp/LLM/Training Strategy/RL4LLM/04.png)
 
 ### 策略梯度存在问题
 
 1. <strong>在实践中往往会出现这样的情况，即回报总是正的。</strong>这样一来$R(\tau^n)$项总是正的，因此会总是提升策略在$s_t^n$状态下采取动作$a_t^n$的概率。但是为了保证在$s_t^n$状态下所有可能动作的概率和为1，因此在**提升概率之后会做归一化**。结果就是那些提升幅度比较小的动作概率最终会下降，如图所示，由于动作a, c 的概率提升更多，尽管动作b的概率也会提升，但经过归一化后动作b概率会下降。
 
-![](/assets/XZfvbPBNooHYHBxQaCycNASrnAh.png)
+![](/assets/nlp/LLM/Training Strategy/RL4LLM/05.png)
 
 由于动作b获得的回报相对更小，所以获得更低的概率，似乎上述过程没有什么问题。但是这是在理想情况下而言的，**在实际计算梯度的时候，总是采样有限的$N$条轨迹来更新参数$\theta$， 所以某些状态-动作对可能不会被采样到。因而会造成训练过程的不稳定。**
 
-![](/assets/SMFAbEmk7oiYszxru5yc0wCXnjb.png)
+![](/assets/nlp/LLM/Training Strategy/RL4LLM/06.png)
 
 解决这个问题的方法是**在回报项$R(\tau^n)$上减去一个基线 (Baseline) $b$，使得这一项的期望为0，** <strong>这样在实际更新的时候概率值更新会有正有负，最终概率更新幅度之和大致为 0。</strong>从而避免因为某些动作没有被采样而动作概率下降的问题。回报的梯度如下所示：
 
@@ -337,7 +337,7 @@ $$\begin{aligned}&\mathrm{Var}_{x\sim p}[f(x)]=E_{x\sim p}[f(x)^{2}]-\left(E_{x\
 
 **在实践中受制于采样次数有限，若p，q差异较大，计算出来的期望将出现较大差异。因此分布q不能够和p差距太大。**
 
-![](/assets/Xck6bWUqmoQgNKxzSBrcoSePnfb.png)
+![](/assets/nlp/LLM/Training Strategy/RL4LLM/07.png)
 
 ## Off-Policy
 
@@ -352,7 +352,7 @@ $$\begin{aligned}&\mathrm{Var}_{x\sim p}[f(x)]=E_{x\sim p}[f(x)^{2}]-\left(E_{x\
   > 
   > 这样不同时间收集的数据都可以被重复利用来**进行多次学习**。这样不仅提升了数据利用效率，还可以打破样本间的时间相关性，提高训练稳定性
 
-![On-Policy&Off-Policy](/assets/MdGobayNhoOvVZxRFywcxDiHnSg.png)
+![On-Policy&Off-Policy](/assets/nlp/LLM/Training Strategy/RL4LLM/08.png)
 
 通过将重要性采样运用到策略函数更新，可以把同策略换成异策略。假设**负责学习的智能体策略为**$\pi_\theta$，**负责采样的智能体策略为**$\pi_{\theta′}$。对：
 
@@ -485,11 +485,11 @@ $$\begin{aligned}J_{\mathrm{PPO}2}^{\theta^k}(\theta)&\approx\sum_{(s_t,a_t)}\mi
 
 其中$\varepsilon$是超参数，例如可以设置为0.1或者0.2。Clip 函数的意思是裁剪重要性权重的大小，如果超过了$1+\varepsilon$，那么Clip函数输出$1+\varepsilon$；如果在$[1-\varepsilon,1+\varepsilon]$之间则输出本来的权重；如果小于$1-\varepsilon$则输出$1-\varepsilon$。
 
-![](/assets/Dkx0bgrhdoD44XxASTXctwC3nWy.png)
+![](/assets/nlp/LLM/Training Strategy/RL4LLM/09.png)
 
 min函数将裁剪之后的优势与原来的优势比较，取较小的值最终参与优化，因而实际上重要性权重并不被固定地裁剪到$[1-\varepsilon,1+\varepsilon]$区间内，而是受到优势函数的正负号影响。这样做可以使得$p_\theta(a_t|s_t)$和$p_{\theta^k}(a_t|s_t)$尽可能减小差距。针对优势函数正负号分类来讨论。如图所示，**绿色线条为原始重要性权重，蓝色为裁剪后的权重，而红色则是在取min函数之后实际输出的重要性权重。**
 
-![](/assets/Vi92bxMtRohi60xBV17cjMd9nfc.png)
+![](/assets/nlp/LLM/Training Strategy/RL4LLM/10.png)
 
 - 如果$A>0$，则需要增大对应状态-动作对的概率$p_\theta(a_t|s_t)$，但是如果$\frac{p_\theta(a_t|s_t)}{p_{\theta k}(a_t|s_t)}>1+\varepsilon$，意味着$p_\theta(a_t|s_t)$已经比$p_\theta^k(a_t|s_t)$大，那么就需要限制$p_\theta ( a_t| s_t)$增大的幅度，因此将重要性权重限制了上界。但是下界并不需要限制，因为如果$p_\theta(a_t|s_t)$比$p_{\theta^k}(a_t|s_t)$小，那么增大$p_\theta(a_t|s_t)$的概率正好符合需求。
 - 如果$A<0$，那么需要减小$p_\theta(a_t|s_t)$，但是如果$\frac p\theta(a_t|s_t){p_{\theta^k}(a_t|s_t)}<1-\varepsilon$，意味着$p_\theta(a_t|s_t)$已经比$p_{\theta^k}(a_t|s_t)$小，那么就需要限制$p_\theta(a_t|s_t)$减小的幅度，因此将重要性权重限制了下界。
@@ -601,7 +601,7 @@ $$\hat{r}_\theta(x, y_w) \quad \hat{r}_\theta(x, y_l)$$
 
 参考：https://zhuanlan.zhihu.com/p/20021693569
 
-![](/assets/Vf9AbCLJEoWM9PxgnrEccOH7nfc.png)
+![](/assets/nlp/LLM/Training Strategy/RL4LLM/11.png)
 
 GRPO主要改进：去除value（critic） Model , reward 直接对单个q生成的response进行打分，归一化后，作为替代的优势函数。同时将KL散度抑制，移到了优势函数计算的外面。 KL 散度的计算也进行了改进。
 
@@ -702,7 +702,7 @@ $$\frac{1}{\sum_{i=1}^{G} |o_i|} \sum_{i=1}^{G} \sum_{t=1}^{|o_i|}$$
 *<strong>如果奖励是序列级别的，那么重要性比率也应该是序列级别的。</strong>*
 
 
-![](/assets/RSclb9REroE1xNxqo4wcNASanxg.png)
+![](/assets/nlp/LLM/Training Strategy/RL4LLM/12.png)
 
 - GRPO（token 级） 更关注每个 token 的精细优化，适合需要精准控制生成细节的任务（如机器翻译、代码生成），但可能受异常 token 影响较大。
 - GSPO（sequence 级） 通过句子级平均平滑了 token 级波动，训练更稳定，适合以句子整体质量为导向的任务（如摘要生成、问答），但牺牲了部分 token 级优化精度。

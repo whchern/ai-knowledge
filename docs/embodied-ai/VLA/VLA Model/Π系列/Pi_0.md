@@ -222,4 +222,4 @@ $$\text{Emb}(a_{t'}^\tau) = W_3 \cdot \text{swish}\left(W_2 \cdot \text{concat}(
 - 缓存观察 $o_t$ 的键值对
 - 每步流匹配积分只需重新计算动作token的后缀
 
-![](/assets/HWrpbipgmoVSkZxF9NQcY5uenwf.png)
+![](/assets/embodied-ai/VLA/VLA Model/Π系列/Pi_0/01.png)

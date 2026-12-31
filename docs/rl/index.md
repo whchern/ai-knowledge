@@ -8,7 +8,7 @@ updated: 2026-10-18
 
 强化学习研究的问题是<strong>智能体（Agent）</strong>与<strong>环境（Environment）</strong>交互的问题，其目标是使智能体在复杂且不确定的环境中最大化**奖励（Reward）**。
 
-![](/assets/MV81bQSNAo3yTWx9UzAclBhJnyg.png)
+![](/assets/rl/_index/01.png)
 
 示例场景：教机器狗如何玩飞盘。机器狗一开始对如何抓飞盘一无所知，但每当它成功抓住飞盘时，都可以给予它一定的奖励。
 

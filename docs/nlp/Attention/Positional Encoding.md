@@ -63,11 +63,11 @@ pos相当于是每个token在整个序列中的位置，取值0, 1, 2, 3...(由�
 - 这意味着每一个词向量的feature分量由不同的函数表示，每一个函数上的采点代表一个token在该特征上的位置编码。
 - 使用理由是：由于$sin(α+β)=sinαcosβ+cosαsinβ$以及$cos(α+β)=cosαcosβ−sinαsinβ$，这表明位置$α+β$的向量可以表示成位置$α$和位置$β$的向量组合，这提供了表达相对位置信息的可能性。
 
-![](/assets/KBowbA1qDovS0cxi0Hacu7emn0C.png)
+![](/assets/nlp/Attention/Positional Encoding/01.png)
 
 - **标准位置编码的示例：**
 
-![](/assets/BNCSbAJu4o399Fx78IOc8PXcnIc.png)
+![](/assets/nlp/Attention/Positional Encoding/02.png)
 
 假设编码短语“我爱你”，词向量维度为512，则位置编码为：
 
@@ -87,7 +87,7 @@ $$PE_{2}=[sin(\frac{2}{10000^{\frac{0}{512}}}),cos(\frac{2}{10000^{\frac{0}{512}
 $$\boldsymbol{q}_t=(\boldsymbol{x}_t+\boldsymbol{p}_t)\boldsymbol{W}_Q$$
 
 
-![](/assets/LWWIbSdODoP33extDNBcS3i7nWf.png)
+![](/assets/nlp/Attention/Positional Encoding/03.png)
 
 ```Python
 ###位置编码的实现，调用父类nn.Module的构造函数###
@@ -140,12 +140,12 @@ $$\begin{aligned}PE\left(t\right)PE\left(t+k\right)& =\sum_{i=0}^{d/2-1}PE\left(
 
   1. 这里可以从sin/cos的周期性角度进行分析。分析周期可以发现，维度i的周期为$T=base^{(i/d_{model})}\times 2\pi$ ,其中$0<=i<d$，因此周期T的范围是 $T\in[2\pi,base*2\pi]$ 。固定$d_{model}$为$100$，维度$i=10$,绘制不同base下的position embedding,如下图所示：
   
-     ![](/assets/DllLbceGzoiO01xQz4lc7P8qnCg.png)
+     ![](/assets/nlp/Attention/Positional Encoding/04.png)
 
   > <strong>周期大能更好区分位置：</strong>base越大，周期越大。而周期越大，在position从0\~100范围内，只覆盖了不到半个周期，这使得重复值少；而周期小的，覆盖了多个周期，就导致不同位置有大量重复的值。
 - <strong>外推性欠缺：</strong>似乎Sinusoidal只和相对位置有关。但是实际的Attention计算中还需要与attention的权重$W$相乘，即 $PE_t^T\boldsymbol{W}_q^T\boldsymbol{W}_kPE_{t+k}$，这时候内积的结果就不能反映相对距离。
 
-![](/assets/FYjLbMfPOodWHlxAIX0c8NQbn6d.png)
+![](/assets/nlp/Attention/Positional Encoding/05.png)
 
 ## 相对位置编码
 
@@ -216,7 +216,7 @@ $$\begin{bmatrix}q_0\\q_1\\q_2\\q_3\\\vdots\\q_{D-2}\\q_{D-1}\end{bmatrix}\otime
 
 - **也就是说$m$对应于不同的token，$\theta_i$对应于嵌入词向量的特征维度。本质是将 embedding 中的每两维一组去旋转**$m\theta_i$**度：**
 
-![](/assets/XgXFbIuzfoufgfxTA0ycuP8jnhg.png)
+![](/assets/nlp/Attention/Positional Encoding/06.png)
 
 ```Python
 import torch
@@ -427,11 +427,11 @@ $$θ_d=b^{−2d/D}$$
 
 假设一个**图像**的patch的embedding是512维，位置是(x, y)，其中 x 表示Height方向Index，y 表示Width方向的Index，则512维embedding可以每四个一组。
 
-![](/assets/Cbn0bVnecoO8KzxnlvfcN9aEnJg.png)
+![](/assets/nlp/Attention/Positional Encoding/07.png)
 
 满足$\mathbf{R}_{x_1, y_1}^\top \mathbf{R}_{x_2, y_2} = \mathbf{R}_{x_2 - x_1, y_2 - y_1}$。**（下图中$y$对应的角度是否要与$x$统一有待确认）**
 
-![](/assets/Co3abbnzpoAQKLxWuePcF6Qsnuf.png)
+![](/assets/nlp/Attention/Positional Encoding/08.png)
 
 #### 三维位置编码
 
@@ -470,7 +470,7 @@ $$\begin{bmatrix}\cos(z\theta_0) & -\sin(z\theta_0) \\\sin(z\theta_0) & \cos(z\t
 
 若还是用10进制表示的向量输入到模型，那么此时的输入就是一个四维向量了。但原本的模型是针对三维向量设计和训练的，新增一个维度后，模型将无法处理。若提前预留好足够多的维度，训练阶段设为0，推理阶段直接改为其他数字，则为外推（Extrapolation）
 
-![](/assets/M3Pfbr1nLoN5poxgkz8cJuCnn5e.png)
+![](/assets/nlp/Attention/Positional Encoding/09.png)
 
 然而，训练阶段预留的维度一直是0，训练数据不充分，**直接进行外推通常会导致模型的性能严重下降**。
 
@@ -478,7 +478,7 @@ $$\begin{bmatrix}\cos(z\theta_0) & -\sin(z\theta_0) \\\sin(z\theta_0) & \cos(z\t
 
 内插(Interpolation)则是将2000以内压缩到1000以内
 
-![](/assets/EihFbHPLTovTdvxopUOcjc5UnVg.png)
+![](/assets/nlp/Attention/Positional Encoding/10.png)
 
 1. 比如通过除以2，1749就变成了874.5，然后转为三维向量[8,7,4.5]输入到原来的模型中；
 2. 从绝对数值来看，新的[7,4,9]实际上对应的是1498，是原本对应的2倍，映射方式不一致；  
@@ -489,7 +489,7 @@ $$\begin{bmatrix}\cos(z\theta_0) & -\sin(z\theta_0) \\\sin(z\theta_0) & \cos(z\t
 
 - 转到16进制，如1749变为[6, 13, 5]，那么三维向量就可以覆盖目标范围，最大可以表示163−1=4095>1999，代价是每个维度的数字从0～9变为0～15
 
-![](/assets/GZY2bxXftop92OxsuuxcMPR0n7b.png)
+![](/assets/nlp/Attention/Positional Encoding/11.png)
 
 1. 原来训练好的模型已经学会了 875>874，而在16进制下同样有875>874，比较规则是一样。
 2. 每个维度超过9之后(10～15)模型还能不能正常比较，但事实上一般模型也有一定的泛化能力，所以每个维度稍微往外推一些是没问题的。所以，这个转换进制的思路，甚至**可能不微调原来模型也有效。**
@@ -500,7 +500,7 @@ $$\begin{bmatrix}\cos(z\theta_0) & -\sin(z\theta_0) \\\sin(z\theta_0) & \cos(z\t
 
 虽然RoPE理论上可以编码任意长度的绝对位置信息，并且sin/cos计算就能将任意长度的相对位置信息表达出来，但是实验发现RoPE仍然存在外推问题，即测试长度超过训练长度之后，模型的效果会有显著的崩坏，具体表现为困惑度（Perplexity，PPL）等指标显著上升。
 
-![](/assets/Z1wEbDc1poeXcWxSgIucFx2qnHd.png)
+![](/assets/nlp/Attention/Positional Encoding/12.png)
 
 对于预训练2048长度，外推4096长度：
 
@@ -615,7 +615,7 @@ $$Softamx(q_iK^T+m[-(i-1),\ldots,-2,-1,0])$$
 
 根据token之间的距离给attention score加上一个预设好的偏置矩阵，比如$q$和$k$相对位置差 1 就加上一个 -1 的偏置，两个token距离越远这个负数就越大，代表他们的相互贡献越低。由于注意力机制一般会有多个head，这里针对每一个head会乘上一个预设好的斜率项(Slope)。
 
-![](/assets/RtGrb36eCoyYPPxl0ixc3OWLn6c.png)
+![](/assets/nlp/Attention/Positional Encoding/13.png)
 
 $m$的设置与attention的头数有关，是2的指数差值，对于有$n$个head的注意力，$m=2^{\frac{-8}{n}},2^{2\times \frac{-8}{n}},...,2^{n\times \frac{-8}{n}}$。
 

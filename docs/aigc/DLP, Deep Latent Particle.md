@@ -6,7 +6,7 @@ updated: 2026-03-16
 
 [Unsupervised Image Representation Learning with Deep Latent Particles](https://www.alphaxiv.org/abs/2205.15821)
 
-![](/assets/PrOqb9F7DoxWKQxWVsMcOlT3nFG.png)
+![](/assets/aigc/DLP, Deep Latent Particle/01.png)
 
 
 $$p_{\psi}=p_{\psi}(z_p|x)\times p_{\psi}(z_a|x)^2$$

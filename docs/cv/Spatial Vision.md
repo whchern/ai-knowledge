@@ -10,37 +10,37 @@ updated: 2025-08-17
 
 reference:https://blog.csdn.net/weixin_44278406/article/details/112986651
 
-![](/assets/OGXabG64goLwHbxKR7YcL4E6nwb.png)
+![](/assets/cv/Spatial Vision/01.png)
 
-![](/assets/GktmbHmPboezaPx6awsc9yqbnmd.png)
+![](/assets/cv/Spatial Vision/02.png)
 
 - 图像像素坐标系：表示三维空间物体在图像平面上的投影，像素是离散化的，其坐标原点在CCD图像平面的左上角，$u$轴平行于CCD平面水平向右，$v$轴垂直于$u$轴向下，坐标使用$(u,v)$来表示。图像宽度$W$，高度$H$。
 - 图像物理坐标系：坐标原点在CCD图像平面的中心$x$,$y$轴分别平行于图像像素坐标系的$(u,v)$轴，坐标用$(x,y)$表示。
 - 相机坐标系：以相机的光心为坐标系原点，$X_c$、$Y_c$轴平行于图像坐标系的$x$,$y$轴，相机的光轴为$Z_c$轴，坐标系满足右手法则。**相机的光心可理解为相机透镜的几何中心。**
 - 世界坐标系：用于表示空间物体的绝对坐标，使用$(X_w, Y_w, Z_w)$
 
-![](/assets/A9AcbOLjeoeayAxbGdTcqSb7nTe.png)
+![](/assets/cv/Spatial Vision/03.png)
 
 1. 刚体变换：旋转$R$，平移$T$，$T$为三维平移向量
 
 世界坐标系->相机坐标系
 
-![](/assets/Wk6LbSLSBoRmGpxTXbLcW6Kinrj.png)
+![](/assets/cv/Spatial Vision/04.png)
 
-![](/assets/OWrPbPh7lotMlpx2EOBcrRXnnhg.png)
+![](/assets/cv/Spatial Vision/05.png)
 
 1. 透视投影：焦距f相机坐标系->图像坐标系
 
-   ![](/assets/Dqb7bFk7zoYMEuxXBIXczynxn1f.png)
+   ![](/assets/cv/Spatial Vision/06.png)
 2. 仿射变换：图像坐标离散化，dX, dY:像素宽高
 
-![](/assets/DJamb96x4ortLpxy8y6cjv87nSb.png)
+![](/assets/cv/Spatial Vision/07.png)
 
 综合以上，可得：
 
-![](/assets/AUG3bHiyAoMCpYxCcofcidUanZc.png)
+![](/assets/cv/Spatial Vision/08.png)
 
-![](/assets/K5L8b6q8bo7vAdxiUJxcrbDYnTe.png)
+![](/assets/cv/Spatial Vision/09.png)
 
 - **Skewness and Distortion**
 
@@ -49,11 +49,11 @@ reference:https://blog.csdn.net/weixin_44278406/article/details/112986651
   
     1. *Radial Distortion* (径向畸变)：由于透镜形状的制造工艺导致。且越向透镜边缘移动径向畸变越严重。径向畸变的两种类型：Pincushion(枕形畸变) 及 Barrel(桶形畸变)。
   
-    ![](/assets/BpHJbjZtfo013lxyYKucIFIHngh.png)
+    ![](/assets/cv/Spatial Vision/10.png)
   
     1. *Tangential distortion* (切向畸变)：本质上是相平面和相机坐标系存在一个夹角，即“图像Sensor和镜头截面不平行”。
   
-    ![](/assets/XNPRbfArqoY3Uux30srcsWbXnZc.png)
+    ![](/assets/cv/Spatial Vision/11.png)
 - 相机内参中的焦距fx，fy
 
 当图像是正方形时($f_x=f_y$)，针孔模型推导：
@@ -73,7 +73,7 @@ $$\frac{f_y}{d}=\frac{y}{h}$$
 
 因为像素元不是正方形，x，y方向的图片像素尺寸不值一：
 
-![](/assets/XHGYbwhkUoHm1PxSbYucH0FMnUg.png)
+![](/assets/cv/Spatial Vision/12.png)
 
 - 深度图与3D点云转换
 
@@ -82,7 +82,7 @@ $$\frac{f_y}{d}=\frac{y}{h}$$
 - fx，fy 分别为镜头 x，y 方向的焦距（成像平面到镜头的距离）
 - cx，cy 分别是光心（镜头中心点在成像平面的投影）在图像坐标系（原点位于图像左上角，水平为 x，垂直为 y）下的坐标。
 
-![](/assets/M4REbCEyformOTxKAEAcoslonob.png)
+![](/assets/cv/Spatial Vision/13.png)
 
 
 $$X=\frac{(u-c_x)Z}{f_x}$$
@@ -93,7 +93,7 @@ $$Y=\frac{(v-c_y)Z}{f_y}$$
 
 ### 视场角(FOV)
 
-![](/assets/DXmab3OdgoNZzWxhn2Scy6pynyc.png)
+![](/assets/cv/Spatial Vision/14.png)
 
 ## Camera Calibration
 
@@ -136,9 +136,9 @@ v2:https://arxiv.org/pdf/2404.15506
 
 1. Focal & depth
 
-![](/assets/W6zUbFGtOoeyOaxrsAjcBtstnpf.png)
+![](/assets/cv/Spatial Vision/15.png)
 
-![](/assets/JtYsb6gXuoiQDXxQOBLc8GpqnPc.png)
+![](/assets/cv/Spatial Vision/16.png)
 
 $S$表示空间位置，$S'$表示像素位置。
 
@@ -164,13 +164,13 @@ for ori_f  in ori_focal:
 
 1. v1 通过深度标签转换以及输入图像转换技术，将不同焦距相机拍摄的图像以及深度信息转换到共享的规范相机空间，再在相机空间里进行深度估计，训练模型在共享规范相机空间的深度估计能力，以降低模型在训练时候面对不同焦距，深度下拍出相似照片时候产生困惑，降低模型处理的数据难度，提高模型的预测能力。在预测的时候，图片会被变换到共享规范空间预测深度，再将深度信息逆转换会原始空间。
 
-![](/assets/EYkubS9dyoZw07xVbmwcPSufn4l.png)
+![](/assets/cv/Spatial Vision/17.png)
 
 1. v2 在v1的基础上，进一步提升，利用表面法线信息不存在尺度多义性的特点，将表面法线信息不经过变换后（法线信息有放缩不变性）与变换后预测的深度信息ConvGRU模型的进行融合，多步迭代后预测深度信息与表面法线信息于Ground True进行约束。训练预测模型。(takes focal length as input and is trained end-to-end to predict metric depth and surface normals. )
 
-![](/assets/Ux5rbHlXnoDA4jx2wwfcYw8vnpd.png)
+![](/assets/cv/Spatial Vision/18.png)
 
-![](/assets/HOZybddezoOKg9xeOFRccF8Kn3e.png)
+![](/assets/cv/Spatial Vision/19.png)
 
 ### Disparity Estimation，视差估计/双目深度估计
 
@@ -182,7 +182,7 @@ for ori_f  in ori_focal:
 
 示意图：
 
-![](/assets/LPcVb5UtWo96tNxjMDXcUZGFnxU.png)
+![](/assets/cv/Spatial Vision/20.png)
 
 训练的时候是通过双目图像，但做前向预测的时候，是输入单张图，网络就可以预测视差$d$，由相机基线$b$和焦距$f$，可以算出深度$Depth = \frac{bf}{d}$。得到的深度信息具有绝对尺度。
 
@@ -204,7 +204,7 @@ refer=: https://blog.csdn.net/qq_40918859/article/details/123984329
 
 $O_{L}$、$O_{R}$分别为左右相机光心，$b$为两相机基线长度，$P$为空间中的一点，$P_{L}$、$P_{R}$分别为$P$在左右相机成像平面上的像点，$f$为相机的焦距。以左相机为主坐标系，两相机只有存在X轴方向上平移变换。
 
-![](/assets/PwHrbUknbo4DFSxKy1dcxfFRny5.png)
+![](/assets/cv/Spatial Vision/21.png)
 
 由 $\triangle O_L AP \sim \triangle O_L CP_L$ 和$\triangle O_R BP \sim \triangle O_R DP_R$可得：
 
@@ -226,7 +226,7 @@ $Z = \frac{bf}{d}$。（通常$b$，$d$是像素单位，因此$f$也要上像�
 
 1. **Pitch, roll, yaw**
 
-![](/assets/Ts1NbhOxPo3CKBx3fkvcqVmznUh.png)
+![](/assets/cv/Spatial Vision/22.png)
 
 ## Simultaneous Localization and Mapping, SLAM
 

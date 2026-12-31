@@ -18,7 +18,7 @@ $$h=\boldsymbol{W}_0\boldsymbol{x}+\Delta\boldsymbol{W}x=\boldsymbol{W}_0x+\frac
 
 $r$是低秩矩阵维度，$\alpha$是控制比率。LoRA 方法的计算流程如图所示：
 
-![](/assets/LFAtbAGEnoOkRpxIGfEcsnMtnkg.png)
+![](/assets/nlp/LLM/Training Strategy/PEFT/LoRA/01.png)
 
 对于使用LoRA的模型来说，由于可以将原权重与训练后权重合并，$\boldsymbol{w}=\boldsymbol{W}_0+\boldsymbol{BA}$，因此在推理时不存在额外的开销。实验中，使用LoRA方法训练的GPT-2、GPT-3模型在相近数量的可训练参数下， 性能均优于或相当于使用微调适配器和前缀微调两种微调方法。
 

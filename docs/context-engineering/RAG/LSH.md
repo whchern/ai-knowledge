@@ -28,7 +28,7 @@ LSH 的主要思想是**将相似的项映射到相同的桶（buckets）中，�
 
 LSH 是一种强大的技术，可以用于许多领域，包括信息检索、推荐系统、图像和音频处理等。它提供了一种有效的方法来解决大规模数据集中的相似性搜索问题。
 
-![](/assets/WdFNbgdqlojP5kxWKQ0cNluanVe.png)
+![](/assets/context-engineering/RAG/LSH/01.png)
 
 ## 文档分片（shingling）
 
@@ -60,11 +60,11 @@ print(a)
 
 有了的shingles后创建稀疏向量，需要将所有集合合并为一个包含所有集合中所有shingles的大集合词汇表（或vocab）。
 
-![](/assets/WzDIbSClPob1Ggxth6ncEKFQnyb.png)
+![](/assets/context-engineering/RAG/LSH/02.png)
 
 所有 shingle 集合合并后，创建了词汇表（vocab）。使用这个词汇表，为每个集合创建稀疏向量。具体来说，在词汇表长度上创建一个全零向量，然后检查哪些shingle出现在集合中，将相应位置的值设为 1。(One-hot)
 
-![](/assets/I4hebz78ToSyM8xaFjocxbIcngh.png)
+![](/assets/context-engineering/RAG/LSH/03.png)
 
 
 ## MinHashing
@@ -96,7 +96,7 @@ MinHashing签名是通过将稀疏向量转换为密集的数值向量来创建�
 - 从词汇表中随机排列计数向量，例如：`[5, 1, 3, 2, 4, 6]`。
 - 然后，检查稀疏向量中的每个位置，看是否存在对应的shingle。如果存在，对应的稀疏向量值为1；如果不存在，则为0。
 
-![](/assets/Q4JqbXsYXoSU9Kxfw77c5JzWnvd.png)
+![](/assets/context-engineering/RAG/LSH/04.png)
 
 在这里，使用四个minhash函数/向量来创建一个四位数的签名向量。如果你在每个minhash函数中从1开始计数，并找出与稀疏向量中的1对齐的第一个值——你会得到 2412。通过这种方式，可以为稀疏向量中的每个1生成一个MinHash值。为了创建完整的MinHash签名，需要为签名中的每个位置分配一个不同的MinHash函数，并重复上述过程多次。下面用代码实现它。有三个步骤：
 

@@ -6,7 +6,7 @@ updated: 2026-05-21
 
 ## 模型结构
 
-![](/assets/ScvSbheLqoHWNvx9PrGcGCXVnbg.png)
+![](/assets/embodied-ai/模仿学习/ACT, action chunk transformer/01.png)
 
 Vector Quantization, VQ
 

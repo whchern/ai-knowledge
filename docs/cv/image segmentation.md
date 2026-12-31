@@ -8,38 +8,38 @@ updated: 2025-08-18
 
 识别图像中存在的内容，如下图，有人（person）、树（tree）、草地（grass）、天空（sky）
 
-![](/assets/KCDgb1ueYoZYmQx9YEacq2gQnzf.png)
+![](/assets/cv/image segmentation/01.png)
 
 ## 目标检测（object detection）
 
 识别图像中存在的内容和检测其位置，如下图，以识别和检测人（person）为例：
 
-![](/assets/OQ0Vb0fiuoysIsxzaH8c6HbrnsM.png)
+![](/assets/cv/image segmentation/02.png)
 
 ## 语义分割（semantic segmentation）
 
 对图像中的每个像素打上类别标签，如下图，把图像分为人（红色）、树木（深绿）、草地（浅绿）、天空（蓝色）标签。
 
-![](/assets/ShAxbjfsGoGFvGxzS5GcZVtlnOg.png)
+![](/assets/cv/image segmentation/03.png)
 
 ## 实例分割（instance segmentation）
 
 目标检测和语义分割的结合，在图像中将目标检测出来（目标检测），然后对每个像素打上标签（语义分割）。对比上图、下图，如以人（person）为目标，语义分割不区分属于相同类别的不同实例（所有人都标为红色），实例分割区分同类的不同实例（使用不同颜色区分不同的人）
 
-![](/assets/XC9KbxWKfoBOcmxqtGxcf41InEb.png)
+![](/assets/cv/image segmentation/04.png)
 
 ## 全景分割（panoptic segmentation）
 
 语义分割和实例分割的结合，即要对所有目标都检测出来，又要区分出同个类别中的不同实例。对比上图、下图，实例分割只对图像中的目标（如上图中的人）进行检测和按像素分割，区分不同实例（使用不同颜色），而全景分割是对图中的所有物体包括背景都要进行检测和分割，区分不同实例（使用不同颜色）
 
-![](/assets/KW1Abx8JOoTOyYxICyJcLsSnnwg.png)
+![](/assets/cv/image segmentation/05.png)
 
 
 ## superpixels（超像素）
 
 超像素是一系列像素的集合，这些像素具有类似的颜色、纹理等特征，距离也比较近。用超像素对一张图片进行分割的结果见下图，其中每个白色线条区域内的像素集合就是一个超像素。需要注意的是，超像素很可能把同一个物体的不同部分分成多个超像素。
 
-![](/assets/AewSbI8hzollKXxBBEScN01tnHb.png)
+![](/assets/cv/image segmentation/06.png)
 
 ## LOSS
 
@@ -62,7 +62,7 @@ Facol loss:
 $$\text{FL}(p_t)=-\alpha_t(1-p_t)^{\gamma}log(p_t)$$
 
 
-![](/assets/NNiMbE1jgoxOL8xMojtcl9BInsb.png)
+![](/assets/cv/image segmentation/07.png)
 
 当使用$\gamma> 1$的Focal Loss可以减少“分类得好的样本”或者说“模型预测正确概率大”的样本的训练损失，而对于“难以分类的示例”，比如预测概率小于0.5的，则不会减小太多损失。因此，在数据类别不平衡的情况下，会让模型的注意力放在稀少的类别上，因为这些类别的样本见过的少，比较难分。
 
@@ -102,7 +102,7 @@ https://blog.csdn.net/qq_36104364/article/details/133101952
 
 https://blog.csdn.net/Bug_Oreo/article/details/136511601
 
-![](/assets/D3Q5bb5wnogvLFxa86QcqLAunwk.png)
+![](/assets/cv/image segmentation/08.png)
 
 SAM论文三个组成部分：
 
@@ -114,13 +114,13 @@ SAM论文三个组成部分：
   - **一个强大的图像编码器(image encoder)计算图像嵌入，一个提示编码器(prompt encoder)嵌入提示，然后将两个信息源组合在一个轻量级掩码解码器(lightweight mask decoder)中来预测分割掩码**。编码器的分离使得相同的图像嵌入可以用不同的提示被重用。
   - 为了使SAM感知到歧义，设计为：**一个提示预测多个mask**，允许SAM自然地处理歧义，比如衬衫和人的例子。
   
-    ![](/assets/Se3Qb6HG6oIJ4CxtVQ3cWg23nhg.png)
+    ![](/assets/cv/image segmentation/09.png)
   
     - Image encoder: MAE pre-trained Vision Trainsformer(ViT)
     - Prompt encoder:输入prompt类型：离散类：点，框，文本；稠密类：掩码点，框使用位置编码，文本使用clip文本编码器，两者求和；掩码通过卷积编码与图像embedding进行element-wise相加。
     - Mask decoder: Transformer decoder blockUpsample the image embedding->MLP maps->output token to a dynamic linear classifier->computes  the mask foreground probability at each image location.
     
-      ![](/assets/TdD3bZRoho3nd1xazs2cDn4Jnzc.png)
+      ![](/assets/cv/image segmentation/10.png)
     
       - prompt self-attention and cross-attention in two directions:
     
@@ -150,18 +150,18 @@ https://zhuanlan.zhihu.com/p/718534459
 
 https://zhuanlan.zhihu.com/p/718837190
 
-![](/assets/ZuqxbpMh2ohebTxXYLFc6Nsin7K.png)
+![](/assets/cv/image segmentation/11.png)
 
 
 ### 模型结构
 
-![](/assets/ZqhubEIdzoHGoExXJEBcSA9HnPb.png)
+![](/assets/cv/image segmentation/12.png)
 
 #### 图像编码器（image encoder）
 
 [Hiera: A Hierarchical Vision Transformer without the Bells-and-Whistles](https://arxiv.org/pdf/2306.00989)
 
-![](/assets/TR0JbPG0roVwdHx5C93ctv81n7e.png)
+![](/assets/cv/image segmentation/13.png)
 
 使用Hiera 预训练的分层图像编码器——这种分层结构允许在解码过程中使用多尺度特征。
 
@@ -187,11 +187,11 @@ SAM 2 的提示编码器与 SAM 的第一个版本的提示编码器相同。掩
 
 ### [Tag2Text：Guiding Vision-Language Model via Image Tagging](https://arxiv.org/pdf/2303.05657)
 
-![](/assets/Gi2lbB3gToQZT9xe8htctjqNnid.png)
+![](/assets/cv/image segmentation/14.png)
 
 Tag2Text是一种视觉语言预训练（Vision Language Pretrain, VLP）框架。在该框架中，<strong>通过对视觉语言模型（Vision-Language Models）引入图片标记（images tagging）任务来指导模型学习更好的视觉-语言特征。</strong>图片标记，类似于给一个图片打个多个与图片有关的label，有点像多label分类。
 
-![](/assets/ElqBb8BMsot1KuxC0nEc4bJfnYg.png)
+![](/assets/cv/image segmentation/15.png)
 
 之前的Tagging方法（OSCAR [32]、VIVO [21]、VinVL [61]）遵循的是基于检测器的范式。通过使用目标 tags 作为锚点来简化图片和文本之间的语义对其。这些方法通过一个检测器来提取图片特征，并送进多模态交互模块中进行学习。这种情况下检测器参数都是冻住的（如果梯度优化检测性能就会骤降），所以检测器不能优化，导致检测器性能会制约视觉-语言特征的学习。
 

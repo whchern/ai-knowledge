@@ -36,7 +36,7 @@ env = OffScreenRenderEnv(**env_args)
    - 1（合），-1（开）
 
 
-![](/assets/SqL7bKN4sorixix3PGkcYW6qn9e.png)
+![](/assets/embodied-ai/Simulation/Libero/01.png)
 
 
 ## 输出结构

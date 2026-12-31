@@ -73,7 +73,7 @@ $Q$,$K$,$V$来自同一sequence
 
 ## Multi-head Attention
 
-![](/assets/NmjmbMj9loQKhIxvKSnciSsHngf.png)
+![](/assets/nlp/Attention/_index/01.png)
 
 Let $d$ be the embedding dimension, $n_h$ be the number of **attention heads**, $d_h$ be the **dimension per head**, and $\boldsymbol h_t \in \mathbb R^d$ be the attention input of the t-th token at an attention layer. Standard MHA first produces $\boldsymbol q_t$, $\boldsymbol k_t$, $\boldsymbol v_t \in \mathbb R^{d_h\times n_h}$ through three matrices $W^Q$，$W^K$，$W^V$$\in \mathbb R^{d_hn_h\times d}$, respectively:
 
@@ -101,7 +101,7 @@ $$B= softmax(F_y(Y)\cdot(F_x(X))^T)$$
 
 参考：>>[click](https://blog.csdn.net/qq_24178985/article/details/140403672?spm=1001.2101.3001.6650.1&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7EPaidSort-1-140403672-blog-141219990.235%5Ev43%5Epc_blog_bottom_relevance_base2&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7EPaidSort-1-140403672-blog-141219990.235%5Ev43%5Epc_blog_bottom_relevance_base2&utm_relevant_index=2)&lt;&lt;
 
-![](/assets/XVmmb8wULoxBzvx3YQkcafG8n1f.png)
+![](/assets/nlp/Attention/_index/02.png)
 
 之前的attention机制可以看成是一个前向的因果推理图`(X->Z->Y)`。基于这个图Causal Attention中把attention拆为两部分，一个是选择器(selector)，用于从数据`X`中选择合适的知识`Z`；另一个是推理器(predictor)，通过选择的`Z`去探索推理结果`Y`。
 
@@ -152,13 +152,13 @@ Cross-Sample attention (CS-ATT)的结果$\hat{X}$，如下，$K_C$和$V_C$来自
 $$\begin{aligned}\text { Input: } & \boldsymbol{Q}_{C}, \boldsymbol{K}_{C}, \boldsymbol{V}_{C} \\\text { Prob: } & \boldsymbol{A}_{C}=\operatorname{Softmax}\left(\boldsymbol{Q}_{C}{ }^{T} \boldsymbol{K}_{C}\right) \\\text { Ouput: } & \hat{\boldsymbol{X}}=\boldsymbol{V}_{C} \boldsymbol{A}_{C}\end{aligned}$$
 
 
-![](/assets/Z5F4bqnRsoW056xGgNVcNT82nNd.png)
+![](/assets/nlp/Attention/_index/03.png)
 
 ## KV cache
 
 [KV Cache](https://zhuanlan.zhihu.com/p/662498827)是Transformer标配的推理加速功能，transformer官方use_cache这个参数默认是True，但是它只能用于Decoder架构的模型，这是因为Decoder有Causal Mask，在推理的时候前面已经生成的字符不需要与后面的字符产生attention，从而使得前面已经计算的K和V可以缓存起来。
 
-![](/assets/M3CUbTbqZouZZ1xuxmRcaSYGnZf.png)
+![](/assets/nlp/Attention/_index/04.png)
 
 **Without KV Cache:**
 
@@ -203,7 +203,7 @@ MQA和GQA为缓解KV cache过大的主要策略。
 
 ## MQA & GQA & MLA
 
-![](/assets/AiEXbNCCToslStxv8zGc15qwnte.png)
+![](/assets/nlp/Attention/_index/05.png)
 
 MQA（Multi-Query Attention）由于共享了多个头的参数，限制了模型的表达能力，MQA虽然能好地支持推理加速，但是在效果上略比MHA差一点GQA（Grouped-Query Attention）就提出了一个折中的办法，既能减少MQA效果的损失，又相比MHA需要更少的缓存。但是，不管是MQA还是GQA，对于1个token来说，总是存在heads上k、v信息被压缩的情况。
 
@@ -211,7 +211,7 @@ MQA（Multi-Query Attention）由于共享了多个头的参数，限制了模�
 
 对于K cache（例：4个head）:
 
-![](/assets/TnbhbLLfeoW9ooxG64zcsqtMnQc.jpg)
+![](/assets/nlp/Attention/_index/06.jpg)
 
 **每个k_head附带有不同的信息，它将用这份独有的信息和对应的q_head进行attn的计算:**
 
@@ -228,7 +228,7 @@ $W_Q$，$W_K$是合并了所有head对应的param weight后的表达。
 $$attn\_weights=(h_i^TW_Q^TW_K)h_j$$
 
 
-![](/assets/BIv1bm16uozXHAxNsRycVlCbndd.jpg)
+![](/assets/nlp/Attention/_index/07.jpg)
 
 ### MLA in Deepseek
 
@@ -284,13 +284,13 @@ $$\begin{aligned}\mathbf{k}_t^R &= \text{RoPE}(\mathbf{W}^{KR} \mathbf{h}_t), \\
 - LLM的推理分两部分：第一个Token的生成（Prefill）和后续每个Token的生成（Generation）。Prefill阶段涉及到对输入所有Token的并行计算，然后把对应的KV Cache存下来，这部分对于计算、带宽和显存都是瓶颈，MLA虽然增大了计算量，但KV Cache的减少也降低了显存和带宽的压力，大家半斤八两；但是Generation阶段由于每步只计算一个Token，实际上它更多的是带宽瓶颈和显存瓶颈，因此MLA的引入理论上能明显提高Generation的速度。
 - 一般的LLM架构参数满足$n_h \times d_h=d$，即num_heads \* head_size = hidden_size，但DeepSeek-V2不一样，它$d_h=128$，$d=5120$，但$n_h=128$，是一般设置的3倍！这是因为MLA的KV Cache大小跟$n_h$无关，增大$n_h$只会增加计算量和提升模型能力，但不会增加KV Cache，所以不会带来速度瓶颈。
 
-![](/assets/MBa1bRjGpoTdoAxNf5ocT7aHnzc.jpg)
+![](/assets/nlp/Attention/_index/08.jpg)
 
 ## Attention **SINK**
 
 - **注意力机制存在过度关注第一个token现象：越深的层越会关注第一个token，成为Attention Sink**
 
-![](/assets/KhM3bKUIsocTyJxnsS7cTCxbnVf.png)
+![](/assets/nlp/Attention/_index/09.png)
 
 论文：
 
@@ -313,7 +313,7 @@ $$\begin{aligned}\mathbf{k}_t^R &= \text{RoPE}(\mathbf{W}^{KR} \mathbf{h}_t), \\
 参考：[NeurIPS 2025 最佳论文奖！一文详解Gated Attention](https://zhuanlan.zhihu.com/p/1977398763099297612)
 
 
-![](/assets/Qh06byy6jo0QqSxrUYicNpqPnMf.png)
+![](/assets/nlp/Attention/_index/10.png)
 
 
 在 Scaled Dot-Product Attention(SDPA) 输出后（即加权 Value 之后、输出映射之前）添加一个头专属、逐元素、Sigmoid、乘性门控（G1位置），是提升模型性能最有效的方式。该门控的数学形式为：
@@ -330,7 +330,7 @@ $$Y' = Y \odot \sigma(XW_\theta)$$
   - **G1 (SDPA 输出门控)**：$o_i^k = \text{NonLinear}\left( \sum_j S_{ij}^k \cdot X_j W_V^k \right) W_O^k=\left(\sum_j S_{ij}^k \cdot X_j W_V^k\right)\sigma(X_iW_q^k)W_O^k$
 - **输入相关的稀疏性：动态过滤无关上下文**SDPA 输出门控的平均门控值仅为 0.116，且分布高度集中在 0 附近，表明其具有强稀疏性。更重要的是，该门控基于当前查询 token 的隐藏状态计算，因此是查询依赖的（query-dependent）——模型能动态判断“哪些历史上下文对当前 token 无关”，并主动抑制其贡献。相比之下，Value 层门控（G2）基于历史 token 的状态计算，无法感知当前查询意图，其门控值更高（0.221），稀疏性更弱，性能也相应较差。若强制使用非稀疏门控（如将 Sigmoid 输出限制在 [0.5, 1.0] 区间），或采用输入无关的可学习常数门控，性能增益将大幅减弱，退化到仅有增强非线性带来的提升。这进一步证明：有效的门控必须是稀疏且由当前 token 驱动的。
 
-  ![SDPA逐元素（左）、value逐元素（中）以及使用头共享门控的SDPA逐元素（右）的门控得分均值和分布。大多数门控得分小于0.5，表明门控得分是稀疏的。其中，SDPA输出的门控得分显示出最强的稀疏性。](/assets/ByFhbSXoKoiIuux0iAIcZsRDnih.png)
+  ![SDPA逐元素（左）、value逐元素（中）以及使用头共享门控的SDPA逐元素（右）的门控得分均值和分布。大多数门控得分小于0.5，表明门控得分是稀疏的。其中，SDPA输出的门控得分显示出最强的稀疏性。](/assets/nlp/Attention/_index/11.png)
 - **消除Attention Sink与Massive Activation**门控注意力将首 token 的注意力占比降至 4.8%，同时将最大激活值从 1053 降至 94。值得注意的是，Value 层门控虽能抑制Massive Activation，却无法消除Attention Sink，说明Massive Activation并不是Attention Sink的充分必要条件。只有通过查询相关的稀疏门控，才能同时根除这两个现象。其背后的直觉是：Attention Sink本质上是一种“被动稀释”机制——通过将大量注意力分配给首 token，来压低其他无关 token 的分数；而门控则是一种“主动过滤”机制——直接将无关上下文的贡献置零，因此无需依赖固定的 sink token。
 
   - 注意力下沉（Attention Sink）：在标准 LLM 中，首 token 平均占据 46.7% 的注意力分数，并对应着巨大的 logits 数值，容易导致训练不稳定；

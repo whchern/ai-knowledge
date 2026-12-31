@@ -6,7 +6,7 @@ updated: 2026-05-21
 
 ## [Diffusion Policy](https://arxiv.org/pdf/2303.04137v4)
 
-![](/assets/A9XabIq6VoaOFTxraubc0gvBnwd.png)
+![](/assets/embodied-ai/模仿学习/Diffusion Policy/01.png)
 
 a) 具有不同类型动作表示的显式策略(Explicit policy with different types of action representations)
 
@@ -56,7 +56,7 @@ Diffusion Policy是一种新型机器人行为生成方法（Robot Action Genera
    2. 观测输入
 2. <strong>闭环动作序列预测(Closed-loop action-sequence prediction)</strong>有效的动作制定应该鼓励在长期规划中的时间一致性和平滑性，同时允许对意外观察做出迅速反应。在重新规划之前，采用扩散模型生成**固定持续时间**的动序列预测：在时间步骤$t$，策略将最新的$T_o$个观测数据$O_t$作为输入，预测$T_p$个动作，其中$T_a$个动作在不重新规划的情况下在机器人上执行。
 
-   ![](/assets/Kdk3b1bDDoeiSExsyjScoPpQnLf.png)
+   ![](/assets/embodied-ai/模仿学习/Diffusion Policy/02.png)
 
    > a) 一般情况下，在时间步长$t$时，将最新$T_o$步观测数据$O_t$作为输入，并输出$T_a$步动作$A_t$;
    > 
@@ -106,7 +106,7 @@ https://blog.csdn.net/v_JULY_v/article/details/143651718
 
 ## [Diffusion Transformer](https://arxiv.org/pdf/2212.09748)(DiT)
 
-![](/assets/HjMjbiridosgiyxQ0gmcoOX8nne.png)
+![](/assets/embodied-ai/模仿学习/Diffusion Policy/03.png)
 
 1. Patchify
 

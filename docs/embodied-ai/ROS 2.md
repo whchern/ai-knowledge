@@ -57,10 +57,10 @@ ros2 pkg create --bulid-type ament_pyhton --license Apache-2.0 package_name
 1. 构建包入口，包构建会生成install和log两个文件
 
 
-![](/assets/BlJZbO2U7omjIIxPmyZcJKkTn3f.png)
+![](/assets/embodied-ai/ROS 2/01.png)
 
 
-![](/assets/GllCbwgE2o6WjvxPyOlcoVXGnTc.png)
+![](/assets/embodied-ai/ROS 2/02.png)
 
 
 1. 构建包

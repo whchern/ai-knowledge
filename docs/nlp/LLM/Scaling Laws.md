@@ -16,12 +16,12 @@ video:[大模型进化论07: 深度拆解 Scaling Law | 为什么“大力出奇
 
 1. **对于Decoder-only的模型，计算量$C$(Flops), 模型参数量$N$, 数据大小$D$(token数)，三者满足: $C≈6ND$。**
 
-   ![](/assets/Fy4ybdxKDo34R4xrYiGc8FCcnkc.png)
+   ![](/assets/nlp/LLM/Scaling Laws/01.png)
 
-   ![](/assets/C6A4bNNCVoH0wsxEeJOcrLLQn2d.png)
+   ![](/assets/nlp/LLM/Scaling Laws/02.png)
 2. **【独立幂律】对于计算量$C$，模型参数量$N$和数据大小$D$，当不受其他两个因素制约时，模型性能与每个因素都呈现幂律关系。**
 
-![](/assets/ZH3Vb3RnDo2jzyx7yRRcJvxtnld.png)
+![](/assets/nlp/LLM/Scaling Laws/03.png)
 
 
 $$L(C_{\mathrm{min}}) = (C_c^{\mathrm{min}} / C_{\mathrm{min}})^{\alpha_C^{\mathrm{min}}} \quad L(D) = (D_c / D)^{\alpha_D} \quad L(N) = (N_c / N)^{\alpha_N}$$
@@ -44,14 +44,14 @@ $$E[(\hat \mu - \mu)^2] = \frac{\sigma^2}{n}$$
 
 1. **【结构无关性】模型的最终性能主要与计算量$C$，模型参数量$N$和数据大小$D$三者相关，而与模型的具体结构(层数/深度/宽度)基本无关。**
 
-   ![](/assets/ChxsbZkwroNeV3x132Oclunnnbg.png)
+   ![](/assets/nlp/LLM/Scaling Laws/04.png)
 2. **【泛化能力的必然性】只要模型强预训练强，什么任务都强。这否定了“专用模型”的必要性(翻译、写作任务等)。模型的泛化能力，只与预训练的loss有关。只要训练集上的Loss下降，模型在测试集的Loss就会下降。**
 
-   ![](/assets/UzqabwZbmoP0texbrmGcg6p2nwW.png)
+   ![](/assets/nlp/LLM/Scaling Laws/05.png)
 3. **为了提升模型性能，模型参数量$N$和数据大小$D$需要同步放大，但模型和数据分别放大的比例还存在争议**。
 4. **Scaling Law不仅适用于语言模型，还适用于其他模态以及跨模态的任务**
 
-   ![](/assets/Tybtbw47ooaf1NxM2tpcQNyJnjd.png)
+   ![](/assets/nlp/LLM/Scaling Laws/06.png)
 
 > 这里横轴单位为PF-days: 如果每秒钟可进行$10^{15}$次运算，就是1 Peta flops（1 Peta =$10^{15}$ ），那么一天的运算就是$10^{15}\times 24\times 3600=8.64×10^{19}$，这个算力消耗被称为1个Peta flops/day。
 
@@ -63,7 +63,7 @@ $$\begin{aligned}L(x) &= L_\infty + \left( \frac{x_0}{x} \right)^\alpha, \\L_\in
    - 第一项$L_\infty$是指无法通过增加模型规模来减少的损失，可以认为是数据自身的熵（例如数据中的噪音）
    - 第二项$(x_0/x)^{\alpha}$是指能通过增加计算量来减少的损失，可以认为是模型拟合的分布与实际分布之间的差。
 
-   ![](/assets/IrFxbE2I1owuN1xyjVrcKtYLnLg.png)
+   ![](/assets/nlp/LLM/Scaling Laws/07.png)
 
 $$\begin{aligned}\alpha_N &= 0.076 \\\alpha_D &= 0.103 \\N_c &= 6.4 \times 10^{13} \\D_c &= 1.8 \times 10^{13}\end{aligned}$$
 
@@ -74,11 +74,11 @@ $$\delta L(N,D) \equiv \frac{L(N,D)}{L(N,\infty)} - 1$$
 
    > 不同的数据集，tokenizer方法，token字典表大小会得到不同的拟合结果，方差估计结果。
 
-   ![](/assets/KrRab2mzPoFLqRx0vmwcy6KFnGd.png)
+   ![](/assets/nlp/LLM/Scaling Laws/08.png)
 
    
    
-   ![](/assets/O49absku7ot1yLxHfUscsC81n0c.png)
+   ![](/assets/nlp/LLM/Scaling Laws/09.png)
    
    
    **【动态批次大小】**  
@@ -91,15 +91,15 @@ $$\delta L(N,D) \equiv \frac{L(N,D)}{L(N,\infty)} - 1$$
 
 - 算力越多，应该训练越大的模型，而不是把小模型训练得更久。同样的步数，模型越大，Loss越低，大模型具有更高的样本效率。在看到同样多批次的数据(同样的步数)后，大模型能比小模型提取出更多的信息，从而使 Loss 降得更低。
 
-  ![](/assets/FmnvbdE8XorpNVxXwtOcMyMsn4c.png)
+  ![](/assets/nlp/LLM/Scaling Laws/10.png)
 - Scaling laws带来性能的可预测性，可以在有限的资源下进行小模型的验证，绘制曲线后延长曲线作为大模型的预估。Scaling laws指出模型增益的边际效益是递减的，这意味着约往后，同样的性能提升需要吞噬更多的算力资源
 
-  ![](/assets/D3GubaaqkoofwZxnPrfc3cAwnnf.png)
+  ![](/assets/nlp/LLM/Scaling Laws/11.png)
 - 计算量与模型性能呈现幂律关系
 
   
   
-  ![](/assets/ADmcbvaSlo4lGgxjLJhc14DKnDf.png)
+  ![](/assets/nlp/LLM/Scaling Laws/12.png)
   
   
   > - 横轴是归一化之后的计算量，假设GPT4的计算量为1。基于10,000倍小的计算规模，就能预测最终GPT4的性能。

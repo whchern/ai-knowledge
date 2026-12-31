@@ -8,7 +8,7 @@ Check : https://www.cnblogs.com/dangui/p/14691132.html
 
 Beam Search 对贪心搜索进行了改进，扩大了搜索空间，更容易得到全局最优解。Beam Search 包含一个参数 beam size k，表示每一时刻均保留得分最高的 k 个序列，然后下一时刻用这 k 个序列继续生成。示意图如下所示：
 
-![](/assets/JbQRbZjxHoBJUbxjy1wcSJwOngb.png)
+![](/assets/nlp/LLM/Generation/Beam Search/01.png)
 
 在sequence models中，input text $\{x^{<1>}, \dots, x^{<T_x>}\}$ 输入Encoder，再通过Decoder，softmax层会输出词表大小 $|V|$ 个输出概率值。
 

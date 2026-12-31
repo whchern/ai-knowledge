@@ -6,9 +6,9 @@ updated: 2024-11-13
 
 ## Boosting/串行集成学习方法
 
-![](/assets/TUu6b09HMopMlGxDuoSc5GVqn1f.png)
+![](/assets/Ensembles/01.png)
 
-![](/assets/YcqTb5dEpouFZYxdkYKc9N8DnTd.png)
+![](/assets/Ensembles/02.png)
 
 ### AdaBoost算法
 
@@ -20,7 +20,7 @@ updated: 2024-11-13
 
 ## Bagging/并行集成学习方法
 
-![](/assets/OECyboNBQoF1QExs5SqcVsTYnvb.png)
+![](/assets/Ensembles/03.png)
 
 ### Deep Ensembles(DEns)
 
@@ -34,7 +34,7 @@ $$p(u|x,\mathcal{D})=\mathbb{E}_{\theta|\mathcal{D}}[p(u|x,\theta)]\approx\bar{p
 
 Snapshot ensembles目的是执行BMA(Bayesian model average)时，与标准NN训练相比，不会产生任何额外训练成本。区别于Deep Ensembles训练M个不同的网络，Snapshot ensembles是收敛到M个不同的局部最优值，与标准NN训练相比没有额外训练成本。
 
-![](/assets/XT7ybU68VoeRwPxFsjdc0p9xnhf.png)
+![](/assets/Ensembles/04.png)
 
 1. 标准NN训练模式，并且设置学习率逐步降低；
 2. 在收敛到局部最小值，记录此时的NN参数后，突然增加学习率，使算法逃逸当前局部最小值；
@@ -49,7 +49,7 @@ SWA是在权重空间的集成，也就是模型权重(weight)/参数的平均�
 
 **>>>>**[**论文**](https://arxiv.org/pdf/1803.05407)**&lt;&lt;&lt;&lt;**
 
-![](/assets/ICDobDXVCoV7YKxIZ7NcW2JrnNc.png)
+![](/assets/Ensembles/05.png)
 
 ```Python
 import torch
@@ -98,4 +98,4 @@ Q 定义了矩阵的秩，可以看作是该方法的超参数。Q通常设置�
 
 ## Stacking/组合集成学习方法
 
-![](/assets/Qd9Fb7zahoqcVOxgyU2c9TyLn6e.png)
+![](/assets/Ensembles/06.png)

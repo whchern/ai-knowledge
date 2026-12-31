@@ -47,7 +47,7 @@ f.read()
 f.close()
 ```
 
-![](/assets/WqihbAHU1oVOJixlhyZcweAcnUc.png)
+![](/assets/code/Python/_index/01.png)
 
 ### Python构建本地网站
 

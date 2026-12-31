@@ -11,7 +11,7 @@ BLIP是一系列开源的多模态大模型。该系列的技术路线从无差�
 
 \>>>[参考](https://zhuanlan.zhihu.com/p/107978939)&lt;&lt;&lt;
 
-![](/assets/D0smbZ09BoBCBtx41ftcvD1onse.png)
+![](/assets/multimodal/Model/BLIP/01.png)
 
 Bootstrapping算法就是利用有限的样本经由多次重复抽样，建立起足以代表母体样本分布之新样本，在机器学习中解决了样本不足的问题。
 
@@ -19,10 +19,10 @@ Bootstrapping算法就是利用有限的样本经由多次重复抽样，建立�
 
 Bootstrapping 指的是利用 Captioner-Filter 机制来生成文本标注：Captioner 生成标注，Filter 去除标注中的噪声，从而得到更准确的标注，提高数据的质量和数量。Captioner-Filter 机制可以看作是一种 Bootstrapping 的过程，因为它利用已有数据进行采样以生成更多的数据，并且不断地通过过滤来提高数据的质量。
 
-![](/assets/JpFFbJj86ogGIrxIGlpc44FxnPb.png)
+![](/assets/multimodal/Model/BLIP/02.png)
 
 
-![](/assets/XuiJbVfbio6z4xxfPyWcSqItnGd.gif)
+![](/assets/multimodal/Model/BLIP/03.gif)
 
 BLIP提出时，视觉语言预训练 (Vision-Language Pre-training, VLP)存在问题：
 
@@ -33,7 +33,7 @@ BLIP提出时，视觉语言预训练 (Vision-Language Pre-training, VLP)存在�
 
 <strong>[#MARK#]</strong>这种添加Decoder的方式可以作为插件用于构建扩散模型显示输出VLA小脑状态的思维文本的模块。
 
-![](/assets/HJNUbCsSfoQ0imxbci4ckMhhnFN.png)
+![](/assets/multimodal/Model/BLIP/04.png)
 
 
 #### **编码器 - 解码器的多模态混合结构 (Multimodal mixture of Encoder-Decoder, MED)**
@@ -64,7 +64,7 @@ https://blog.csdn.net/m0_51976564/article/details/134356373?spm=1001.2014.3001.5
 
 ### 模型结构
 
-![](/assets/Ny6zbw8FiolbEtx7ZD5c0miynRd.png)
+![](/assets/multimodal/Model/BLIP/05.png)
 
 Q-Former包含2个transformer，以Q-Former-Image、Q-Former-Text来表示这两个transformer。并以交叉注意力的形式关注另外一个冻结的image encoder提取的视觉特征。
 
@@ -76,7 +76,7 @@ Q-Former-Image的输入是一组可学习的query向量，这些可学习的quer
 
 - Generative learning：将Q-Former提取的特征对齐到文本模态
 
-![](/assets/DTKfbLu1AoZnXZxPXvmcJ52tnad.png)
+![](/assets/multimodal/Model/BLIP/06.png)
 
 使用Q-Former提取视觉特征后，接线性层转化为文本特征就可以送到下游的LLM里，以LM的损失进行训练。根据下游任务的类型，Q-Former即可以condition on text，也可以不condition。
 
@@ -86,7 +86,7 @@ Q-Former-Image的输入是一组可学习的query向量，这些可学习的quer
 
 InstructBLIP直接在BLIP-2的基础上利用指令数据和LM损失微调。此外，在InstructBLIP中，Q-Former同时接受图像和指令文本的输入，以提取关注文本信息的图像特征。
 
-![](/assets/KzF5bfWvNoSRG5xuKuicT4dwnPx.png)
+![](/assets/multimodal/Model/BLIP/07.png)
 
 ## xGen-MM ([BLIP-3](https://arxiv.org/pdf/2408.08872)): A Family of Open Large Multimodal Models
 
@@ -97,10 +97,10 @@ InstructBLIP直接在BLIP-2的基础上利用指令数据和LM损失微调。此
 BLIP-2里的Q-Former的结构和训练过程都非常繁琐，而且一二两个阶段的训练损失也不一致。BLIP-3极大地简化了BLIP-2的框架，使用一个简化版的token sampler替代Q-Former，同时统一了不同阶段的训练损失。
 
 
-![](/assets/Uf0obVXJIoIPrkx9xsEcxWk1nkY.png)
+![](/assets/multimodal/Model/BLIP/08.png)
 
 
-![](/assets/GSVTb0ubPoIglYxCs2Vci2iNndg.png)
+![](/assets/multimodal/Model/BLIP/09.png)
 
 
 1. Token Sampler：带有learnable queries的transformer，该transformer使用交叉注意力机制关注冻结的vision transformer提取的视觉embedding，从而转化成**固定数目**的、可被LLM理解的特征token，同时Token Sampler将视觉特征转化为固定数目的token，此数目通常比vision patch的数目要少，因而可以降低LLM关注图像特征时的计算量。

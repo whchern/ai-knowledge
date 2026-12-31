@@ -8,7 +8,7 @@ updated: 2026-03-24
 
 ### 模型结构
 
-![](/assets/CK26bTwZeoaRNOxg8nycsdxWnZc.png)
+![](/assets/multimodal/Model/QwenVL/01.png)
 
 - 使用一层的learnable query embs + cross entropy方式进行视觉特征筛选
 
@@ -18,7 +18,7 @@ updated: 2026-03-24
 2. 多任务预训练（Multi-task Pre-training），这个阶段使用了更高分辨率、更高质量的数据，同时引入图文混排的数据。该阶段是个多任务的预训练阶段，包括7个任务，其中有6个Vision任务（包括Captioning ，VQA，grounding等）和1个文本生成任务，这个阶段模型是全参数激活的。该阶段之所以引入文本生成任务，主要是为了保证模型的通用文本处理能力。该阶段的训练数据，Vision数据的分辨率从$224\times 224$提升到$448\times 448$  ，数据做了精选处理，包括多模态数据69M和 文本数据7.8M。第二阶段的数据量比第一阶段少了2个量级。该阶段训练完成后，最终产出了Qwen-VL base模型。
 3. 指令微调（Supervised Fine-tuning)，主要提升模型的指令遵循能力和对话能力。在这个阶段作者对数据做了些数据增强，通过人工标注、模型生成和策略拼接等方式构造多模态的多轮会话数据。该阶段指令集数据共收集了350K。
 
-![](/assets/E7ohbwPA4oTbHmxlWTacrImPnmh.png)
+![](/assets/multimodal/Model/QwenVL/02.png)
 
 ## [Qwen2-VL](https://arxiv.org/pdf/2409.12191): Enhancing Vision-Language Model’s Perception of the World at Any Resolution
 
@@ -29,13 +29,13 @@ updated: 2026-03-24
 
 ### 模型结构
 
-![](/assets/HwmzbQW66oIDZJxDvzmcQx5hn7b.png)
+![](/assets/multimodal/Model/QwenVL/03.png)
 
 #### **原生动态分辨率**
 
 单一分辨率 -> 任意分辨率， Qwen-VL模型输入只接受单一分辨率的图片，Qwen2-VL可输入不同分辨率的图像，避免了Vision数据适配单一分辨率而导致的失真问题。
 
-![](/assets/TNXSbn7PTom4C4xAoxyciiPlnZf.png)
+![](/assets/multimodal/Model/QwenVL/04.png)
 
 > 传统的ViT会将任何图片数据都处理成定长的Patch序列，然后输入给Vision Encoder，这种统一定长的输入是对硬件计算非常友好的，非常好组Batch，并且不需要任何padding处理。Batch序列中每个位置的计算都是有效的。
 > 
@@ -45,18 +45,18 @@ updated: 2026-03-24
 
    > 举例：假设我们5张图片：$I_1 \sim I_5$  ，且patch长度为：$2\sim 6$  ，即图片Patch后长度为：$\{I_1:2, I_2:3, I_3:4,I_4:5, I_5:6\}$  。为了描述简单，我们假设模型设置Batch_Size=2，并且正好处理这5张图片到一个Batch中。则可进行如下pack：
 
-   ![](/assets/WyShbOtK5oSEKzxqQsTcsNNdnIe.png)
+   ![](/assets/multimodal/Model/QwenVL/05.png)
 
    - 通过设置Attention Mask保证同Sequence中各图片计算隔离。
    
-     ![](/assets/PgX1bXFbTofq44xRh6dcZEu4nTh.png)
+     ![](/assets/multimodal/Model/QwenVL/06.png)
 
 #### 位置编码
 
 - **Vision Encoder位置编码**：绝对位置编码 -> 相对位置编码，从二维三角位置编码升级到二维RoPE位置编码，RoPE对长序列有更好的泛化能力，有利于提升对长序列Vision特征的建模能力。
 - **LLM主体模型位置编码**：1D->3D RoPE，引入多模态旋转位置编码技术（M-RoPE），刻画多模态(时序、高、宽)三维数据。进一步提升对时空数据的建模能力。
 
-  ![](/assets/JsG4bIBGJoCZzSxFLvScUU3VneB.png)
+  ![](/assets/multimodal/Model/QwenVL/07.png)
 
 #### 输入投影层：压缩Vision token + MLP Adapter
 
@@ -64,11 +64,11 @@ Cross-Attention架构适合处理固定长度的$k$，$v$，$k$，$v$当长短�
 
 Qwen2 VL对**空间位置临近**的patch特征做拼接，再经过2层MLP线性变换，这样将原来长度为$n$的序列，可压缩到  $n/4$，最终将压缩后的特征序列输入给LLM模型。
 
-![](/assets/Dp2gbxG3KoK8vfxy4HbctFYnnBZ.png)
+![](/assets/multimodal/Model/QwenVL/08.png)
 
 为了区分Vision token和文本token，Qwen2-VL也引入了两个特殊的token `|&lt;vision_start>|` 和 `|&lt;vision_end>|` 来标识Vision token。
 
-![](/assets/JyqrbjruooBWvgx751FcfJu2nAf.png)
+![](/assets/multimodal/Model/QwenVL/09.png)
 
 #### 统一的图像和视频理解框架
 
@@ -79,7 +79,7 @@ Qwen2-VL统一了视频和图像的理解框架，能混合输入图像和视频
 
 使用3D的卷积对帧序列做特征抽取，如图所示，每两张图片为一组进行卷积操作抽取特征。这样通过将卷积核扩充了时序维度，可以进一步压缩序列长度，因此也能进一步提升模型处理更多帧的能力。
 
-![](/assets/Dq4CbGhEbozbOOx3TpYcTkRRnJb.png)
+![](/assets/multimodal/Model/QwenVL/10.png)
 
 ### 训练
 
@@ -91,7 +91,7 @@ Qwen2-VL统一了视频和图像的理解框架，能混合输入图像和视频
 
 ### 模型结构
 
-![](/assets/QJPqbEU1zoUgzcxOnz5cr4zonrh.png)
+![](/assets/multimodal/Model/QwenVL/11.png)
 
 **相对Qwen2 VL的修改：**
 

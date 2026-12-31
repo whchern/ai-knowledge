@@ -11,12 +11,15 @@
 ai-knowledge-site/
 ├── docs/
 │   ├── .vitepress/          # 站点配置（config.mts）+ 自定义主题（theme/）+ 动态侧边栏（sidebar.mts）
-│   ├── public/assets/       # 全部图片（380 张，按 分类/文档名/序号 归档）
+│   ├── public/              # 静态资源目录（VitePress 约定：构建时原样拷贝到站点根）
+│   │   └── assets/          #   └─ 全部图片，按 <分类>/<文档名>/<序号> 归档
 │   ├── math/ nlp/ cv/ ...   # 28 个主题域目录（沿用原飞书知识库层级）
 │   ├── notes/               # 自由笔记区
 │   ├── index.md             # 首页（含更新热力图）
 │   └── map.md               # 全站地图
 ├── scripts/                 # 站点数据脚本（gen_activity.mjs 生成热力图数据，构建时自动跑）
+├── node_modules/            # npm 依赖（自动生成、已 gitignore，不进仓库；npm install 可重建）
+├── package.json             # 依赖清单与命令（dev/build/preview）
 └── .github/workflows/deploy.yml   # push 自动部署
 ```
 
